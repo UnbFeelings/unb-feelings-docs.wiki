@@ -245,7 +245,7 @@ necessidades do cliente.
 compreensão do que será feito.
 * **Responsável** Equipe de desenvolvimento
 * **Participantes** Jonathan Moraes e time de desenvolvimento
-* **Produto Gerado** Backlog
+* **Produto Gerado** Requisitos
 * **Próxima Atividade** Refinar Requisitos
 * **Tarefas** Reunir a equipe e discutir os requisitos
 #### 2.2.1.3. Refinar Requisitos
@@ -262,7 +262,7 @@ compreensão do que será feito.
 documentados no backlog do produto, onde serão definidas todas as features do projeto.
 * **Responsável** Equipe de desenvolvimento
 * **Participantes** Equipe de desenvolvimento
-* **Produto Gerado** Backlog documentado
+* **Produto Gerado** Backlog
 * **Próxima Atividade** Validar Requisitos
 * **Tarefas** Elaborar um documento e registrar tudo aquilo que convém e é necessário a respeito dos requisitos do sistema
 #### 2.2.1.5. Validar Requisito
