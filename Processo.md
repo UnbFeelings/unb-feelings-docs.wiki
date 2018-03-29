@@ -232,53 +232,47 @@ pontos positivos e ao fim apresentar propostas de melhoria para as próximas spr
 * **Descrição** ​Nesta etapa do processo é realizada uma interação com o cliente, seja por
 reunião, brainstorming ou qualquer outra técnica, e nela deve ser entendido o problema e as
 necessidades do cliente.
-* **Responsável** Jonathan Moraes
-* **Participantes** Jonathan Moraes e Cristiane Ramos
-* **Produto Gerado** Requisitos do Sistema
+* **Responsável** Equipe de desenvolvimento
+* **Participantes** Equipe de desenvolvimento e Jonathan Moraes
+* **Produto Gerado** Lista informal de requisitos
 * **Próxima Atividade** Analisar Requisitos
 * **Tarefas** 
   * Reunir com o cliente
   * Entender o problema
-  * Definir um tema de investimento
   * Elicitar requisitos
 
 #### 2.2.1.2. Analisar Requisitos
 * **Descrição:** ​Nesta etapa os requisitos são analisados pelos membros para melhor
 compreensão do que será feito.
-* **Responsável** Jonathan Moraes
-* **Participantes** Jonathan Moraes, Cristiane Ramos e o time
-de desenvolvimento
-* **Produto Gerado** Entendimento dos Requisitos do Sistema
+* **Responsável** Equipe de desenvolvimento
+* **Participantes** Jonathan Moraes e time de desenvolvimento
+* **Produto Gerado** Backlog
 * **Próxima Atividade** Refinar Requisitos
 * **Tarefas** Reunir a equipe e discutir os requisitos
 #### 2.2.1.3. Refinar Requisitos
-* **Descrição** ​Quando o cliente ainda não concorda com tudo que foi definido nos requisitos, estes precisam ser refinados.
-* **Responsável** Jonathan Moraes
-* **Participantes** Jonathan Moraes e Cristiane Ramos
-* **Produto Gerado** Requisitos do Sistema refinados de acordo
-com as necessidades do cliente
+* **Descrição** ​Se já há requisitos levantados, estes serão apenas refinados, se houver necessidade
+* **Responsável** Equipe de desenvolvimento
+* **Participantes** Equipe de desenvolvimento e Jonathan Moraes
+* **Produto Gerado** Backlog refinado
 * **Próxima Atividade** Documentar requisitos
 * **Tarefas**
-  * Reunir com o cliente e discutir os
-requisitos elicitados
-  * Ajustar os requisitos de acordo com
-o feedback do cliente
+  * Reunir com o cliente e discutir os requisitos elicitados
+  * Ajustar os requisitos de acordo com o feedback do cliente
 #### 2.2.1.4. Documentar Requisitos
 * **Descrição:** ​Nesta etapa os conhecimentos adquiridos na fase de elicitação são lapidados e
 documentados no backlog do produto, onde serão definidas todas as features do projeto.
-* **Responsável** Jonathan Moraes
-* **Participantes** Jonathan Moraes
-* **Produto Gerado** Artefato com contendo o registro dos
-requisitos do sistema
+* **Responsável** Equipe de desenvolvimento
+* **Participantes** Equipe de desenvolvimento
+* **Produto Gerado** Backlog documentado
 * **Próxima Atividade** Validar Requisitos
-* **Tarefas** Elaborar um documento e registrar tudo aquilo que convém/é necessário a respeito dos requisitos do sistema
-#### 2.2.1.5. Validar Requisitos
+* **Tarefas** Elaborar um documento e registrar tudo aquilo que convém e é necessário a respeito dos requisitos do sistema
+#### 2.2.1.5. Validar Requisito
 * **Descrição:** ​Após elaborar o backlog o mesmo deve ser mostrado ao cliente para sua
 aprovação, caso seja aprovado, então o processo de requisitos está finalizado, caso
 contrário, volta-se para a etapa de elicitação.
-* **Responsável** Jonathan Moraes
-* **Participantes** Jonathan Moraes e Cristiane Ramos
-* **Produto Gerado** Requisitos Válidos do Sistema
+* **Responsável** Equipe de desenvolvimento
+* **Participantes** Jonathan Moraes e equipe de desenvolvimento
+* **Produto Gerado** Backlog validade
 * **Tarefas** Reunir com o cliente e validar os requisitos
 
 # 3. Processo de Medição e Análise
