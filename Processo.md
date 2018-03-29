@@ -170,7 +170,8 @@ sprint de acordo com o planejamento realizado na atividade de planejamento da sp
 * **Tarefas**
   * Analisar historia.
   * Desenvolver historia.
-#### 2.1.1.4. 
+
+#### 2.1.1.4. Testar
 
 * **Descrição:** Testar ​Em paralelo ao desenvolvimento são também desenvolvidos testes para a
 aplicação.
