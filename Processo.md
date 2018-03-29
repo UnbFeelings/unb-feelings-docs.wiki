@@ -209,7 +209,7 @@ resultados.
   * Verificar e documentar dívidas técnicas
 
 
-* **Realizar Retrospectiva** ​
+#### 2.1.1.5. Realizar Retrospectiva ​
 
 * **Descrição:** ​Apontar problemas e gargalos no desenvolvimento, bem como
 pontos positivos e ao fim apresentar propostas de melhoria para as próximas sprints.
