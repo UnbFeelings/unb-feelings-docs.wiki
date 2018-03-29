@@ -1,0 +1,230 @@
+#### Universidade de Brasília
+
+#### Faculdade UnB Gama - FGA
+
+#### Melhoria de Processos de Software - 208655
+
+# Go Horse
+
+#### Brasília, DF
+
+#### 2018
+
+
+# 1. Processo Geral
+
+## O processo de construção do ​ UnBFeelings da empresa ​ GoHorse ​ é composto por
+
+três macro-processos que se comunicam entre si. São eles: o processo de
+Desenvolvimento, de Medição e Análise e, por fim, o processo de Garantia da Qualidade.
+A comunicação entre os processos está representada no diagrama abaixo, e
+explicitada brevemente em seguida. O detalhamento de cada macro-processo pode ser
+encontrado em suas respectivas seções.
+**Figura 1 - Processo Geral**
+
+## 1.1. Desenvolvimento
+
+Este processo rege o desenvolvimento do código do software propriamente dito. A
+equipe de desenvolvimento será responsável por gerar as métricas que serão colhidas pela
+equipe de Medição, bem como implementar as melhorias sugeridas com base nas
+informações coletadas.
+
+
+## 1.2. Medição e Análise
+
+Este processo descreve toda a fase de planejamento, definição, coleta e análise das
+métricas da empresa GoHorse. Além disso, aqui serão elaboradas melhorias nos
+processos e subprocessos da empresa, com base nas métricas coletadas e nas análises
+realizadas.
+
+## 1.3. Garantia da Qualidade
+
+Este processo descreve as atividades de auditoria de todas as áreas da
+organização, como equipe, produto, artefatos e o próprio processo. Ele tem como objetivo
+de assegurar que o projeto está sendo desenvolvido de acordo com suas especificações e
+satisfazendo as necessidades do cliente.
+
+
+# 2. Processo
+
+## 2.0.1. Atividades do processo
+
+* **Requisitos** ​ Este subprocesso diz respeito a etapa de coleta de requisitos para a
+compreensão do problema.
+* **Planejar Release** ​Nesta etapa do processo é elaborado um documento de backlog da
+release onde onde estão mapeados épicos e suas respectivas features, esse documento é
+embasado na fase de coleta de requisitos e será melhorado ao início de cada ciclo. Além
+disso, são feitos os planejamentos das auditorias e os treinamentos que acontecerão
+durante este ciclo.
+* **Desenvolvimento** ​Subprocesso de desenvolvimento onde são construídos os incrementos
+de software.
+* **Treinar novos membros** ​ Nesta etapa do processo os membros de cada área são
+responsáveis por passar todas as informações necessárias de suas áreas de trabalho, seja
+desenvolvimento, qualidade ou processo, para que a equipe seguinte continue o trabalho de
+forma efetiva.
+* **Trocar Equipes** ​ Nesta etapa as equipes são trocadas e assumem cada uma seu novo
+papel na elaboração do projeto, reiniciando o ciclo.
+
+
+## 2.1. Subprocesso Desenvolvimento
+
+### 2.1.1. Atividades do subprocesso de desenvolvimento
+
+#### 2.1.1.1 Requisitos
+
+* **Descrição** Este subprocesso diz respeito a etapa de coleta de requisitos para a compreensão
+do problema, e é explicado mais detalhadamente na seção 2.2 deste documento.
+* **Responsável** Time de desenvolvimento.
+* **Participantes** Time de desenvolvimento e ​ _stakeholders._
+* **Produto Gerado** Backlog da Realese.
+* **Próxima Atividade** Planejar Sprint.
+* **Tarefas** As atividades desse subprocesso estão
+descritas na seção 2.2 deste documento.
+
+#### 2.1.1.2 Planejar Sprint
+
+* **Descrição** Nesta etapa é usado o backlog da release com épicos e features para elaborar as
+histórias de usuário que serão desenvolvidas naquela sprint a partir das features, formando
+o backlog da sprint. Após o desenvolvimento do backlog da sprint o time de desenvolvimento deve
+planejar a execução dele no decorrer da sprint, critérios como pareamento e pontuação das
+histórias devem ser descritos pelo gerente de projeto da equipe de desenvolvimento.
+
+* **Responsável** Time de desenvolvimento.
+* **Participantes** Time de desenvolvimento.
+* **Produto Gerado** Backlog da Sprint.
+* **Próxima Atividade**
+  * Desenvolvimento.
+  * Testes.
+  * Realizar dayli meating.
+* **Tarefas** 
+  * Priorizar itens do backlog do
+produto.
+  * Dividir funcionalidades em história de usuários.
+  * Definir backlog da sprint.
+  * Definir critérios de aceitação.
+  * Definir pontuação para as histórias.
+  * Determinar histórias para desenvolvedores.
+#### 2.1.1.3 Desenvolver:
+* **Descrição:**
+Nesta etapa o time de desenvolvimento realiza as histórias contidas no backlog da
+sprint de acordo com o planejamento realizado na atividade de planejamento da sprint.
+* **Responsável** Time de desenvolvimento.
+* **Participantes** Time de desenvolvimento.
+* **Produto Gerado** Incremento de software.
+* **Próxima Atividade** Revisar Sprint.
+* **Tarefas**
+  * Analisar historia.
+  * Desenvolver historia.
+* **Testar:** ​Em paralelo ao desenvolvimento são também desenvolvidos testes para a
+aplicação.
+
+
+* **Realizar Daily Meeting** ​Também em paralelo ao desenvolvimento acontecem as reuniões de equipe, também conhecidas como ​ stand up’s, ​ como definidos na metodologia scrum, reuniões diárias com duração de no máximo 20 minutos.
+* **Revisar** ​Detalhar o que foi feito, o que não foi feito, e os motivos que levaram a esses
+resultados.
+* **Realizar Retrospectiva** ​Apontar problemas e gargalos no desenvolvimento, bem como
+pontos positivos e ao fim apresentar propostas de melhoria para as próximas sprints.
+
+## 2.2. Subprocesso Requisitos
+
+### 2.2.1. Atividades do subprocesso de requisitos
+
+#### Elicitar Requisitos
+* **Descrição** ​Nesta etapa do processo é realizada uma interação com o cliente, seja por
+reunião, brainstorming ou qualquer outra técnica, e nela deve ser entendido o problema e as
+necessidades do cliente.
+* **Responsável** Jonathan Moraes
+* **Participantes** Jonathan Moraes e Cristiane Ramos
+* **Produto Gerado** Requisitos do Sistema
+* **Próxima Atividade** Analisar Requisitos
+* **Tarefas** 
+  * Reunir com o cliente
+  * Entender o problema
+  * Definir um tema de investimento
+  * Elicitar requisitos
+
+#### Analisar Requisitos
+* **Descrição:** ​Nesta etapa os requisitos são analisados pelos membros para melhor
+compreensão do que será feito.
+* **Responsável** Jonathan Moraes
+* **Participantes** Jonathan Moraes, Cristiane Ramos e o time
+de desenvolvimento
+* **Produto Gerado** Entendimento dos Requisitos do Sistema
+* **Próxima Atividade** Refinar Requisitos
+* **Tarefas** Reunir a equipe e discutir os requisitos
+#### Refinar Requisitos
+* **Descrição** ​Quando o cliente ainda não concorda com tudo que foi definido nos requisitos, estes precisam ser refinados.
+* **Responsável** Jonathan Moraes
+* **Participantes** Jonathan Moraes e Cristiane Ramos
+* **Produto Gerado** Requisitos do Sistema refinados de acordo
+com as necessidades do cliente
+* **Próxima Atividade** Documentar requisitos
+* **Tarefas**
+  * Reunir com o cliente e discutir os
+requisitos elicitados
+  * Ajustar os requisitos de acordo com
+o feedback do cliente
+#### Documentar Requisitos
+* **Descrição:** ​Nesta etapa os conhecimentos adquiridos na fase de elicitação são lapidados e
+documentados no backlog do produto, onde serão definidas todas as features do projeto.
+* **Responsável** Jonathan Moraes
+* **Participantes** Jonathan Moraes
+* **Produto Gerado** Artefato com contendo o registro dos
+requisitos do sistema
+* **Próxima Atividade** Validar Requisitos
+* **Tarefas** Elaborar um documento e registrar tudo aquilo que convém/é necessário a respeito dos requisitos do sistema
+#### Validar Requisitos
+* **Descrição:** ​Após elaborar o backlog o mesmo deve ser mostrado ao cliente para sua
+aprovação, caso seja aprovado, então o processo de requisitos está finalizado, caso
+contrário, volta-se para a etapa de elicitação.
+* **Responsável** Jonathan Moraes
+* **Participantes** Jonathan Moraes e Cristiane Ramos
+* **Produto Gerado** Requisitos Válidos do Sistema
+* **Tarefas** Reunir com o cliente e validar os requisitos
+
+# 3. Processo de Medição e Análise
+
+## 3.1. Atividades do subprocesso de medição e análise
+
+### Planejar medições
+
+* **Descrição** Planeja-se nessa etapa o que será medido e por que 
+
+* **Responsável** Equipe de Medição
+* **Participantes** _Equipe de Medição_
+* **Produto Gerado** Plano de medição
+* **Próxima Atividade** Definir medições
+* **Tarefas**
+  * Análise do que será medido
+  * Planejar coletas
+### Atividade Definir medições
+*  **Descrição** É definido como serão feitas as medições planejadas anteriormente.
+* **Responsável** Equipe de Medição
+* **Participantes** _Equipe de Medição_
+* **Produto Gerado** Métircas
+* **Próxima Atividade** Coletar métricas do processo
+* **Tarefas**
+  * Seleção das métricas
+  * Seleção de técnicas de coleta
+### Atividade Coletar métricas do processo
+* **Descrição** Nessa etapa são coletadas as métricas do processo, conforme foi definido anteriormente.
+* **Responsável** Equipe de Medição
+* **Participantes** _Equipe de Medição_
+* **Produto Gerado** Próxima Atividade Coletar métricas do código
+* **Tarefas**
+  * Seleção das métricas
+  * Seleção de técnicas de coleta
+* **Coletar métricas do código:** ​Nessa etapa são coletadas as métricas referentes ao código,
+conforme foi definido anteriormente.
+
+
+* **Analisar métricas:** ​Utiliza-se os dados obtidos das coletas para se realizar a análise das
+métricas.
+* **Gerar relatório:** ​Gera-se um relatório especificando quais foram as métricas que
+apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado.
+* **Ação referente à métrica abaixo do esperado:** ​Nessa fase são realizadas as ações que
+serão tomadas caso exista alguma métrica que esteja abaixo do valor satisfatório.
+
+# 4. Processo de Garantia da Qualidade
+
+
