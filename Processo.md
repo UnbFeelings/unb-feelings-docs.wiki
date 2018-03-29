@@ -1,15 +1,4 @@
-#### Universidade de Brasília
-
-#### Faculdade UnB Gama - FGA
-
-#### Melhoria de Processos de Software - 208655
-
-# Go Horse
-
-#### Brasília, DF
-
-#### 2018
-
+# Go Horse+
 
 # 1. Processo Geral
 
