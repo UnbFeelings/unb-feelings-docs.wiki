@@ -198,7 +198,7 @@ aplicação.
 
 #### 2.1.1.4. Revisar
 
-* **Descrição:**Detalhar o que foi feito, o que não foi feito, e os motivos que levaram a esses
+* **Descrição:** Detalhar o que foi feito, o que não foi feito, e os motivos que levaram a esses
 resultados.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
