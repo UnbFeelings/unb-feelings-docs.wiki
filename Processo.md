@@ -8,8 +8,8 @@ A comunicação entre os processos está representada no diagrama abaixo, e
 explicitada brevemente em seguida. O detalhamento de cada macro-processo pode ser encontrado em suas respectivas seções.
 
 
-**Figura 1 - Processo Geral**
-
+![Imagem 1- Processo Geral](https://i.imgur.com/cDdzMs5.png)
+[Imagem 1- Processo Geral](https://i.imgur.com/cDdzMs5.png)
 
 
 ## 1.1. Desenvolvimento
@@ -36,6 +36,9 @@ satisfazendo as necessidades do cliente.
 
 
 # 2. Processo do ciclo de desenvolvimento
+
+![Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/TbgjmGv.png)
+[Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/TbgjmGv.png)
 
 ## 2.0.1. Atividades do processo
 
@@ -121,6 +124,9 @@ papel na elaboração do projeto, reiniciando o ciclo.
  ​ 
 
 ## 2.1. Subprocesso Desenvolvimento
+
+![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/m4ORX3K.png)
+[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/m4ORX3K.png)
 
 ### 2.1.1. Atividades do subprocesso de desenvolvimento
 
@@ -224,6 +230,9 @@ pontos positivos e ao fim apresentar propostas de melhoria para as próximas spr
 
 
 ## 2.2. Subprocesso Requisitos
+
+![Imagem 4 - Subprocesso Requisitos](https://i.imgur.com/idxEZjH.png)
+[Subprocesso Requisitos](https://i.imgur.com/idxEZjH.png)
 
 ### 2.2.1. Atividades do subprocesso de requisitos
 
