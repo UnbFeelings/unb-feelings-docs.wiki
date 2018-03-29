@@ -283,8 +283,8 @@ contrário, volta-se para a etapa de elicitação.
 
 * **Descrição** Planeja-se nessa etapa o que será medido e por que 
 
-* **Responsável** Equipe de Medição
-* **Participantes** _Equipe de Medição_
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
 * **Produto Gerado** Plano de medição
 * **Próxima Atividade** Definir medições
 * **Tarefas**
@@ -292,8 +292,8 @@ contrário, volta-se para a etapa de elicitação.
   * Planejar coletas
 ### 3.1.2. Atividade Definir medições
 *  **Descrição** É definido como serão feitas as medições planejadas anteriormente.
-* **Responsável** Equipe de Medição
-* **Participantes** _Equipe de Medição_
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
 * **Produto Gerado** Métircas
 * **Próxima Atividade** Coletar métricas do processo
 * **Tarefas**
@@ -301,8 +301,8 @@ contrário, volta-se para a etapa de elicitação.
   * Seleção de técnicas de coleta
 ### 3.1.3. Atividade Coletar métricas do processo
 * **Descrição** Nessa etapa são coletadas as métricas do processo, conforme foi definido anteriormente.
-* **Responsável** Equipe de Medição
-* **Participantes** _Equipe de Medição_
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
 * **Produto Gerado** Próxima Atividade Coletar métricas do código
 * **Tarefas**
   * Seleção das métricas
