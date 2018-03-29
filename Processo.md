@@ -7,10 +7,9 @@ O processo de construção do ​ UnBFeelings da empresa ​ GoHorse+ ​ é com
 A comunicação entre os processos está representada no diagrama abaixo, e
 explicitada brevemente em seguida. O detalhamento de cada macro-processo pode ser encontrado em suas respectivas seções.
 
-
 ![Imagem 1- Processo Geral](https://i.imgur.com/cDdzMs5.png)
-[Imagem 1- Processo Geral](https://i.imgur.com/cDdzMs5.png)
 
+[Imagem 1- Processo Geral](https://i.imgur.com/cDdzMs5.png)
 
 ## 1.1. Desenvolvimento
 
