@@ -139,7 +139,6 @@ do problema, e é explicado mais detalhadamente na seção 2.2 deste documento.
 * **Descrição** Nesta etapa é usado o backlog da release com épicos e features para elaborar as
 histórias de usuário que serão desenvolvidas naquela sprint a partir das features, formando
 o backlog da sprint. 
-
 Após o desenvolvimento do backlog da sprint o time de desenvolvimento deve
 planejar a execução dele no decorrer da sprint, critérios como pareamento e pontuação das
 histórias devem ser descritos pelo gerente de projeto da equipe de desenvolvimento.
