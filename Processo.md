@@ -271,7 +271,7 @@ aprovação, caso seja aprovado, então o processo de requisitos está finalizad
 contrário, volta-se para a etapa de elicitação.
 * **Responsável** Equipe de desenvolvimento
 * **Participantes** Jonathan Moraes e equipe de desenvolvimento
-* **Produto Gerado** Backlog validade
+* **Produto Gerado** Backlog validado
 * **Tarefas** Reunir com o cliente e validar os requisitos
 
 # 3. Processo de Medição e Análise
