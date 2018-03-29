@@ -228,7 +228,7 @@ pontos positivos e ao fim apresentar propostas de melhoria para as próximas spr
 
 ### 2.2.1. Atividades do subprocesso de requisitos
 
-#### Elicitar Requisitos
+#### 2.2.1.1. Elicitar Requisitos
 * **Descrição** ​Nesta etapa do processo é realizada uma interação com o cliente, seja por
 reunião, brainstorming ou qualquer outra técnica, e nela deve ser entendido o problema e as
 necessidades do cliente.
@@ -242,7 +242,7 @@ necessidades do cliente.
   * Definir um tema de investimento
   * Elicitar requisitos
 
-#### Analisar Requisitos
+#### 2.2.1.2. Analisar Requisitos
 * **Descrição:** ​Nesta etapa os requisitos são analisados pelos membros para melhor
 compreensão do que será feito.
 * **Responsável** Jonathan Moraes
@@ -251,7 +251,7 @@ de desenvolvimento
 * **Produto Gerado** Entendimento dos Requisitos do Sistema
 * **Próxima Atividade** Refinar Requisitos
 * **Tarefas** Reunir a equipe e discutir os requisitos
-#### Refinar Requisitos
+#### 2.2.1.3. Refinar Requisitos
 * **Descrição** ​Quando o cliente ainda não concorda com tudo que foi definido nos requisitos, estes precisam ser refinados.
 * **Responsável** Jonathan Moraes
 * **Participantes** Jonathan Moraes e Cristiane Ramos
@@ -263,7 +263,7 @@ com as necessidades do cliente
 requisitos elicitados
   * Ajustar os requisitos de acordo com
 o feedback do cliente
-#### Documentar Requisitos
+#### 2.2.1.4. Documentar Requisitos
 * **Descrição:** ​Nesta etapa os conhecimentos adquiridos na fase de elicitação são lapidados e
 documentados no backlog do produto, onde serão definidas todas as features do projeto.
 * **Responsável** Jonathan Moraes
@@ -272,7 +272,7 @@ documentados no backlog do produto, onde serão definidas todas as features do p
 requisitos do sistema
 * **Próxima Atividade** Validar Requisitos
 * **Tarefas** Elaborar um documento e registrar tudo aquilo que convém/é necessário a respeito dos requisitos do sistema
-#### Validar Requisitos
+#### 2.2.1.5. Validar Requisitos
 * **Descrição:** ​Após elaborar o backlog o mesmo deve ser mostrado ao cliente para sua
 aprovação, caso seja aprovado, então o processo de requisitos está finalizado, caso
 contrário, volta-se para a etapa de elicitação.
@@ -285,7 +285,7 @@ contrário, volta-se para a etapa de elicitação.
 
 ## 3.1. Atividades do subprocesso de medição e análise
 
-### Planejar medições
+### 3.1.1. Planejar medições
 
 * **Descrição** Planeja-se nessa etapa o que será medido e por que 
 
@@ -296,7 +296,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Tarefas**
   * Análise do que será medido
   * Planejar coletas
-### Atividade Definir medições
+### 3.1.2. Atividade Definir medições
 *  **Descrição** É definido como serão feitas as medições planejadas anteriormente.
 * **Responsável** Equipe de Medição
 * **Participantes** _Equipe de Medição_
@@ -305,7 +305,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Tarefas**
   * Seleção das métricas
   * Seleção de técnicas de coleta
-### Atividade Coletar métricas do processo
+### 3.1.3. Atividade Coletar métricas do processo
 * **Descrição** Nessa etapa são coletadas as métricas do processo, conforme foi definido anteriormente.
 * **Responsável** Equipe de Medição
 * **Participantes** _Equipe de Medição_
