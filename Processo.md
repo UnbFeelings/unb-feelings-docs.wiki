@@ -2,13 +2,10 @@
 
 # 1. Processo Geral
 
-## O processo de construção do ​ UnBFeelings da empresa ​ GoHorse ​ é composto por
+O processo de construção do ​ UnBFeelings da empresa ​ GoHorse+ ​ é composto por três macro-processos que se comunicam entre si. São eles: o processo de Desenvolvimento, de Medição e Análise e, por fim, o processo de Garantia da Qualidade.
 
-três macro-processos que se comunicam entre si. São eles: o processo de
-Desenvolvimento, de Medição e Análise e, por fim, o processo de Garantia da Qualidade.
 A comunicação entre os processos está representada no diagrama abaixo, e
-explicitada brevemente em seguida. O detalhamento de cada macro-processo pode ser
-encontrado em suas respectivas seções.
+explicitada brevemente em seguida. O detalhamento de cada macro-processo pode ser encontrado em suas respectivas seções.
 
 
 **Figura 1 - Processo Geral**
@@ -26,7 +23,7 @@ informações coletadas.
 ## 1.2. Medição e Análise
 
 Este processo descreve toda a fase de planejamento, definição, coleta e análise das
-métricas da empresa GoHorse. Além disso, aqui serão elaboradas melhorias nos
+métricas da empresa GoHorse+. Além disso, aqui serão elaboradas melhorias nos
 processos e subprocessos da empresa, com base nas métricas coletadas e nas análises
 realizadas.
 
@@ -38,26 +35,90 @@ de assegurar que o projeto está sendo desenvolvido de acordo com suas especific
 satisfazendo as necessidades do cliente.
 
 
-# 2. Processo
+# 2. Processo do ciclo de desenvolvimento
 
 ## 2.0.1. Atividades do processo
 
-* **Requisitos** ​ Este subprocesso diz respeito a etapa de coleta de requisitos para a
+### 2.0.1.1. Requisitos ​ 
+
+* **Descrição** Este subprocesso diz respeito a etapa de coleta de requisitos para a
 compreensão do problema.
-* **Planejar Release** ​Nesta etapa do processo é elaborado um documento de backlog da
+* **Responsável** Time de desenvolvimento
+* **Participantes** Time de desenvolvimento
+* **Produto Gerado** Backlog do produto
+* **Próxima Atividade** Planejar release
+* **Tarefas** As atividades deste subprocesso estão descritas na sessão 2.2 deste documento.
+
+
+### 2.0.1.2. Planejar Release
+
+* **Descrição** ​Nesta etapa do processo é elaborado um documento de backlog da
 release onde onde estão mapeados épicos e suas respectivas features, esse documento é
 embasado na fase de coleta de requisitos e será melhorado ao início de cada ciclo. Além
 disso, são feitos os planejamentos das auditorias e os treinamentos que acontecerão
 durante este ciclo.
-* **Desenvolvimento** ​Subprocesso de desenvolvimento onde são construídos os incrementos
+* **Responsável** Time de desenvolvimento
+* **Participantes** Time de desenvolvimento
+* **Produto Gerado**
+  * Backlog da release
+  * Planejamento de auditorias
+  * Planejamento de treinamentos
+* **Próxima Atividade** 
+  * Desenvolver
+  * Testar
+  * Realizar daily meeting
+* **Tarefas** 
+  * Planejar os entregáveis da release
+  * Planejar auditorias
+  * Planejar treinamentos
+
+### 2.0.1.3. Desenvolver 
+
+* **Descrição** ​Subprocesso de desenvolvimento onde são construídos os incrementos
 de software.
-* **Treinar novos membros** ​ Nesta etapa do processo os membros de cada área são
+* **Responsável** Time de desenvolvimento
+* **Participantes** Time de desenvolvimento
+* **Produto Gerado**
+  * Incremento de software
+* **Próxima Atividade** 
+  * Fim do projeto ou treinar novos membros
+* **Tarefas** As atividades deste subprocesso estão descritas na seção 2.1 deste documento
+
+### 2.0.1.4. Treinar novos membros
+
+* **Descrição** ​Nesta etapa do processo os membros de cada área são
 responsáveis por passar todas as informações necessárias de suas áreas de trabalho, seja
 desenvolvimento, qualidade ou processo, para que a equipe seguinte continue o trabalho de
 forma efetiva.
-* **Trocar Equipes** ​ Nesta etapa as equipes são trocadas e assumem cada uma seu novo
-papel na elaboração do projeto, reiniciando o ciclo.
+* **Responsável**
+  * Time de desenvolvimento
+  * time de processo
+  * time da garantia da qualidade
+* **Participantes** 
+  * Time de desenvolvimento
+  * time de processo
+  * time da garantia da qualidade
+* **Produto Gerado** Não há
+* **Próxima Atividade** Troca de equipe
+* **Tarefas** Cada equipe deverá treinar a próxima equipe de sua respectiva área.
 
+### 2.0.1.5. Trocar Equipes
+
+* **Descrição** Nesta etapa as equipes são trocadas e assumem cada uma seu novo
+papel na elaboração do projeto, reiniciando o ciclo.
+* **Responsável**
+  * Time de desenvolvimento
+  * time de processo
+  * time da garantia da qualidade
+* **Participantes** 
+  * Time de desenvolvimento
+  * time de processo
+  * time da garantia da qualidade
+* **Produto Gerado** Não há
+* **Próxima Atividade** Requisitos
+* **Tarefas** Rotação dos grupos
+
+ ​ 
 
 ## 2.1. Subprocesso Desenvolvimento
 
@@ -71,14 +132,15 @@ do problema, e é explicado mais detalhadamente na seção 2.2 deste documento.
 * **Participantes** Time de desenvolvimento e ​ _stakeholders._
 * **Produto Gerado** Backlog da Realese.
 * **Próxima Atividade** Planejar Sprint.
-* **Tarefas** As atividades desse subprocesso estão
-descritas na seção 2.2 deste documento.
+* **Tarefas** As atividades desse subprocesso estão descritas na seção 2.2 deste documento.
 
 #### 2.1.1.2 Planejar Sprint
 
 * **Descrição** Nesta etapa é usado o backlog da release com épicos e features para elaborar as
 histórias de usuário que serão desenvolvidas naquela sprint a partir das features, formando
-o backlog da sprint. Após o desenvolvimento do backlog da sprint o time de desenvolvimento deve
+o backlog da sprint. 
+
+Após o desenvolvimento do backlog da sprint o time de desenvolvimento deve
 planejar a execução dele no decorrer da sprint, critérios como pareamento e pontuação das
 histórias devem ser descritos pelo gerente de projeto da equipe de desenvolvimento.
 
@@ -88,7 +150,7 @@ histórias devem ser descritos pelo gerente de projeto da equipe de desenvolvime
 * **Próxima Atividade**
   * Desenvolvimento.
   * Testes.
-  * Realizar dayli meating.
+  * Realizar daily meeting.
 * **Tarefas** 
   * Priorizar itens do backlog do
 produto.
@@ -96,8 +158,8 @@ produto.
   * Definir backlog da sprint.
   * Definir critérios de aceitação.
   * Definir pontuação para as histórias.
-  * Determinar histórias para desenvolvedores.
-#### 2.1.1.3 Desenvolver:
+  * Alocar histórias para desenvolvedores.
+#### 2.1.1.3. Desenvolver
 * **Descrição:**
 Nesta etapa o time de desenvolvimento realiza as histórias contidas no backlog da
 sprint de acordo com o planejamento realizado na atividade de planejamento da sprint.
@@ -108,15 +170,58 @@ sprint de acordo com o planejamento realizado na atividade de planejamento da sp
 * **Tarefas**
   * Analisar historia.
   * Desenvolver historia.
-* **Testar:** ​Em paralelo ao desenvolvimento são também desenvolvidos testes para a
+#### 2.1.1.4. 
+
+* **Descrição:** Testar ​Em paralelo ao desenvolvimento são também desenvolvidos testes para a
 aplicação.
+* **Responsável** Time de desenvolvimento.
+* **Participantes** Time de desenvolvimento.
+* **Produto Gerado** Testes de software.
+* **Próxima Atividade** Revisar Sprint.
+* **Tarefas**
+  * Analisar critérios de aceitação.
+  * Escrever testes baseado nos critérios de aceitação.
+
+#### 2.1.1.4. Realizar Daily Meeting
+
+* **Descrição:** ​Também em paralelo ao desenvolvimento acontecem as reuniões de equipe, também conhecidas como ​ stand up’s, ​ como definidos na metodologia scrum, reuniões diárias com duração de no máximo 20 minutos.
+* **Responsável** Time de desenvolvimento.
+* **Participantes** Time de desenvolvimento.
+* **Produto Gerado** Não há.
+* **Próxima Atividade** Revisar Sprint.
+* **Tarefas**
+  * Informar o que foi feito desde a última reunião
+  * Informar impedimentos encontrados
+  * Informar o que será feito na próxima reunião
 
 
-* **Realizar Daily Meeting** ​Também em paralelo ao desenvolvimento acontecem as reuniões de equipe, também conhecidas como ​ stand up’s, ​ como definidos na metodologia scrum, reuniões diárias com duração de no máximo 20 minutos.
-* **Revisar** ​Detalhar o que foi feito, o que não foi feito, e os motivos que levaram a esses
+#### 2.1.1.4. Revisar
+
+* **Descrição:**Detalhar o que foi feito, o que não foi feito, e os motivos que levaram a esses
 resultados.
-* **Realizar Retrospectiva** ​Apontar problemas e gargalos no desenvolvimento, bem como
+* **Responsável** Time de desenvolvimento.
+* **Participantes** Time de desenvolvimento.
+* **Produto Gerado** Backlog da sprint refinado.
+* **Próxima Atividade** Revisar retrospectiva.
+* **Tarefas**
+  * Verificar documentos de histórias de usuário concluídas
+  * Verificar e documentar dívidas técnicas
+
+
+* **Realizar Retrospectiva** ​
+
+* **Descrição:** ​Apontar problemas e gargalos no desenvolvimento, bem como
 pontos positivos e ao fim apresentar propostas de melhoria para as próximas sprints.
+* **Responsável** Time de desenvolvimento.
+* **Participantes** Time de desenvolvimento.
+* **Produto Gerado** Relatório da retrospectiva.
+* **Próxima Atividade** Requisitos ou fim.
+* **Tarefas**
+  * Analisar pontos positivos da sprint
+  * Analisar pontos negativos da sprint
+  * Identificar necessidades de melhoria
+  * Documentar propostas de melhoria
+
 
 ## 2.2. Subprocesso Requisitos
 
