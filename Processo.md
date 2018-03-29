@@ -20,7 +20,11 @@ Desenvolvimento, de Medição e Análise e, por fim, o processo de Garantia da Q
 A comunicação entre os processos está representada no diagrama abaixo, e
 explicitada brevemente em seguida. O detalhamento de cada macro-processo pode ser
 encontrado em suas respectivas seções.
+
+
 **Figura 1 - Processo Geral**
+
+
 
 ## 1.1. Desenvolvimento
 
