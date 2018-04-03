@@ -294,7 +294,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** Backlog validado
 * **Tarefas** Reunir com o cliente e validar os requisitos
 
-# 3. Subrocesso de Medição e Análise
+# 3. Subprocesso de Medição e Análise
 
 ![suprocesso de medição](https://i.imgur.com/9RFZRlI.png)
 [subprocesso de medição](https://i.imgur.com/9RFZRlI.png)
