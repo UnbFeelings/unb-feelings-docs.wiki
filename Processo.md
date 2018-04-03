@@ -36,8 +36,8 @@ satisfazendo as necessidades do cliente.
 
 # 2. Processo do ciclo de desenvolvimento
 
-![Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/tEVgd68.png)
-[Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/tEVgd68.png)
+![Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/au1gcTZ.png)
+[Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/au1gcTZ.png)
 
 ## 2.0.1. Atividades do processo
 
@@ -124,8 +124,8 @@ papel na elaboração do projeto, reiniciando o ciclo.
 
 ## 2.1. Subprocesso Desenvolvimento
 
-![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/23V2EUo.png)
-[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/23V2EUo.png)
+![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/tEVgd68.png)
+[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/tEVgd68.png)
 
 ### 2.1.1. Atividades do subprocesso de desenvolvimento
 
