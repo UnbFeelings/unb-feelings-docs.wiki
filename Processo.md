@@ -294,14 +294,16 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** Backlog validado
 * **Tarefas** Reunir com o cliente e validar os requisitos
 
-# 3. Processo de Medição e Análise
+# 3. Subrocesso de Medição e Análise
+
+![suprocesso de medição](https://i.imgur.com/9RFZRlI.png)
+[subprocesso de medição](https://i.imgur.com/9RFZRlI.png)
 
 ## 3.1. Atividades do subprocesso de medição e análise
 
 ### 3.1.1. Planejar medições
 
-* **Descrição** Planeja-se nessa etapa o que será medido e por que 
-
+* **Descrição** Planeja-se nessa etapa o que será medido e por que
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo
 * **Produto Gerado** Plano de medição
@@ -309,33 +311,66 @@ contrário, volta-se para a etapa de elicitação.
 * **Tarefas**
   * Análise do que será medido
   * Planejar coletas
+
 ### 3.1.2. Atividade Definir medições
+
 *  **Descrição** É definido como serão feitas as medições planejadas anteriormente.
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo
-* **Produto Gerado** Métircas
+* **Produto Gerado** Plano de medição refinado
 * **Próxima Atividade** Coletar métricas do processo
 * **Tarefas**
   * Seleção das métricas
   * Seleção de técnicas de coleta
+
 ### 3.1.3. Atividade Coletar métricas do processo
+
 * **Descrição** Nessa etapa são coletadas as métricas do processo, conforme foi definido anteriormente.
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo
-* **Produto Gerado** Próxima Atividade Coletar métricas do código
+* **Produto Gerado** Métricas do Processo
 * **Tarefas**
   * Seleção das métricas
   * Seleção de técnicas de coleta
-* **Coletar métricas do código:** ​Nessa etapa são coletadas as métricas referentes ao código,
+  * Coleta de métricas
+
+### 3.1.4. Atividade Coletar Métricas do Código
+
+* **Descrição** ​Nessa etapa são coletadas as métricas referentes ao código,
 conforme foi definido anteriormente.
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
+* **Produto Gerado** Métricas de código
+* **Tarefas**
+  * Seleção das métricas
+  * Seleção de técnicas de coleta
+  * Coleta de métricas
 
+### 3.1.5. Atividade Analisar Métricas
 
-* **Analisar métricas:** ​Utiliza-se os dados obtidos das coletas para se realizar a análise das
+* **Descrição** ​Utiliza-se os dados obtidos das coletas para se realizar a análise das
 métricas.
-* **Gerar relatório:** ​Gera-se um relatório especificando quais foram as métricas que
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
+* **Produto Gerado** Documentação da análise das métricas
+* **Tarefas** Documentar a análise das métricas
+
+### 3.1.6. Atividade Gerar Relatório 
+
+* **Descrição** ​​Gera-se um relatório especificando quais foram as métricas que
 apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado.
-* **Ação referente à métrica abaixo do esperado:** ​Nessa fase são realizadas as ações que
-serão tomadas caso exista alguma métrica que esteja abaixo do valor satisfatório.
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
+* **Produto Gerado** Relatório de desenpenho
+* **Tarefas** Verificar quais análises então dentro e quais estão fora do esperado.
+
+### 3.1.6. Atividade Ação Referente à Valor de Métrica Insatisfatório
+
+* **Descrição** Nessa fase são realizadas as ações que serão tomadas caso exista alguma métrica que esteja abaixo do valor satisfatório.
+* **Responsável** Equipe de qualidade
+* **Participantes** Equipe de processo e Equipe de qualidade
+* **Produto Gerado** Melhoria da qualidade do processo ou do produto
+* **Tarefas** Definir medidas de melhoria
 
 # 4. Processo de Garantia da Qualidade
 
