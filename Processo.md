@@ -220,12 +220,24 @@ pontos positivos e ao fim apresentar propostas de melhoria para as próximas spr
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
 * **Produto Gerado** Relatório da retrospectiva.
-* **Próxima Atividade** Requisitos ou fim.
+* **Próxima Atividade** Medição.
 * **Tarefas**
   * Analisar pontos positivos da sprint
   * Analisar pontos negativos da sprint
   * Identificar necessidades de melhoria
   * Documentar propostas de melhoria
+
+#### 2.1.1.6. Medição ​
+
+* **Descrição:** ​Realizar subprocesso de medição do projeto.
+* **Responsável** Time de processo.
+* **Participantes** Time de processo.
+* **Produto Gerado** Dados da medição e proposta de melhoria.
+* **Próxima Atividade** Requisitos ou fim.
+* **Tarefas**
+  * Analisar o software e o processo para coletar métricas
+  * Analisar métricas
+  * Levantar propostas de melhoria no processo e no desenvolvimento com base nos dados da medição
 
 
 ## 2.2. Subprocesso Requisitos
