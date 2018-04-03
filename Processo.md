@@ -36,8 +36,8 @@ satisfazendo as necessidades do cliente.
 
 # 2. Processo do ciclo de desenvolvimento
 
-![Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/TbgjmGv.png)
-[Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/TbgjmGv.png)
+![Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/tEVgd68.png)
+[Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/tEVgd68.png)
 
 ## 2.0.1. Atividades do processo
 
@@ -220,25 +220,12 @@ pontos positivos e ao fim apresentar propostas de melhoria para as próximas spr
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
 * **Produto Gerado** Relatório da retrospectiva.
-* **Próxima Atividade** Medição.
+* **Próxima Atividade** Requisitos ou fim.
 * **Tarefas**
   * Analisar pontos positivos da sprint
   * Analisar pontos negativos da sprint
   * Identificar necessidades de melhoria
   * Documentar propostas de melhoria
-
-#### 2.1.1.6. Medição ​
-
-* **Descrição:** ​Realizar subprocesso de medição do projeto.
-* **Responsável** Time de processo.
-* **Participantes** Time de processo.
-* **Produto Gerado** Dados da medição e proposta de melhoria.
-* **Próxima Atividade** Requisitos ou fim.
-* **Tarefas**
-  * Analisar o software e o processo para coletar métricas
-  * Analisar métricas
-  * Levantar propostas de melhoria no processo e no desenvolvimento com base nos dados da medição
-
 
 ## 2.2. Subprocesso Requisitos
 
@@ -294,10 +281,10 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** Backlog validado
 * **Tarefas** Reunir com o cliente e validar os requisitos
 
-# 3. Subprocesso de Medição e Análise
+# 3. Processo de Medição e Análise
 
-![suprocesso de medição](https://i.imgur.com/9RFZRlI.png)
-[subprocesso de medição](https://i.imgur.com/9RFZRlI.png)
+![suprocesso de medição](https://i.imgur.com/CoQxt7g.png)
+[subprocesso de medição](https://i.imgur.com/CoQxt7g.png)
 
 ## 3.1. Atividades do subprocesso de medição e análise
 
@@ -371,6 +358,14 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Participantes** Equipe de processo e Equipe de qualidade
 * **Produto Gerado** Melhoria da qualidade do processo ou do produto
 * **Tarefas** Definir medidas de melhoria
+
+### 3.1.7. Atividade Relatório Final de Medição
+
+* **Descrição** Nesta fase é realizado um documento final dizendo qual o estado atual do projeto em relação as suas métricas
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo e Equipe de qualidade
+* **Produto Gerado** Relatório final
+* **Tarefas** Escrever o relatório
 
 # 4. Processo de Garantia da Qualidade
 
