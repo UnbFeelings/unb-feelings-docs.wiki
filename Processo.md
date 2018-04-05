@@ -1,6 +1,6 @@
 # Go Horse+
 
-# Summary
+## Summary
 
 - [1. Processo Geral](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#1-processo-geral)
 
@@ -408,6 +408,28 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 [GQM Produto](images/GQM_Produto_p1.png)
 
 #### 4.2.1.1 Objetivo 1 - Garantir que o software atende as necessidades do cliente
+
+|       **Métrica**       | **Nº de features por testes de aceitação** |
+|:------------------------|:-------------------------------------------|
+| Objetivo de Medição     |                                            |
+| Descrição               |                                            |
+| Fórmula                 |                                            |
+| Escala                  |                                            |
+| Coleta                  |                                            |
+| Procedimento            |                                            |
+| Análise                 |                                            |
+| Providência             |                                            |
+
+|       **Métrica**       | **% de critérios de aceitação concluídos** |
+|:------------------------|:-------------------------------------------|
+| Objetivo de Medição     |                                            |
+| Descrição               |                                            |
+| Fórmula                 |                                            |
+| Escala                  |                                            |
+| Coleta                  |                                            |
+| Procedimento            |                                            |
+| Análise                 |                                            |
+| Providência             |                                            |
 
 ### 4.2.2 Garantir a manuteabilidade
 
