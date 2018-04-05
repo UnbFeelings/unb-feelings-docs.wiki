@@ -41,7 +41,7 @@ satisfazendo as necessidades do cliente.
 
 ## 2.0.1. Atividades do processo
 
-### 2.0.1.1. Requisitos ​ 
+### 2.0.1.1. Requisitos ​
 
 * **Descrição** Este subprocesso diz respeito a etapa de coleta de requisitos para a
 compreensão do problema.
@@ -65,16 +65,16 @@ durante este ciclo.
   * Backlog da release
   * Planejamento de auditorias
   * Planejamento de treinamentos
-* **Próxima Atividade** 
+* **Próxima Atividade**
   * Desenvolver
   * Testar
   * Realizar daily meeting
-* **Tarefas** 
+* **Tarefas**
   * Planejar os entregáveis da release
   * Planejar auditorias
   * Planejar treinamentos
 
-### 2.0.1.3. Desenvolver 
+### 2.0.1.3. Desenvolver
 
 * **Descrição** ​Subprocesso de desenvolvimento onde são construídos os incrementos
 de software.
@@ -82,7 +82,7 @@ de software.
 * **Participantes** Time de desenvolvimento
 * **Produto Gerado**
   * Incremento de software
-* **Próxima Atividade** 
+* **Próxima Atividade**
   * Fim do projeto ou treinar novos membros
 * **Tarefas** As atividades deste subprocesso estão descritas na seção 2.1 deste documento
 
@@ -96,7 +96,7 @@ forma efetiva.
   * Time de desenvolvimento
   * time de processo
   * time da garantia da qualidade
-* **Participantes** 
+* **Participantes**
   * Time de desenvolvimento
   * time de processo
   * time da garantia da qualidade
@@ -112,7 +112,7 @@ papel na elaboração do projeto, reiniciando o ciclo.
   * Time de desenvolvimento
   * time de processo
   * time da garantia da qualidade
-* **Participantes** 
+* **Participantes**
   * Time de desenvolvimento
   * time de processo
   * time da garantia da qualidade
@@ -120,7 +120,7 @@ papel na elaboração do projeto, reiniciando o ciclo.
 * **Próxima Atividade** Requisitos
 * **Tarefas** Rotação dos grupos
 
- ​ 
+ ​
 
 ## 2.1. Subprocesso Desenvolvimento
 
@@ -143,7 +143,7 @@ do problema, e é explicado mais detalhadamente na seção 2.2 deste documento.
 
 * **Descrição** Nesta etapa é usado o backlog da release com épicos e features para elaborar as
 histórias de usuário que serão desenvolvidas naquela sprint a partir das features, formando
-o backlog da sprint. 
+o backlog da sprint.
 Após o desenvolvimento do backlog da sprint o time de desenvolvimento deve
 planejar a execução dele no decorrer da sprint, critérios como pareamento e pontuação das
 histórias devem ser descritos pelo gerente de projeto da equipe de desenvolvimento.
@@ -155,7 +155,7 @@ histórias devem ser descritos pelo gerente de projeto da equipe de desenvolvime
   * Desenvolvimento.
   * Testes.
   * Realizar daily meeting.
-* **Tarefas** 
+* **Tarefas**
   * Priorizar itens do backlog do
 produto.
   * Dividir funcionalidades em história de usuários.
@@ -242,7 +242,7 @@ necessidades do cliente.
 * **Participantes** Equipe de desenvolvimento e Jonathan Moraes
 * **Produto Gerado** Lista informal de requisitos
 * **Próxima Atividade** Analisar Requisitos
-* **Tarefas** 
+* **Tarefas**
   * Reunir com o cliente
   * Entender o problema
   * Elicitar requisitos
@@ -342,7 +342,7 @@ métricas.
 * **Produto Gerado** Documentação da análise das métricas
 * **Tarefas** Documentar a análise das métricas
 
-### 3.1.6. Atividade Gerar Relatório 
+### 3.1.6. Atividade Gerar Relatório
 
 * **Descrição** ​​Gera-se um relatório especificando quais foram as métricas que
 apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado.
@@ -369,4 +369,19 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 
 # 4. Processo de Garantia da Qualidade
 
+## 4.1 GQM do Processo
+
+![GQM Processo](images/GQM_Processo.png)
+[GQM Processo](images/GQM_Processo.png)
+
+## 4.2 GQM do Produto
+
+![GQM Processo](images/GQM Produto_p1.png)
+[GQM Processo](images/GQM Produto_p1.png)
+
+![GQM Processo](images/GQM Produto_p2.png)
+[GQM Processo](images/GQM Produto_p2.png)
+
+![GQM Produto](images/GQM Produto_full.png)
+[GQM Produto](images/GQM Produto_full.png)
 
