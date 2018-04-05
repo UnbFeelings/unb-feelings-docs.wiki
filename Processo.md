@@ -290,10 +290,10 @@ contrário, volta-se para a etapa de elicitação.
 
 ### 3.1.1. Planejar medições
 
-* **Descrição** Planeja-se nessa etapa o que será medido e por que
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
-* **Produto Gerado** Plano de medição
+* **Descrição** Planeja-se nessa etapa o que será medido e porque.
+* **Responsável** Equipe de processo.
+* **Participantes** Equipe de processo.
+* **Produto Gerado** Plano de medição.
 * **Próxima Atividade** Definir medições
 * **Tarefas**
   * Análise do que será medido
@@ -348,7 +348,7 @@ métricas.
 apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado.
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo
-* **Produto Gerado** Relatório de desenpenho
+* **Produto Gerado** Relatório de desempenho
 * **Tarefas** Verificar quais análises então dentro e quais estão fora do esperado.
 
 ### 3.1.6. Atividade Ação Referente à Valor de Métrica Insatisfatório
