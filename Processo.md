@@ -448,17 +448,16 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Análise**:
 * **Providência**: Caso a cobertura total de testes não satisfaça o intervalo determinado, serão necessários esforços de refatoração e elaboração de testes.
 
+##### 4.2.2.1.2 Complexidade Ciclomática
+* **Objetivo de Medição**: Manutenibilidade do código fonte.
+* **Descrição**: É a contagem dos caminhos linearmente independentes ao longo do código fonte, ou seja, o número de decisões que um determinado bloco de código deve realizar.[[1]](https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity)
+* **Fórmula**: $CC = A - N + 2$ Onde $CC$ representa a Complexidade Ciclomática, e é calculado com base em um grafo de fluxo, onde $A$ representa o número de arestas e $N$ o número de nós.
+* **Escala**: Racional
+* **Coleta**: Responsável: Desenvolvedor
+* **Procedimento**: Submissão do código fonte à ferramenta de análise de complexidade ciclomática.
+* **Análise**:
+* **Providência**: Caso a complexidade ciclomática ultrapasse os valores aceitáveis, serão alocados esforços de refatoração dos blocos de código indicados como demasiadamente complexos.
 
-|       **Métrica**       | **Complexidade Ciclomática**      |
-|:------------------------|:----------------------------------|
-| Objetivo de Medição     |                                   |
-| Descrição               |                                   |
-| Fórmula                 |                                   |
-| Escala                  |                                   |
-| Coleta                  |                                   |
-| Procedimento            |                                   |
-| Análise                 |                                   |
-| Providência             |                                   |
 
 |       **Métrica**       | **Segue folha de estilo**         |
 |:------------------------|:----------------------------------|
