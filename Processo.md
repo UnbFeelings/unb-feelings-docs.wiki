@@ -380,7 +380,22 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 ![GQM Produto](images/GQM_Produto_p1.png)
 [GQM Produto](images/GQM_Produto_p1.png)
 
-### 4.2.1 Garantir a manuteabilidade
+#### 4.2.1.1 Objetivo 1 - Garantir que o software atende as necessidades do cliente
+
+### 4.2.2 Garantir a manuteabilidade
 
 ![GQM Produto](images/GQM_Produto_p2.png)
 [GQM Produto](images/GQM_Produto_p2.png)
+
+#### 4.2.2.1 Objetivo 2 - Garantir a manuteabilidade
+
+|       **Métrica**       | **Porcentagem de código testado** |
+|:------------------------|:----------------------------------|
+| Objetivo de Medição     |                                   |
+| Descrição               |                                   |
+| Fórmula                 |                                   |
+| Escala                  |                                   |
+| Coleta                  |                                   |
+| Procedimento            |                                   |
+| Análise                 |                                   |
+| Providência             |                                   |
