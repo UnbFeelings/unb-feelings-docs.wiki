@@ -441,7 +441,7 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Descrição**: Calcula a razão entre as linhas de código testadas e as linhas totais do software.
 * **Fórmula**: $\text{C} = \frac{L_ts}{L_tt}$ onde $L_ts$ representa as linhas de código testadas, e $L_tt$ representa as linhas totais. Esta razão resulta em $C$ C, que representa a cobertura total de testes.
 * **Escala**: Racional
-* **Coleta**: Responsável: Desenvolvedor
+* **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Submissão do código fonte à ferramenta de análise de cobertura de testes.
 * **Análise**:
 * **Providência**: Caso a cobertura total de testes não satisfaça o intervalo determinado, serão necessários esforços de refatoração e elaboração de testes.
@@ -451,7 +451,7 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Descrição**: É a contagem dos caminhos linearmente independentes ao longo do código fonte, ou seja, o número de decisões que um determinado bloco de código deve realizar.[[1]](https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity)
 * **Fórmula**: $CC = A - N + 2$ Onde $CC$ representa a Complexidade Ciclomática, e é calculado com base em um grafo de fluxo, onde $A$ representa o número de arestas e $N$ o número de nós.
 * **Escala**: Racional
-* **Coleta**: Responsável: Desenvolvedor
+* **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Submissão do código fonte à ferramenta de análise de complexidade ciclomática.
 * **Análise**:
 * **Providência**: Caso a complexidade ciclomática ultrapasse os valores aceitáveis, serão alocados esforços de refatoração dos blocos de código indicados como demasiadamente complexos.
@@ -467,14 +467,14 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Providência**:
 
 ##### 4.2.2.1.4 Duplicação de código
-* **Objetivo de Medição**:
-* **Descrição**:
-* **Fórmula**:
-* **Escala**:
-* **Coleta**:
-* **Procedimento**:
-* **Análise**:
-* **Providência**:
+* **Objetivo de Medição**: Manutenibilidade do código fonte.
+* **Descrição**: É a verificação da presença de código duplicado ao longo do código fonte.
+* **Fórmula**: A ferramenta calcula a duplicação de código por meio de AST’s (abstract syntax trees) que possui nós, cada um com um tipo e um conjunto de valores. Ao calcular a duplicação, todos os nós são comparados. Nós com o mesmo tipo, mas valores diferentes, são considerados “similares”, já os nós que possuem o mesmo tipo e os mesmos valores são considerados “duplicados”.
+* **Escala**: Racional
+* **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Submissão do código fonte à ferramenta de análise de duplicação de código.
+* **Análise**: A duplicação de código implica em uma menor manutenibilidade, portanto duplicações e similaridades devem ser eliminadas, exceto em casos onde sejam estritamente necessárias.[[2]](http://aroma.vn/web/wp-content/uploads/2016/11/code-complete-2nd-edition-v413hav.pdf)
+* **Providência**: Deve se aplicar esforços de refatoração nas duplicações e similaridades identificadas.
 
 ##### 4.2.2.1.5 % de endpoints testados
 * **Objetivo de Medição**:
