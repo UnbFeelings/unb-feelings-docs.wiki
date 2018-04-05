@@ -477,14 +477,14 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Providência**: Deve se aplicar esforços de refatoração nas duplicações e similaridades identificadas.
 
 ##### 4.2.2.1.5 % de endpoints testados
-* **Objetivo de Medição**:
-* **Descrição**:
-* **Fórmula**:
-* **Escala**:
-* **Coleta**:
-* **Procedimento**:
-* **Análise**:
-* **Providência**:
+* **Objetivo de Medição**: Manutenibilidade do código fonte.
+* **Descrição**: Porcentagem dos endpoints testados, dando uma maior confiança quando a resiliência da API.
+* **Fórmula**: A ferramenta de conbertura de testes disponibiliza as porcentagems.
+* **Escala**: Racional.
+* **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Sunmissão automatica da cobertura pela ferramenta assim que a build for executada no serviço de inregração continua.
+* **Análise**: Uma baixa cobetura, representa uma maior insegurança quando a capacidade do(a) API/APP de receber mudanças/atualizações em seu código fonte sem que estas mudanças acarretem em alguma(s) área(s) essenciais demonstrando comportamento errorneo e/ou erros em suas respostas.
+* **Providência**: Aumentar a conbertura de testes realizando mais testes.
 
 ##### 4.2.2.1.6 Nº Linhas comentadas por linhas de código
 * **Objetivo de Medição**:
