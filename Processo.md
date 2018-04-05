@@ -399,3 +399,59 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 | Procedimento            |                                   |
 | Análise                 |                                   |
 | Providência             |                                   |
+
+
+|       **Métrica**       | **Complexidade Ciclomática**      |
+|:------------------------|:----------------------------------|
+| Objetivo de Medição     |                                   |
+| Descrição               |                                   |
+| Fórmula                 |                                   |
+| Escala                  |                                   |
+| Coleta                  |                                   |
+| Procedimento            |                                   |
+| Análise                 |                                   |
+| Providência             |                                   |
+
+|       **Métrica**       | **Segue folha de estilo**         |
+|:------------------------|:----------------------------------|
+| Objetivo de Medição     |                                   |
+| Descrição               |                                   |
+| Fórmula                 |                                   |
+| Escala                  |                                   |
+| Coleta                  |                                   |
+| Procedimento            |                                   |
+| Análise                 |                                   |
+| Providência             |                                   |
+
+|       **Métrica**       | **Duplicação de código**          |
+|:------------------------|:----------------------------------|
+| Objetivo de Medição     |                                   |
+| Descrição               |                                   |
+| Fórmula                 |                                   |
+| Escala                  |                                   |
+| Coleta                  |                                   |
+| Procedimento            |                                   |
+| Análise                 |                                   |
+| Providência             |                                   |
+
+|       **Métrica**       | **% de endpoints testados**       |
+|:------------------------|:----------------------------------|
+| Objetivo de Medição     |                                   |
+| Descrição               |                                   |
+| Fórmula                 |                                   |
+| Escala                  |                                   |
+| Coleta                  |                                   |
+| Procedimento            |                                   |
+| Análise                 |                                   |
+| Providência             |                                   |
+
+|       **Métrica**       | **Nº Linhas comentadas por linhas de código** |
+|:------------------------|:----------------------------------|
+| Objetivo de Medição     |                                   |
+| Descrição               |                                   |
+| Fórmula                 |                                   |
+| Escala                  |                                   |
+| Coleta                  |                                   |
+| Procedimento            |                                   |
+| Análise                 |                                   |
+| Providência             |                                   |
