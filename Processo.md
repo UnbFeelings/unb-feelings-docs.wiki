@@ -438,16 +438,15 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 
 #### 4.2.2.1 Objetivo 2 - Garantir a manuteabilidade
 
-|       **Métrica**       | **Porcentagem de código testado** |
-|:------------------------|:----------------------------------|
-| Objetivo de Medição     |                                   |
-| Descrição               |                                   |
-| Fórmula                 |                                   |
-| Escala                  |                                   |
-| Coleta                  |                                   |
-| Procedimento            |                                   |
-| Análise                 |                                   |
-| Providência             |                                   |
+##### 4.2.2.1.1 Porcentagem de código testado
+* **Objetivo de Medição**: Manutenibilidade do código fonte.
+* **Descrição**: Calcula a razão entre as linhas de código testadas e as linhas totais do software.
+* **Fórmula**: $\text{C} = \frac{L_ts}{L_tt}$ onde $L_ts$ representa as linhas de código testadas, e $L_tt$ representa as linhas totais. Esta razão resulta em $C$ C, que representa a cobertura total de testes.
+* **Escala**: Racional
+* **Coleta**: Responsável: Desenvolvedor
+* **Procedimento**: Submissão do código fonte à ferramenta de análise de cobertura de testes.
+* **Análise**:
+* **Providência**: Caso a cobertura total de testes não satisfaça o intervalo determinado, serão necessários esforços de refatoração e elaboração de testes.
 
 
 |       **Métrica**       | **Complexidade Ciclomática**      |
