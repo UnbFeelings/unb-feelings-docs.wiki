@@ -409,27 +409,25 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 
 #### 4.2.1.1 Objetivo 1 - Garantir que o software atende as necessidades do cliente
 
-|       **Métrica**       | **Nº de features por testes de aceitação** |
-|:------------------------|:-------------------------------------------|
-| Objetivo de Medição     |                                            |
-| Descrição               |                                            |
-| Fórmula                 |                                            |
-| Escala                  |                                            |
-| Coleta                  |                                            |
-| Procedimento            |                                            |
-| Análise                 |                                            |
-| Providência             |                                            |
+##### 4.2.1.1.1 Nº de features por testes de aceitação
+* **Objetivo de Medição**:
+* **Descrição**:
+* **Fórmula**:
+* **Escala**:
+* **Coleta**:
+* **Procedimento**:
+* **Análise**:
+* **Providência**:
 
-|       **Métrica**       | **% de critérios de aceitação concluídos** |
-|:------------------------|:-------------------------------------------|
-| Objetivo de Medição     |                                            |
-| Descrição               |                                            |
-| Fórmula                 |                                            |
-| Escala                  |                                            |
-| Coleta                  |                                            |
-| Procedimento            |                                            |
-| Análise                 |                                            |
-| Providência             |                                            |
+##### 4.2.1.1.2 % de critérios de aceitação concluídos
+* **Objetivo de Medição**:
+* **Descrição**:
+* **Fórmula**:
+* **Escala**:
+* **Coleta**:
+* **Procedimento**:
+* **Análise**:
+* **Providência**:
 
 ### 4.2.2 Garantir a manuteabilidade
 
@@ -458,47 +456,42 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Análise**:
 * **Providência**: Caso a complexidade ciclomática ultrapasse os valores aceitáveis, serão alocados esforços de refatoração dos blocos de código indicados como demasiadamente complexos.
 
+##### 4.2.2.1.3 Segue folha de estilo
+* **Objetivo de Medição**:
+* **Descrição**:
+* **Fórmula**:
+* **Escala**:
+* **Coleta**:
+* **Procedimento**:
+* **Análise**:
+* **Providência**:
 
-|       **Métrica**       | **Segue folha de estilo**         |
-|:------------------------|:----------------------------------|
-| Objetivo de Medição     |                                   |
-| Descrição               |                                   |
-| Fórmula                 |                                   |
-| Escala                  |                                   |
-| Coleta                  |                                   |
-| Procedimento            |                                   |
-| Análise                 |                                   |
-| Providência             |                                   |
+##### 4.2.2.1.4 Duplicação de código
+* **Objetivo de Medição**:
+* **Descrição**:
+* **Fórmula**:
+* **Escala**:
+* **Coleta**:
+* **Procedimento**:
+* **Análise**:
+* **Providência**:
 
-|       **Métrica**       | **Duplicação de código**          |
-|:------------------------|:----------------------------------|
-| Objetivo de Medição     |                                   |
-| Descrição               |                                   |
-| Fórmula                 |                                   |
-| Escala                  |                                   |
-| Coleta                  |                                   |
-| Procedimento            |                                   |
-| Análise                 |                                   |
-| Providência             |                                   |
+##### 4.2.2.1.5 % de endpoints testados
+* **Objetivo de Medição**:
+* **Descrição**:
+* **Fórmula**:
+* **Escala**:
+* **Coleta**:
+* **Procedimento**:
+* **Análise**:
+* **Providência**:
 
-|       **Métrica**       | **% de endpoints testados**       |
-|:------------------------|:----------------------------------|
-| Objetivo de Medição     |                                   |
-| Descrição               |                                   |
-| Fórmula                 |                                   |
-| Escala                  |                                   |
-| Coleta                  |                                   |
-| Procedimento            |                                   |
-| Análise                 |                                   |
-| Providência             |                                   |
-
-|       **Métrica**       | **Nº Linhas comentadas por linhas de código** |
-|:------------------------|:----------------------------------|
-| Objetivo de Medição     |                                   |
-| Descrição               |                                   |
-| Fórmula                 |                                   |
-| Escala                  |                                   |
-| Coleta                  |                                   |
-| Procedimento            |                                   |
-| Análise                 |                                   |
-| Providência             |                                   |
+##### 4.2.2.1.6 Nº Linhas comentadas por linhas de código
+* **Objetivo de Medição**:
+* **Descrição**:
+* **Fórmula**:
+* **Escala**:
+* **Coleta**:
+* **Procedimento**:
+* **Análise**:
+* **Providência**:
