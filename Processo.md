@@ -457,14 +457,14 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Providência**: Caso a complexidade ciclomática ultrapasse os valores aceitáveis, serão alocados esforços de refatoração dos blocos de código indicados como demasiadamente complexos.
 
 ##### 4.2.2.1.3 Segue folha de estilo
-* **Objetivo de Medição**:
-* **Descrição**:
-* **Fórmula**:
-* **Escala**:
-* **Coleta**:
-* **Procedimento**:
+* **Objetivo de Medição**: Manutenibilidade do código fonte.
+* **Descrição**: O código escrito está seguindo corretamente a folha de estilo utilizada pela comunidade de desenvolvedores da tecnologia(s) utilizada(s).
+* **Fórmula**: Nº errors apontados pela ferramenta de guia de estilo. EX: flake8 error log
+* **Escala**: Absoluta
+* **Coleta**: Responsável: Equipe de medição e/ou Equipe de desenvolvimento.
+* **Procedimento**: Submissão do código fonte à ferramenta de análise estática de lint.
 * **Análise**:
-* **Providência**:
+* **Providência**: Deve se aplicar esforços de refatoração nos erros indicados
 
 ##### 4.2.2.1.4 Duplicação de código
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
