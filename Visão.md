@@ -42,49 +42,59 @@
 
 |Data | Versão | Descrição | Autores |
 |  ---  |  ---  |  ---  |  ---  |
+|08/04/2018 | 0.0.1 | Abertura do documento | Mariana de Souza Mendes |
+|08/04/2018 | 0.0.3 | Introdução e posicionamento | Mariana de Souza Mendes |
 
 
 ## 1: Introdução
 
 ### 1.1	Propósito
 
+O propósito deste documento é definir e especificar, de maneira ampla, as características pertinentes à aplicação solicitada pelo stakeholders do projeto. Este documento possui como objetivo definir o escopo, os recursos e o público alvo, que serão englobados pelo sistema, além das razões que levam às necessidades do mesmo. Visa explicar detalhes sobre a aplicação a ser desenvolvida: suas características, funcionalidades, como os usuários se relacionam nesse meio e possíveis restrições no desenvolvimento.
+
 ### 1.2	Escopo
+O __UnB Feelings__ foi inspirado em hashtags utilizadas em redes sociais (como [Twitter](https://twitter.com/), [Facebook](https://www.facebook.com/) e [Instagram](https://www.instagram.com/)) para descrever situações típicas ou excêntricas que aconteceram na universidade.
+O software possui como objetivo diagnosticar o estado psicológico de alunos e professores da Universidade de Brasília através de notificações voluntárias e de forma anonima para que o aluno ou professor não se sinta constrangido.
 
 ### 1.3	Definições, acrônimos e abreviações
 
 | Abreviação | Definição |
 | --------   | ------    |
+|  UnB	| Universidade de Brasília |
 
 
 ### 1.4 Referências
 
-
 ### 1.5 Visão Geral
+
+Este documento está organizado de maneira a se compreender primeiramente as funções e objetivos do projeto, seguidos pelos perfis de usuário e equipe de desenvolvimento. Por fim, são descritas as características técnicas da aplicação. Está organizado em: posicionamento, descrição da parte interessada e do usuário, visão geral e recursos do produto, restrições, faixas de qualidade, procedência e prioridade, requisitos e documentação do produto e apêndice.
 
 ## 2: Posicionamento
 
 ### 2.1 Oportunidade de Negócios
+
+O UnB Feelings busca diagnosticar o estado psicológico de alunos e professores da Universidade de Brasília através de notificações voluntárias e compartilhá-las de forma anonima para que ninguém se sinta envergonhado e que os alunos ou professores possam ver que outras pessoas também podem sentir o mesmo. Também busca descrever situações típicas ou excêntricas que aconteceram na universidade.
 
 
 ### 2.2 Instrução do Problema
 
 |  |  |
 |---|---|
-|**O problema é que**||
-|**O que afeta**||
-|**Isso causa**||
-|**E uma possível solução é**||
+|**O problema é que**| a faculdade mexe bastante com o psicológico dos alunos e/ou professores |
+|**O que afeta**| o próprio psicológico, o andamento das disciplinas e a convivência na faculdade |
+|**Isso causa**| problemas psicológicos, desinteresse nas matérias e na faculdade |
+|**E uma possível solução é**| a criação de um software que buscará diagnosticar o estado psicológico do usuário e de forma anonima irá compartilhar isso.|
 
 ### 2.3 Instrução de Posição do Produto
 
 
 |  |  |
 |--------|--------|
-|**Para** ||
-|**Que**| |
-|**O**| |
-|**É uma**||
-|**Diferente**||
+|**Para** | Alunos, professores e/ou funcionários |
+|**Que**| que necessitam compartilhar o sentimento trazido pela faculdade |
+|**O**| UnB Feelings |
+|**É uma**| uma ferramenta que disponibiliza ao usuário a opção de compartilhar esse sentimento de forma anonima acerca de uma aula e/ou sobre o seu dia na faculdade. O usuário também pode ver seu próprio diagnóstico e assim analisar o dia ou aula que lhe causa mais estresse. O usuário também pode visualizar o sentimento de outros e apoiá-la. |
+|**Diferente**| de outras ferramentas e das próprias redes sociais onde o usuário não consegue compartilhar algo de forma anonima e também não consegue um diagnóstico dos seus sentimentos. |
 
 ***
 ## 3:  Descrições da Parte Interessada e do Usuário
@@ -99,8 +109,13 @@
 
 | Nome | Descrição | Parte Interessada |
 |------|-----------|-------------------|
+| Aluno(a) | Estudante da UnB | Usuário |
+| Professor(a) | Professor da UnB | Usuário |
+| Funcionário(a) | Funcionário da UnB | Usuário |
 
 ### 3.3 Ambiente do Usuário
+
+O acesso aos serviços da aplicação poderá ser feito por navegadores de internet, como o Mozilla Firefox, Google Chrome, Apple Safari.
 
 ### 3.4 Perfis das Partes Interessadas
 
