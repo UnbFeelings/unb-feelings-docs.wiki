@@ -25,7 +25,10 @@
 ## 2. Representação da Arquitetura  
 <div align="justify">Para desenvolver o projeto serão utilizados dois modelos de arquitetura, um no desenvolvimento da API REST e outro no desenvolvimento da aplicação front-end.
 No desenvolvimento da API REST será utilizado o framework Django em conjunto com o Django REST framework. O Django é um framework que utiliza da arquitetura MTV (Model-Template-View). Porém, no projeto não utilizaremos a camada template do Django, pois o React fará esse papel. Essa ligação entre o React e a API REST, será feita através de métodos do protocolo HTTP através da URL.
-</div>  
+</div>
+
+![](https://i.imgur.com/8zbPwsy.png)
+![](https://i.imgur.com/jalFLNB.png)
 
 ## 3. Metas e Restrições da Arquitetura
 ### 3.1. Metas  
