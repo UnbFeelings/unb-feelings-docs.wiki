@@ -44,7 +44,7 @@
 |  ---  |  ---  |  ---  |  ---  |
 |08/04/2018 | 0.0.1 | Abertura do documento | Mariana de Souza Mendes |
 |08/04/2018 | 0.0.3 | Introdução e posicionamento | Mariana de Souza Mendes |
-
+|12/04/2018 | 0.0.5 | Descrição da parte interessada e do usuário | Mariana de Souza Mendes |
 
 ## 1: Introdução
 
@@ -104,6 +104,9 @@ O UnB Feelings busca diagnosticar o estado psicológico de alunos e professores 
 
 | Nome | Descrição | Responsabilidade |
 |------|------------|-----------------|
+|Equipe de Desenvolvimento|Estudantes da Universidade de Brasília da disciplina Métodos de Desenvolvimento de Software|Participar de forma ativa, implementando o software descrito neste documento.|
+|  |  |
+|Clientes|Alunos(as), professores(as) e funcionários da Universidade de Brasília|Fazer o uso da aplicação|
 
 ### 3.2  Resumo do Usuário
 
@@ -119,7 +122,67 @@ O acesso aos serviços da aplicação poderá ser feito por navegadores de inter
 
 ### 3.4 Perfis das Partes Interessadas
 
+#### 3.4.1 Equipe de desenvolvimento
+
+|   |  |
+|------------------------|--------------------|
+| **Representantes** | Eliseu Egewarth, Gabriela Gama, Halê Valente, Renata Souza, Victor Arnaud, Mariana Mendes|
+| **Descrição** | Desenvolvedores |
+| **Tipo** | Estudantes da Universidade de Brasília da disciplina de Métodos de Desenvolvimento de Software |
+| **Responsabilidade** | Desenvolvimento e Implementação da aplicação
+| **Critério de sucesso** | Entregar o software com todas as suas funcionalidades dentro do prazo |
+| **Envolvimento** | Alto |
+| **Comentários ou problemas** | Dificuldades com o uso de novas ferramentas e linguagens de programação. |
+
+#### 3.4.2 - Usuários do Aplicativo
+
+|               |                |
+|---------------|----------------|
+|**Representantes** | Alunos(as), professores(as) e funcionários(as) da Universidade de Brasília |
+| **Descrição**| Usuários que irão usufruir da aplicação e de suas informações.
+|**Tipo** | Alunos(as), professores(as) e funcionários(as) |
+|**Responsabilidade** | Usar a aplicação de forma a divulgar seus sentimentos a cerca da universidade em geral|
+| **Critério de sucesso** | Fazer com que o usuário consiga compartilhar o que sente na faculdade de forma anonima|
+| **Envolvimento** | Alto |
+| **Comentários ou problemas** | - |
+
 ### 3.5 Perfil dos Usuários
+
+#### 3.5.1 - Alunos da UnB
+
+|               |           |
+|---------------|----------|
+| **Representante** | Usuários |
+| **Descrição** | Alunos(as) da UnB |
+| **Tipo** | Usuário |
+| **Responsabilidade** | Usar a aplicação de forma a divulgar seus sentimentos a cerca da universidade em geral|
+| **Critérios de sucesso** | Ser capaz de utilizar o sistema para divulgar seus sentimentos de forma anonima e/ou apoiar outro usuário |
+| **Envolvimento** | Baixo |
+| **Comentários ou Problemas** | - |
+
+#### 3.5.2 - Professores(as) da UnB
+
+|               |           |
+|---------------|----------|
+| **Representante** | Usuários |
+| **Descrição** | Professores(as) da UnB |
+| **Tipo** | Usuário |
+| **Responsabilidade** | Usar a aplicação de forma a divulgar seus sentimentos a cerca da universidade em geral|
+| **Critérios de sucesso** | Ser capaz de utilizar o sistema para divulgar seus sentimentos de forma anonima e/ou apoiar outro usuário |
+| **Envolvimento** | Baixo |
+| **Comentários ou Problemas** | - |
+
+#### 3.5.3 - Funcionários(as) da UnB
+
+|               |           |
+|---------------|----------|
+| **Representante** | Usuários |
+| **Descrição** | Funcionários(as) da UnB |
+| **Tipo** | Usuário |
+| **Responsabilidade** | Usar a aplicação de forma a divulgar seus sentimentos a cerca da universidade em geral|
+| **Critérios de sucesso** | Ser capaz de utilizar o sistema para divulgar seus sentimentos de forma anonima e/ou apoiar outro usuário |
+| **Envolvimento** | Baixo |
+| **Comentários ou Problemas** | - |
 
 
 ### 3.6 Principais Necessidades da Parte Interessada ou do Usuário
