@@ -31,13 +31,13 @@ No desenvolvimento da API REST será utilizado o framework Django em conjunto co
 <div align="justify">O produto deverá ser capaz de manter as publicações anônimas e também deverá suportar o acesso de qualquer dispositivo com acesso a internet. O software deve possuir testes que validem suas funcionalidades e deve atender aos requisitos não funcionais.</div>  
 
 ### 3.2. Restrições  
-* <div align="justify">O desenvolvimento do sistema será dividido em back-end e front-end. O back-end será desenvolvido em python, versão 3.6, com a framework de Django Rest Framework, versão 3.3.7. 
+<div align="justify"> O desenvolvimento do sistema será dividido em back-end e front-end. O back-end será desenvolvido em python, versão 3.6, com a framework de Django Rest Framework, versão 3.3.7. 
 </div>  
 
-* <div align="justify">O front-end do projeto será desenvolvido em javascript, utilizado o framework React. Para utilização do sistema o usuário deverá possuir conexão com a internet.
+<div align="justify"> O front-end do projeto será desenvolvido em javascript, utilizado o framework React. Para utilização do sistema o usuário deverá possuir conexão com a internet.
 </div>  
 
-## 4. Desempenho  
+## 4. Desempenho   
 <div align="justify">O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas a partir dos filtros utilizados durante as buscas das publicações.</div>     
 
 ## 5. Qualidade  
