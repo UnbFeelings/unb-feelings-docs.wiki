@@ -9,8 +9,9 @@
 3. [Metas e Restrições da Arquitetura](#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)   
     3.1 [Metas](#31-metas)      
     3.2 [Restrições](#32-restri%C3%A7%C3%B5es)
-4. [Desempenho](#4-desempenho)          
-5. [Qualidade](#5-qualidade)     
+4. [Visão Lógica](#4-visão-lógica)
+5. [Desempenho](#5-desempenho)          
+6. [Qualidade](#6-qualidade)     
 ***
 ## 1. Introdução
 ### 1.1. Finalidade
@@ -37,8 +38,14 @@ No desenvolvimento da API REST será utilizado o framework Django em conjunto co
 <div align="justify"> O front-end do projeto será desenvolvido em javascript, utilizado o framework React. Para utilização do sistema o usuário deverá possuir conexão com a internet.
 </div>  
 
-## 4. Desempenho   
+## 4. Visão Lógica
+
+### 4.1. Diagrama de classes
+
+![Diagrama de classes](https://i.imgur.com/ScfAfbS.png)
+
+## 5. Desempenho   
 <div align="justify">O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas a partir dos filtros utilizados durante as buscas das publicações.</div>     
 
-## 5. Qualidade  
+## 6. Qualidade  
 <div align="justify">O desenvolvimento do sistema deve estar em conformidade a arquitetura proposta pela equipe de desenvolvimento e também deverá respeitar as métricas de qualidade estabelecidas pela equipe de qualidade.</div>  
