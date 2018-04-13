@@ -44,7 +44,7 @@
 
 #### 1.2.2.1 Objetivo 2 - Garantir a manuteabilidade
 
-##### 1.2.2.1.1 Porcentagem de código testado
+##### 1.2.2.1.1 Percentual de código testado
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: Calcula a razão entre as linhas de código testadas e as linhas totais do software.
 * **Fórmula**: $\text{C} = \frac{L_ts}{L_tt}$ onde $L_ts$ representa as linhas de código testadas, e $L_tt$ representa as linhas totais. Esta razão resulta em $C$ C, que representa a cobertura total de testes.
@@ -64,7 +64,7 @@
 * **Análise**:
 * **Providência**: Caso a complexidade ciclomática ultrapasse os valores aceitáveis, serão alocados esforços de refatoração dos blocos de código indicados como demasiadamente complexos.
 
-##### 1.2.2.1.3 Segue folha de estilo
+##### 1.2.2.1.3 Número de erros referentes a folha de estilo proposta
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: O código escrito está seguindo corretamente a folha de estilo utilizada pela comunidade de desenvolvedores da tecnologia(s) utilizada(s).
 * **Fórmula**: Nº errors apontados pela ferramenta de guia de estilo. EX: flake8 error log
@@ -84,7 +84,7 @@
 * **Análise**: A duplicação de código implica em uma menor manutenibilidade, portanto duplicações e similaridades devem ser eliminadas, exceto em casos onde sejam estritamente necessárias.[[2]](http://aroma.vn/web/wp-content/uploads/2016/11/code-complete-2nd-edition-v413hav.pdf)
 * **Providência**: Deve se aplicar esforços de refatoração nas duplicações e similaridades identificadas.
 
-##### 1.2.2.1.5 % de endpoints testados
+##### 1.2.2.1.5 Percentual de endpoints testados
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: Porcentagem dos endpoints testados, dando uma maior confiança quando a resiliência da API.
 * **Fórmula**: A ferramenta de conbertura de testes disponibiliza as porcentagems.
@@ -94,7 +94,7 @@
 * **Análise**: Uma baixa cobetura, representa uma maior insegurança quando a capacidade do(a) API/APP de receber mudanças/atualizações em seu código fonte sem que estas mudanças acarretem em alguma(s) área(s) essenciais demonstrando comportamento errorneo e/ou erros em suas respostas.
 * **Providência**: Aumentar a conbertura de testes realizando mais testes.
 
-##### 1.2.2.1.6 Nº Linhas comentadas por linhas de código
+##### 1.2.2.1.6 Percentual de comentários no código
 * **Objetivo de Medição**:
 * **Descrição**:
 * **Fórmula**:
