@@ -61,7 +61,7 @@ satisfazendo as necessidades do cliente.
 
 ## 2.0.1. Atividades do processo
 
-### 2.0.1.1. Requisitos ​
+### 2.0.1.1. Requisitos ​(da release)
 
 * **Descrição** Este subprocesso diz respeito a etapa de coleta de requisitos para a
 compreensão do problema. São coletados requisitos a nível de Release (épicos, features).
@@ -149,7 +149,7 @@ papel na elaboração do projeto, reiniciando o ciclo.
 
 ### 2.1.1. Atividades do subprocesso de desenvolvimento
 
-#### 2.1.1.1 Requisitos
+#### 2.1.1.1 Requisitos (da sprint)
 
 * **Descrição** Este subprocesso diz respeito a etapa de coleta de requisitos para a compreensão
 do problema, e é explicado mais detalhadamente na seção 2.2 deste documento. Ressalta-se
