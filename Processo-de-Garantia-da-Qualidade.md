@@ -1,20 +1,20 @@
 
-# 4. Processo de Garantia da Qualidade
+# 1. Processo de Garantia da Qualidade
 
-## 4.1 GQM do Processo
+## 1.1 GQM do Processo
 
 ![GQM Processo](images/GQM_Processo.png)
 [GQM Processo](images/GQM_Processo.png)
 
-## 4.2 GQM do Produto
+## 1.2 GQM do Produto
 
-### 4.2.1 Garantir que o software atende as necessidades do cliente
+### 1.2.1 Garantir que o software atende as necessidades do cliente
 ![GQM Produto](images/GQM_Produto_p1.png)
 [GQM Produto](images/GQM_Produto_p1.png)
 
-#### 4.2.1.1 Objetivo 1 - Garantir que o software atende as necessidades do cliente
+#### 1.2.1.1 Objetivo 1 - Garantir que o software atende as necessidades do cliente
 
-##### 4.2.1.1.1 Nº de features por testes de aceitação
+##### 1.2.1.1.1 Nº de features por testes de aceitação
 * **Objetivo de Medição**:
 * **Descrição**:
 * **Fórmula**:
@@ -24,7 +24,7 @@
 * **Análise**:
 * **Providência**:
 
-##### 4.2.1.1.2 % de critérios de aceitação concluídos
+##### 1.2.1.1.2 % de critérios de aceitação concluídos
 * **Objetivo de Medição**:
 * **Descrição**:
 * **Fórmula**:
@@ -34,14 +34,14 @@
 * **Análise**:
 * **Providência**:
 
-### 4.2.2 Garantir a manuteabilidade
+### 1.2.2 Garantir a manuteabilidade
 
 ![GQM Produto](images/GQM_Produto_p2.png)
 [GQM Produto](images/GQM_Produto_p2.png)
 
-#### 4.2.2.1 Objetivo 2 - Garantir a manuteabilidade
+#### 1.2.2.1 Objetivo 2 - Garantir a manuteabilidade
 
-##### 4.2.2.1.1 Porcentagem de código testado
+##### 1.2.2.1.1 Porcentagem de código testado
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: Calcula a razão entre as linhas de código testadas e as linhas totais do software.
 * **Fórmula**: $\text{C} = \frac{L_ts}{L_tt}$ onde $L_ts$ representa as linhas de código testadas, e $L_tt$ representa as linhas totais. Esta razão resulta em $C$ C, que representa a cobertura total de testes.
@@ -51,7 +51,7 @@
 * **Análise**:
 * **Providência**: Caso a cobertura total de testes não satisfaça o intervalo determinado, serão necessários esforços de refatoração e elaboração de testes.
 
-##### 4.2.2.1.2 Complexidade Ciclomática
+##### 1.2.2.1.2 Complexidade Ciclomática
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: É a contagem dos caminhos linearmente independentes ao longo do código fonte, ou seja, o número de decisões que um determinado bloco de código deve realizar.[[1]](https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity)
 * **Fórmula**: $CC = A - N + 2$ Onde $CC$ representa a Complexidade Ciclomática, e é calculado com base em um grafo de fluxo, onde $A$ representa o número de arestas e $N$ o número de nós.
@@ -61,7 +61,7 @@
 * **Análise**:
 * **Providência**: Caso a complexidade ciclomática ultrapasse os valores aceitáveis, serão alocados esforços de refatoração dos blocos de código indicados como demasiadamente complexos.
 
-##### 4.2.2.1.3 Segue folha de estilo
+##### 1.2.2.1.3 Segue folha de estilo
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: O código escrito está seguindo corretamente a folha de estilo utilizada pela comunidade de desenvolvedores da tecnologia(s) utilizada(s).
 * **Fórmula**: Nº errors apontados pela ferramenta de guia de estilo. EX: flake8 error log
@@ -71,7 +71,7 @@
 * **Análise**:
 * **Providência**: Deve se aplicar esforços de refatoração nos erros indicados
 
-##### 4.2.2.1.4 Duplicação de código
+##### 1.2.2.1.4 Duplicação de código
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: É a verificação da presença de código duplicado ao longo do código fonte.
 * **Fórmula**: A ferramenta calcula a duplicação de código por meio de AST’s (abstract syntax trees) que possui nós, cada um com um tipo e um conjunto de valores. Ao calcular a duplicação, todos os nós são comparados. Nós com o mesmo tipo, mas valores diferentes, são considerados “similares”, já os nós que possuem o mesmo tipo e os mesmos valores são considerados “duplicados”.
@@ -81,7 +81,7 @@
 * **Análise**: A duplicação de código implica em uma menor manutenibilidade, portanto duplicações e similaridades devem ser eliminadas, exceto em casos onde sejam estritamente necessárias.[[2]](http://aroma.vn/web/wp-content/uploads/2016/11/code-complete-2nd-edition-v413hav.pdf)
 * **Providência**: Deve se aplicar esforços de refatoração nas duplicações e similaridades identificadas.
 
-##### 4.2.2.1.5 % de endpoints testados
+##### 1.2.2.1.5 % de endpoints testados
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: Porcentagem dos endpoints testados, dando uma maior confiança quando a resiliência da API.
 * **Fórmula**: A ferramenta de conbertura de testes disponibiliza as porcentagems.
@@ -91,7 +91,7 @@
 * **Análise**: Uma baixa cobetura, representa uma maior insegurança quando a capacidade do(a) API/APP de receber mudanças/atualizações em seu código fonte sem que estas mudanças acarretem em alguma(s) área(s) essenciais demonstrando comportamento errorneo e/ou erros em suas respostas.
 * **Providência**: Aumentar a conbertura de testes realizando mais testes.
 
-##### 4.2.2.1.6 Nº Linhas comentadas por linhas de código
+##### 1.2.2.1.6 Nº Linhas comentadas por linhas de código
 * **Objetivo de Medição**:
 * **Descrição**:
 * **Fórmula**:
