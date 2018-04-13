@@ -64,7 +64,7 @@ satisfazendo as necessidades do cliente.
 ### 2.0.1.1. Requisitos ​
 
 * **Descrição** Este subprocesso diz respeito a etapa de coleta de requisitos para a
-compreensão do problema.
+compreensão do problema. São coletados requisitos a nível de Release (épicos, features).
 * **Responsável** Time de desenvolvimento
 * **Participantes** Time de desenvolvimento
 * **Produto Gerado** Backlog do produto
