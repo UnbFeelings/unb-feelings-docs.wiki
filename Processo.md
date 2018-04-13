@@ -20,13 +20,6 @@
 
   - [3.1. Atividades do subprocesso de medição e análise](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#31-atividades-do-subprocesso-de-medi%C3%A7%C3%A3o-e-an%C3%A1lise)
 
-- [4. Processo de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#4-processo-de-garantia-da-qualidade)
-
-  - [4.1 GQM do Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#41-gqm-do-processo)
-
-  - [4.2 GQM do Produto](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#42-gqm-do-produto)
-
-
 # 1. Processo Geral
 
 O processo de construção do ​ UnBFeelings da empresa ​ GoHorse+ ​ é composto por três macro-processos que se comunicam entre si. São eles: o processo de Desenvolvimento, de Medição e Análise e, por fim, o processo de Garantia da Qualidade.
