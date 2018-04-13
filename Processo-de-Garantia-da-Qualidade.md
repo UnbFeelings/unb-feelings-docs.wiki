@@ -87,7 +87,7 @@
 ##### 1.2.2.1.5 Percentual de endpoints testados
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: Porcentagem dos endpoints testados, dando uma maior confiança quando a resiliência da API.
-* **Fórmula**: A ferramenta de cobertura de testes disponibiliza as porcentagems.
+* **Fórmula**: A ferramenta de cobertura de testes disponibiliza as porcentagens.
 * **Escala**: Racional.
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Sunmissão automatica da cobertura pela ferramenta assim que a build for executada no serviço de inregração continua.
