@@ -95,7 +95,7 @@
 * **Providência**: Aumentar a cobertura de testes realizando mais testes.
 
 ##### 1.2.2.1.6 Percentual de comentários no código
-* **Objetivo de Medição**:
+* **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**:
 * **Fórmula**:
 * **Escala**:
