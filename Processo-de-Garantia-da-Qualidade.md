@@ -14,9 +14,9 @@
 
 #### 1.2.1.1 Objetivo 1 - Garantir que o software atende as necessidades do cliente
 
-##### 1.2.1.1.1 Nº de features por testes de aceitação
-* **Objetivo de Medição**:
-* **Descrição**:
+##### 1.2.1.1.1 Percentual de critérios de aceitação concluídos por feature
+* **Objetivo de Medição**: Garantir que o software atende as necessidades do cliente
+* **Descrição**: Calcula 
 * **Fórmula**:
 * **Escala**:
 * **Coleta**:
@@ -24,8 +24,8 @@
 * **Análise**:
 * **Providência**:
 
-##### 1.2.1.1.2 % de critérios de aceitação concluídos
-* **Objetivo de Medição**:
+##### 1.2.1.1.2 Percentual de histórias entregues por sprints
+* **Objetivo de Medição**: Garantir que o software atende as necessidades do cliente
 * **Descrição**:
 * **Fórmula**:
 * **Escala**:
