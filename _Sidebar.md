@@ -7,7 +7,7 @@
 
 ## Processo
 * [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo)
-* [[Plano de Medição]]
+* [Processo de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo-de-Garantia-da-Qualidade)
 
 ## **Requisitos**
 * [Plano de Ensino](https://github.com/UnbFeelings/unb-feelings-documentos/wiki/Plano-de-Ensino)
