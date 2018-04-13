@@ -152,10 +152,11 @@ papel na elaboração do projeto, reiniciando o ciclo.
 #### 2.1.1.1 Requisitos
 
 * **Descrição** Este subprocesso diz respeito a etapa de coleta de requisitos para a compreensão
-do problema, e é explicado mais detalhadamente na seção 2.2 deste documento.
+do problema, e é explicado mais detalhadamente na seção 2.2 deste documento. Ressalta-se
+que aqui são coletados requisitos a nível de sprint.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento e ​ _stakeholders._
-* **Produto Gerado** Backlog da Realese.
+* **Produto Gerado** Backlog da Realese Refinado.
 * **Próxima Atividade** Planejar Sprint.
 * **Tarefas** As atividades desse subprocesso estão descritas na seção 2.2 deste documento.
 
