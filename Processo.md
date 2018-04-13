@@ -261,7 +261,7 @@ pontos positivos e ao fim apresentar propostas de melhoria para as próximas spr
 reunião, brainstorming ou qualquer outra técnica, e nela deve ser entendido o problema e as
 necessidades do cliente.
 * **Responsável** Equipe de desenvolvimento
-* **Participantes** Equipe de desenvolvimento e Jonathan Moraes
+* **Participantes** Equipe de desenvolvimento
 * **Produto Gerado** Lista informal de requisitos
 * **Próxima Atividade** Analisar Requisitos
 * **Tarefas**
@@ -273,7 +273,7 @@ necessidades do cliente.
 * **Descrição:** ​Nesta etapa os requisitos são analisados pelos membros para melhor
 compreensão do que será feito.
 * **Responsável** Equipe de desenvolvimento
-* **Participantes** Jonathan Moraes e time de desenvolvimento
+* **Participantes** Equipe de desenvolvimento
 * **Produto Gerado** Requisitos
 * **Próxima Atividade** Refinar Requisitos
 * **Tarefas** Reunir a equipe e discutir os requisitos
