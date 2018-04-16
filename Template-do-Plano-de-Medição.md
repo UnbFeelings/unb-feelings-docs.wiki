@@ -1,5 +1,4 @@
 <h1> Template Plano de Medição</h1>
-----------------------------
 
 ### 1. Introdução
 
