@@ -29,3 +29,58 @@ Este time provê suporte direto ao Gerente de Projetos de Software. O provesso d
 ### 3. Especificações de medições do projeto de software
 
 #### 3.1 Necessidades de informação  e objetivos do processo de medição
+
+Identificar e documentar:
+- Objetivos maiores de negócio
+- Objetivos menores de negócio
+- Necessidades de informação (também conhecido como Objetivos Operacionas)
+Estas questões vão orientar os objetivos do process de medição.
+
+Utilize o GQM para identificar e tornar mais claro as necessidades de informação. As fontes de informação podem ser: problemas organizacionais, metas, objetivos etc. As necessidades de informação devem então serem priorizadas.
+
+#### 3.1 Métricas indicativas e critérios de sucesso
+
+As necessidades de métricas e objetivos são refinidas em indicadores precisos e medidadas quantificáveis. Garanta que os dados para as medidas serão coletados, analizados e reportado aos responsáveis para que as necessidades de medição sejam atendidas.
+
+
+#### 3.2 Matriz de rastreabilidade
+
+Manter a rastreabilidade no seguinte sentido:
+
+  Objetivos de negócio
+
+    Objetivos menores de negócio
+
+      Necessidades de medição
+
+        Indicadores e critérios de sucesso
+
+          Métricas
+
+### 4. Processo de Medição
+
+Definir a estratégia para executar o plano de medição.
+
+#### 4.1 Coleta de dados e armazenamento de Dados
+
+- Definir os métodos de coleta.
+- Definir como e onde os dados serão guardados, assim como garantir que estes dados estarão disponíveis e consistentes no futuro.
+
+
+#### 4.2 Cronograma
+
+O cronograma será dividido por milestones.
+
+- Liste as métricas a serem coletadas de acordo com as necessidades de informação da milestone associada.
+- Liste indicadores de desenvlvimento a serem realizados
+- Liste os métodos que serão utilizados para reportar os resultados análise da medição
+
+
+#### 5. Glossário dos termos
+
+Apresente um glossário de termos técnicos ou específicos utilizados no plano de medição.
+
+
+#### Referência bibliográficas
+
+1. SOFTWARE MEASUREMENT PLAN, Version 1.0, Concordia University, SOEN6841, 07/04/2009.
