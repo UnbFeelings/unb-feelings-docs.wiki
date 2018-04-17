@@ -46,16 +46,16 @@ As necessidades de métricas e objetivos são refinidas em indicadores precisos 
 #### 3.2 Matriz de rastreabilidade
 
 Manter a rastreabilidade no seguinte sentido:
+ 
+1. Objetivos de negócio
 
-  Objetivos de negócio
+2. Objetivos menores de negócio
 
-    Objetivos menores de negócio
+3. Necessidades de medição
 
-      Necessidades de medição
+4. Indicadores e critérios de sucesso
 
-        Indicadores e critérios de sucesso
-
-          Métricas
+5. Métricas
 
 ### 4. Processo de Medição
 
