@@ -28,7 +28,7 @@
 
 ##### 1.2.1.1.2 Percentual de histórias entregues por sprints
 * **Objetivo de Medição**: Garantir que o software atende as necessidades do cliente
-* **Descrição**: Calcula a razão entre histórias concluídas e histórias planejadas por sprint 
+* **Descrição**: Calcula a razão entre histórias concluídas e histórias planejadas por sprint
 * **Fórmula**:
 * **Escala**:
 * **Coleta**:
@@ -38,9 +38,9 @@
 
 ### 1.2.2 Garantir a manuteabilidade
 
-![GQM Produto](images/GQM_Produto_p2.png)
+![GQM Produto](images/GQM_Produto_p2-2.png)
 
-[GQM Produto](images/GQM_Produto_p2.png)
+[GQM Produto](images/GQM_Produto_p2-2.png)
 
 #### 1.2.2.1 Objetivo 2 - Garantir a manuteabilidade
 
