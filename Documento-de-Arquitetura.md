@@ -15,14 +15,15 @@
 ***
 ## 1. Introdução
 ### 1.1. Finalidade
-<div align="justify"></div>
+<div align="justify">Este documento fornece uma visão arquitetural abrangente do projeto UnB-Feelings, usando diversas visões de arquitetura para representar diferentes características do sistema. Assim como define e registra as decisões arquiteturais significativas tomadas em relação ao sistema.</div>
 
 ### 1.2. Escopo
-
+<div align="justify">Este documento abrange assuntos relacionados as metas e restrições da arquitetur, uma visão lógica, descreve a estrutura geral do modelo de implementação, fornece uma perspectiva do modelo de classes do sistema, e por fim descreve características de desempenho e qualidade.</div>
 
 ### 1.3. Visão Geral
+<div align="justify">Este artefato apresenta uma visão geral e detalhada da arquitetura do software que será desenvolvido. Para isso apresenta visões diferentes, são elas: lógica, de implementação e de dados, além de alguns requisitos de desempenho e qualidade.</div>
 
-## 2. Representação da Arquitetura  
+## 2. Representação da Arquitetura 
 <div align="justify">Para desenvolver o projeto serão utilizados dois modelos de arquitetura, um no desenvolvimento da API REST e outro no desenvolvimento da aplicação front-end.
 No desenvolvimento da API REST será utilizado o framework Django em conjunto com o Django REST framework. O Django é um framework que utiliza da arquitetura MTV (Model-Template-View). Porém, no projeto não utilizaremos a camada template do Django, pois o React fará esse papel. Essa ligação entre o React e a API REST, será feita através de métodos do protocolo HTTP através da URL.
 </div>
