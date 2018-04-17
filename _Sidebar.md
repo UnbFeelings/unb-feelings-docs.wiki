@@ -9,6 +9,7 @@
 * [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo)
 * [Processo de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo-de-Garantia-da-Qualidade)
 * [Políticas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Pol%C3%ADticas)
+* [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
 * [Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 
 ## **Requisitos**
