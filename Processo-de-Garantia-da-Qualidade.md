@@ -2,7 +2,12 @@
 # 1. Processo de Garantia da Qualidade
 
 ## 1.1 GQM do Processo
+### 1.1.1 Garantir que o processo seja adequado ao contexto da equipe
+#### 1.1.1.1 Pergunta 1 - O produto atende os requisitos do cliente?
+#### 1.1.1.1.1 Percentual de critérios de aceitação concluídos por feature
+#### 1.1.1.1.2 Percentual de histórias entregues por sprint
 
+#### 1.1.1.2 Objetivo 1 - Garantir que o software atende as necessidades do cliente
 ![GQM Processo](images/GQM_Processo.png)
 
 [GQM Processo](images/GQM_Processo.png)
