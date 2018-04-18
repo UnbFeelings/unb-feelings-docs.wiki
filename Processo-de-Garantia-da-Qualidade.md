@@ -224,3 +224,15 @@
 | RUIM     |   < 7% ou > 13%  |
 
 * **Providência**: Se o valor do PED não estive satisfatório, deve-se refatorar o codigo de forma a adequar o número de linhas de comentários.
+
+## 1.3 GQM da Equipe
+
+### 1.3.1 Questão 1 - O desempenho da equipe está satisfatório?
+
+#### 1.3.1.1 Burndown
+* **Objetivo de Medição**: Verificar a quantidade de pontos finalizados em relação aos pontos planejados. 
+* **Descrição**: Gráfico que acompanha a diferença entre os pontos planejados e os finalizados em relação ao tempo. 
+* **Fórmula**: f(t) = PP(t) - PF(t)  
+* **Escala**: Racional
+* **Coleta**: * **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Produzir um gráfico em relação ao tempo dos pontos planejados e pontos finalizados.
