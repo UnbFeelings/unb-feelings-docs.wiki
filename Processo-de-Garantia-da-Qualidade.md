@@ -238,3 +238,11 @@
 * **Escala**: Racional
 * **Coleta**: * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Produzir um gráfico em relação ao tempo dos pontos planejados e pontos finalizados.
+
+#### 1.3.1.1 Velocity
+* **Objetivo de Medição**: Avaliar a produtividade da equipe de desenvolvimento.
+* **Descrição**: Gráfico que acompanha a média de pontos finalizados por sprint.
+* **Fórmula**: PF / quantidade de sprints 
+* **Escala**: Racional
+* **Coleta**: * **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Produzir um gráfico através da média dos pontos finalizados pela quantidade de sprints, demonstrando a produtividade da equipe de desenvolvimento. 
