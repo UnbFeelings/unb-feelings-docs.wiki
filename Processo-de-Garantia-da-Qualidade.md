@@ -23,7 +23,13 @@
 * **Escala**: Racional
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Reunião pautada para avaliação de critérios concluídos junto aos _stakeholders_ para validar quais foram finalizadas
-* **Análise**:
+* **Análise**: Indicadores: 
+|          | PCAC |
+|----------|------|
+| ÓTIMO    |   100%   |
+| BOM      |   80% ~ 99%   |
+| RAZOÁVEL |   50% ~ 79%   |
+| RUIM     |   0% ~ 49%  |
 * **Providência**: Avaliar quais são os critérios não foram completados para cada história e caso necessário tratá-las como divida técnica para a próxima _sprint_
 
 ##### 1.2.1.1.2 Percentual de histórias entregues por sprints
