@@ -41,8 +41,6 @@ O plano de Medição contempla as métricas que serão utilizadas para a realiza
 
 ### Critérios de Aceitação:
 
-As descrições das métricas, periodicidade, escala, procedimentos para a coleta, fórmula utilizada e valores de referência para análise.
-
 - [ ] Definir métricas, com suas respectivas descrições, escalas e procedimento de análise.
 - [ ] Explicar de a metodologia adotada na seleção das métricas
 - [ ] Estar de acordo com o [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
