@@ -2,15 +2,76 @@
 # 1. Processo de Garantia da Qualidade
 
 ## 1.1 GQM do Processo
-### 1.1.1 Garantir que o processo seja adequado ao contexto da equipe
-#### 1.1.1.1 Pergunta 1 - O produto atende os requisitos do cliente?
-#### 1.1.1.1.1 Percentual de critérios de aceitação concluídos por feature
-#### 1.1.1.1.2 Percentual de histórias entregues por sprint
-
-#### 1.1.1.2 Objetivo 1 - Garantir que o software atende as necessidades do cliente
 ![GQM Processo](images/GQM_Processo.png)
 
 [GQM Processo](images/GQM_Processo.png)
+
+### 1.1.1 Garantir que o processo seja adequado ao contexto da equipe
+#### 1.1.1.1 Pergunta 1 - A equipe está aderindo ao processo?
+##### 1.1.1.1.1 Percentual de aderência ao processo
+* **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
+* **Descrição**: 
+* **Fórmula**:
+* **Escala**: 
+* **Coleta**: 
+* **Procedimento**: 
+* **Análise**:
+* **Providência**: 
+
+#### 1.1.1.2 Pergunta 2 - A equipe está executando as atividades propostas?
+##### 1.1.1.2.1 Percentual de artefatos planejados concluídos por sprint
+* **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
+* **Descrição**: Calcula a razão entre artefatos planejados e artefados concluídos. 
+* **Fórmula**: **PAPCS = (QAP/QAC) * 100**, onde **QAP** é a quantidade de artefatos planejados para a sprint e **QAC** é a quantidade de artefatos concluídos na sprint.
+* **Escala**: Racional
+* **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se averiguar os artefatos entregues.
+* **Análise**:
+
+|  INDICADOR   | PAPCS |
+|----------|:------:|
+| ÓTIMO    |   100%   |
+| BOM      |   70% ~ 99%   |
+| RAZOÁVEL |   50% ~ 69%   |
+| RUIM     |   0% ~ 49%  |
+
+* **Providência**: Avaliar quais são os artefatos não foram concluídos e trata-los como dívida técnica para a próxima _sprint_.
+
+##### 1.1.1.2.2 Percentual de métricas coletadas
+* **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
+* **Descrição**: Calcula a razão entre métricas planejadas e métricas coletadas.
+* **Fórmula**: **PMS = (QMP/QMC) * 100**, onde **QMP** é a quantidade de métricas planejadas para a sprint e **QMC** é a quantidade de métricas coletadas na sprint.
+* **Escala**: Racional
+* **Coleta**: Responsável: Equipe de Medição
+* **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas foram devidamente coletadas.
+* **Análise**: 
+
+|  INDICADOR |      PMS     |
+|------------|:------------:|
+| ÓTIMO      |     100%     |
+| BOM        |   70% ~ 99%  |
+| RAZOÁVEL   |   50% ~ 69%  |
+| RUIM       |   0% ~ 49%   |
+
+* **Providência**: Avaliar quais métricas não foram coletadas e coletá-las assim que possível.
+
+##### 1.1.1.2.3 Percentual de melhoria de métricas
+* **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
+* **Descrição**: Calcula a razão entre métricas que evoluíram para um nível melhor (ou que se mantiveram em níveis aceitáveis) e as métricas totais. 
+* **Fórmula**: **PMM = (QME/QTM) * 100**, onde **QME** é a quantidade de métricas que evoluíram e **QTM** é a quantidade total de métricas.
+* **Escala**: Racional
+* **Coleta**: Responsável: Equipe de Medição
+* **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas evoluíram ou se mantiveram em niveis aceitaveis. 
+* **Análise**: 
+
+|  INDICADOR |      PMS     |
+|------------|:------------:|
+| ÓTIMO      |   90% ~ 100% |
+| BOM        |   70% ~ 89%  |
+| RAZOÁVEL   |   50% ~ 69%  |
+| RUIM       |   0% ~ 49%   |
+
+* **Providência**: Deve-se verificar quais métricas não evoluíram, e entender o porquê, para que se possa tomar providências que visem melhorar os indicadoes e, consequentemente, a qualidade do projeto.
 
 ## 1.2 GQM do Produto
 
