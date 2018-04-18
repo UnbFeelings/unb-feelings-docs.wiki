@@ -6,7 +6,7 @@ Trata-se de um documento composto por épicos e features, baseadas nas atividade
 
 ### Critérios de Aceitação:
 
-- [ ]  Nome do Épicos/Features.
+- [ ] Nome do Épicos/Features.
 - [ ] Descrições dos Épicos/Features.
 
 ## Backlog da Release
@@ -24,13 +24,13 @@ O backlog da Release possui o mesmo formato do backlog do Produto, mas conta ape
 
 ### Descrição do Artefato:
 
-O backlog da sprint deve ser composto por estórias de usuário ou estórias técnicas. Além de possuírem as suas respectivas pontuações e critérios de aceitação.
+O backlog da sprint deve ser composto por Histórias de Usuário ou Histórias Técnicas. Além de possuírem as suas respectivas pontuações e critérios de aceitação.
 
 ### Critérios de Aceitação:
 
 - [ ] Nome das Histórias de Usuário/Histórias Técnicas
 - [ ] Descrições das Histórias
-- [ ] Pontuação das História
+- [ ] Pontuação das Histórias
 - [ ] Critérios de aceitação das Histórias
 
 ## Plano de Medição
