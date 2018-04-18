@@ -9,7 +9,7 @@
 
 [GQM Processo](images/GQM_Processo.png)
 
-#### 1.1.1.1 Pergunta 1 - A equipe está aderindo ao processo?
+#### 1.1.1.1 Questão 1 - A equipe está aderindo ao processo?
 ##### 1.1.1.1.1 Percentual de aderência ao processo
 * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
 * **Descrição**: 
@@ -20,7 +20,7 @@
 * **Análise**:
 * **Providência**: 
 
-#### 1.1.1.2 Pergunta 2 - A equipe está executando as atividades propostas?
+#### 1.1.1.2 Questão 2 - A equipe está executando as atividades propostas?
 ##### 1.1.1.2.1 Percentual de artefatos planejados concluídos por sprint
 * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
 * **Descrição**: Calcula a razão entre artefatos planejados e artefados concluídos. 
