@@ -24,17 +24,17 @@
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Reunião pautada para avaliação de critérios concluídos junto aos _stakeholders_ para validar quais foram finalizadas
 * **Análise**:
-* **Providência**: Avaliar quais são os critérios não foram completados para cada _feature_ e caso necessário tratá-los como divida técnica para a próxima _sprint_
+* **Providência**: Avaliar quais são os critérios não foram completados para cada história e caso necessário tratá-las como divida técnica para a próxima _sprint_
 
 ##### 1.2.1.1.2 Percentual de histórias entregues por sprints
 * **Objetivo de Medição**: Garantir que o software atende as necessidades do cliente
 * **Descrição**: Calcula a razão entre histórias concluídas e histórias planejadas por sprint
-* **Fórmula**:
-* **Escala**:
-* **Coleta**:
-* **Procedimento**:
+* **Fórmula**: **PHS = (QHS/QHC) * 100** onde **QHS**
+* **Escala**: Racional
+* **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Reunião de planejamento de sprint, avaliar a quantidade de histórias não concluídas com o **PHS**
 * **Análise**:
-* **Providência**:
+* **Providência**: Verificar a quantidade de histórias não concluídas por _sprint_ para melhor avaliar o planejamento das sprints afim de evitar o acumulo de dividas técnicas
 
 ### 1.2.2 Garantir a manuteabilidade
 
