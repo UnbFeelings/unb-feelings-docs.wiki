@@ -154,14 +154,12 @@
 * **Escala**: Racional
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Submissão do código fonte à ferramenta de análise de complexidade ciclomática.
-* **Análise**:
+* **Análise**: A análise da complexidade ciclomática irá tomar como base os intervalos padrão da ferramenta, os quais indicam que este valor deve ser inferior ou igual a 6 (por método).
 
 | INDICADOR | CC     |
 |----------|:------:|
-| ÓTIMO    |      |
-| BOM      |      |
-| RAZOÁVEL |      |
-| RUIM     |      |
+| ÓTIMO    |   < 6   |
+| RUIM     |   >= 6  |
 
 * **Providência**: Caso a complexidade ciclomática ultrapasse os valores aceitáveis, serão alocados esforços de refatoração dos blocos de código indicados como demasiadamente complexos.
 
@@ -189,13 +187,6 @@
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Submissão do código fonte à ferramenta de análise de duplicação de código.
 * **Análise**: A duplicação de código implica em uma menor manutenibilidade, portanto duplicações e similaridades devem ser eliminadas, exceto em casos onde sejam estritamente necessárias.[[2]](http://aroma.vn/web/wp-content/uploads/2016/11/code-complete-2nd-edition-v413hav.pdf)
-
-| INDICADOR | C      |
-|----------|:------:|
-| ÓTIMO    |      |
-| BOM      |      |
-| RAZOÁVEL |      |
-| RUIM     |     |
 
 * **Providência**: Deve se aplicar esforços de refatoração nas duplicações e similaridades identificadas.
 
