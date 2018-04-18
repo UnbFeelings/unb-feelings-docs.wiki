@@ -2,11 +2,13 @@
 # 1. Processo de Garantia da Qualidade
 
 ## 1.1 GQM do Processo
+
+### 1.1.1 Garantir que o processo seja adequado ao contexto da equipe
+
 ![GQM Processo](images/GQM_Processo.png)
 
 [GQM Processo](images/GQM_Processo.png)
 
-### 1.1.1 Garantir que o processo seja adequado ao contexto da equipe
 #### 1.1.1.1 Pergunta 1 - A equipe está aderindo ao processo?
 ##### 1.1.1.1.1 Percentual de aderência ao processo
 * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
