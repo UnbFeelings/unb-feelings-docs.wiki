@@ -227,7 +227,7 @@
 
 ## 1.3 GQM da Equipe
 
-![GQM Equipe](images/GQM_equipe.jpg)
+![GQM Equipe](images/GQM_Equipe.jpg)
 
 ### 1.3.1 Questão 1 - O desempenho da equipe está satisfatório?
 
