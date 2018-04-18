@@ -22,11 +22,15 @@ O projeto UnBFeelings tem como principal objetivo criar um ambiente onde os estu
 * Difundir a cultura de reportar sentimentos acadêmicos na aplicação.
 
 ## 2. Papéis e responsabilidades no processo de Medição
+
 ### 2.1 Equipe de Processo
-A Equipe de Processo tem como responsabilidades: planejar o que será medido e o porquê, definir como será medido, coletar as métricas de processo, coletar as métricas de código, fazer a análise das métricas, gerar relatório e ao final do projeto criar o relatório final de medições.
+A Equipe de Processo tem como responsabilidades: planejar o que será medido e o porquê, definir como será medido, fazer a análise das métricas, gerar relatório e ao final do projeto criar o relatório final de medições.
+
 ### 2.2 Equipe de Qualidade
 A Equipe de Qualidade criará medidas de contingência caso sejam encontrados valores insatisfatórios para as métricas colhidas pela equipe de processo.
 
+### 2.3 Coletor de metricas 
+O coletor de metricas possui a responsabilidade de coletar as metricas.
 
 ## 3. Especificações de medições do projeto de software
 ### 3.1 Necessidades de informação e objetivos do processo de medição
