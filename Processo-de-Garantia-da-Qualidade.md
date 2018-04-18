@@ -24,12 +24,14 @@
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Reunião pautada para avaliação de critérios concluídos junto aos _stakeholders_ para validar quais foram finalizadas
 * **Análise**: Indicadores: 
+
 |          | PCAC |
-|----------|------|
+|----------|:------:|
 | ÓTIMO    |   100%   |
 | BOM      |   80% ~ 99%   |
 | RAZOÁVEL |   50% ~ 79%   |
 | RUIM     |   0% ~ 49%  |
+
 * **Providência**: Avaliar quais são os critérios não foram completados para cada história e caso necessário tratá-las como divida técnica para a próxima _sprint_
 
 ##### 1.2.1.1.2 Percentual de histórias entregues por sprints
@@ -39,7 +41,16 @@
 * **Escala**: Racional
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Reunião de planejamento de sprint, avaliar a quantidade de histórias não concluídas com o **PHS**
-* **Análise**:
+* **Análise**: Indicadores:
+
+|          | PHS |
+|----------|:------:|
+| ÓTIMO    |   100%   |
+| BOM      |   80% ~ 99%   |
+| RAZOÁVEL |   50% ~ 79%   |
+| RUIM     |   0% ~ 49%  |
+
+
 * **Providência**: Verificar a quantidade de histórias não concluídas por _sprint_ para melhor avaliar o planejamento das sprints afim de evitar o acumulo de dividas técnicas
 
 ### 1.2.2 Garantir a manuteabilidade
