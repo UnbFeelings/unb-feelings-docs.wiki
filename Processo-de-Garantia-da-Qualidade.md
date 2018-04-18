@@ -227,6 +227,8 @@
 
 ## 1.3 GQM da Equipe
 
+![GQM Equipe](images/GQM_equipe.jpg)
+
 ### 1.3.1 Questão 1 - O desempenho da equipe está satisfatório?
 
 #### 1.3.1.1 Burndown
