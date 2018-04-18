@@ -35,7 +35,7 @@ O backlog da sprint deve ser composto por Histórias de Usuário ou Histórias T
 
 ## Relatório da Retrospectiva
 
-O artefato relatório da retrospectiva deve conter algumas perguntas para ajudar o planejamento da próxima sprint, fornecendo uma visão mais detalhada dentro do processo do time ágil a partir de informações quantitativas. As perguntas serão utilizadas como critérios de aceitação.
+O artefato relatório da retrospectiva deve conter a resposta para algumas perguntas para ajudar o planejamento da próxima sprint, fornecendo uma visão mais detalhada dentro do processo do time ágil a partir de informações quantitativas. As perguntas serão utilizadas como critérios de aceitação.
 
 ### Critérios de Aceitação:
 
