@@ -77,17 +77,17 @@
 
 ## 1.2 GQM do Produto
 
-### 1.2.1 Garantir que o software atende as necessidades do cliente
+### 1.2.1 Objetivo 2 - Garantir que o software atende as necessidades do cliente
 ![GQM Produto](images/GQM_Produto_p1.png)
 
 [GQM Produto](images/GQM_Produto_p1.png)
 
-#### 1.2.1.1 Objetivo 1 - Garantir que o software atende as necessidades do cliente
+#### 1.2.1.1 Questão 1 - O produto atende os requisitos do cliente?
 
 ##### 1.2.1.1.1 Percentual de critérios de aceitação concluídos por feature
 * **Objetivo de Medição**: Garantir que o software atende as necessidades do cliente
 * **Descrição**: Calcula a quantidade de critérios de aceitação validados pelo cliente, para cada feature.
-* **Fórmula**: **PCAC = (QC/QF) * 100** onde **QC** é a quantidade de critérios de aceitação completados e **QF** é a quantidade de critérios de aceitação por feature
+* **Fórmula**: **PCAC = (QC/QF) * 100** onde **QC** é a quantidade de critérios de aceitação completados e **QF** é a quantidade de critérios de aceitação por feature.
 * **Escala**: Racional
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Reunião pautada para avaliação de critérios concluídos junto aos _stakeholders_ para validar quais foram finalizadas
@@ -96,8 +96,8 @@
 |          | PCAC |
 |----------|:------:|
 | ÓTIMO    |   100%   |
-| BOM      |   80% ~ 99%   |
-| RAZOÁVEL |   50% ~ 79%   |
+| BOM      |   70% ~ 99%   |
+| RAZOÁVEL |   50% ~ 69%   |
 | RUIM     |   0% ~ 49%  |
 
 * **Providência**: Avaliar quais são os critérios não foram completados para cada história e caso necessário tratá-las como divida técnica para a próxima _sprint_
@@ -114,39 +114,55 @@
 |          | PHS |
 |----------|:------:|
 | ÓTIMO    |   100%   |
-| BOM      |   80% ~ 99%   |
-| RAZOÁVEL |   50% ~ 79%   |
+| BOM      |   70% ~ 99%   |
+| RAZOÁVEL |   50% ~ 69%   |
 | RUIM     |   0% ~ 49%  |
 
 
 * **Providência**: Verificar a quantidade de histórias não concluídas por _sprint_ para melhor avaliar o planejamento das sprints afim de evitar o acumulo de dividas técnicas
 
-### 1.2.2 Garantir a manuteabilidade
+### 1.2.2 Garantir a manutenibilidade
 
 ![GQM Produto](images/GQM_Produto_p2-2.png)
 
 [GQM Produto](images/GQM_Produto_p2-2.png)
 
-#### 1.2.2.1 Objetivo 2 - Garantir a manuteabilidade
+#### 1.2.2.1 Objetivo 3 - Garantir a manutenibilidade
 
 ##### 1.2.2.1.1 Percentual de código testado
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: Calcula a razão entre as linhas de código testadas e as linhas totais do software.
-* **Fórmula**: $\text{C} = \frac{L_ts}{L_tt}$ onde $L_ts$ representa as linhas de código testadas, e $L_tt$ representa as linhas totais. Esta razão resulta em $C$ C, que representa a cobertura total de testes.
+* **Fórmula**: **C** = **L_ts/L_tt** onde **L_ts** representa as linhas de código testadas, e **L_tt** representa as linhas totais. Esta razão resulta em **C**, que representa a cobertura total de testes.
 * **Escala**: Racional
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Submissão do código fonte à ferramenta de análise de cobertura de testes.
 * **Análise**:
+
+| INDICADOR | C      |
+|----------|:------:|
+| ÓTIMO    |   100%   |
+| BOM      |   70% ~ 99%   |
+| RAZOÁVEL |   50% ~ 69%   |
+| RUIM     |   0% ~ 49%  |
+
 * **Providência**: Caso a cobertura total de testes não satisfaça o intervalo determinado, serão necessários esforços de refatoração e elaboração de testes.
 
 ##### 1.2.2.1.2 Complexidade Ciclomática
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
 * **Descrição**: É a contagem dos caminhos linearmente independentes ao longo do código fonte, ou seja, o número de decisões que um determinado bloco de código deve realizar.[[1]](https://docs.codeclimate.com/v1.0/docs/cyclomatic-complexity)
-* **Fórmula**: $CC = A - N + 2$ Onde $CC$ representa a Complexidade Ciclomática, e é calculado com base em um grafo de fluxo, onde $A$ representa o número de arestas e $N$ o número de nós.
+* **Fórmula**: **CC = A - N + 2** Onde **CC** representa a Complexidade Ciclomática, e é calculado com base em um grafo de fluxo, onde **A** representa o número de arestas e **N** o número de nós.
 * **Escala**: Racional
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Submissão do código fonte à ferramenta de análise de complexidade ciclomática.
 * **Análise**:
+
+| INDICADOR | CC     |
+|----------|:------:|
+| ÓTIMO    |      |
+| BOM      |      |
+| RAZOÁVEL |      |
+| RUIM     |      |
+
 * **Providência**: Caso a complexidade ciclomática ultrapasse os valores aceitáveis, serão alocados esforços de refatoração dos blocos de código indicados como demasiadamente complexos.
 
 ##### 1.2.2.1.3 Número de erros referentes a folha de estilo proposta
@@ -157,6 +173,12 @@
 * **Coleta**: Responsável: Equipe de medição e/ou Equipe de desenvolvimento.
 * **Procedimento**: Submissão do código fonte à ferramenta de análise estática de lint.
 * **Análise**:
+
+| INDICADOR | C      |
+|----------|:------:|
+| ÓTIMO    |   0   |
+| RUIM     |   > 0  |
+
 * **Providência**: Deve se aplicar esforços de refatoração nos erros indicados
 
 ##### 1.2.2.1.4 Duplicação de código
@@ -167,24 +189,47 @@
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Submissão do código fonte à ferramenta de análise de duplicação de código.
 * **Análise**: A duplicação de código implica em uma menor manutenibilidade, portanto duplicações e similaridades devem ser eliminadas, exceto em casos onde sejam estritamente necessárias.[[2]](http://aroma.vn/web/wp-content/uploads/2016/11/code-complete-2nd-edition-v413hav.pdf)
+
+| INDICADOR | C      |
+|----------|:------:|
+| ÓTIMO    |      |
+| BOM      |      |
+| RAZOÁVEL |      |
+| RUIM     |     |
+
 * **Providência**: Deve se aplicar esforços de refatoração nas duplicações e similaridades identificadas.
 
-##### 1.2.2.1.5 Percentual de endpoints testados
+##### 1.2.2.1.5 Percentual de endpoints documentados
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
-* **Descrição**: Porcentagem dos endpoints testados, dando uma maior confiança quando a resiliência da API.
-* **Fórmula**: A ferramenta de cobertura de testes disponibiliza as porcentagens.
+* **Descrição**: Razão entre endpoints documentados e endpoints totais.
+* **Fórmula**: **(PED = QED/QET) * 100**, onde **PED** é a quantidade de endpoints documentados e **QET** é a quantidade total de endpoints.
 * **Escala**: Racional.
 * **Coleta**: Responsável: Equipe de medição
-* **Procedimento**: Sunmissão automatica da cobertura pela ferramenta assim que a build for executada no serviço de inregração continua.
-* **Análise**: Uma baixa cobetura, representa uma maior insegurança quando a capacidade do(a) API/APP de receber mudanças/atualizações em seu código fonte sem que estas mudanças acarretem em alguma(s) área(s) essenciais demonstrando comportamento errorneo e/ou erros em suas respostas.
-* **Providência**: Aumentar a cobertura de testes realizando mais testes.
+* **Procedimento**: Reunião de planejamento de sprint, avaliar a quantidade de histórias não concluídas com o **PED**.
+* **Análise**: 
+
+| INDICADOR |   PED   |
+|----------|:------:|
+| ÓTIMO    |   100%   |
+| BOM      |   70% ~ 99%   |
+| RAZOÁVEL |   50% ~ 69%   |
+| RUIM     |   0% ~ 49%  |
+
+* **Providência**: Avaliar quais endpoints não foram documentados, e tratá-los como divida técnica para a próxima _sprint_.
 
 ##### 1.2.2.1.6 Percentual de comentários no código
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
-* **Descrição**:
-* **Fórmula**:
-* **Escala**:
-* **Coleta**:
-* **Procedimento**:
+* **Descrição**: Razão entre número de linhas de comentários e linhas de código totais.
+* **Fórmula**: **(PCC = QLC/QLT) * 100**, onde **QLC** é a quantidade de linhas de comentários e **QLT** é a quantidade total de linhas de código.
+* **Escala**: Racional
+* **Coleta**: * **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Em cada Pull Request deve-se verificar a quantidade de linhas de comentários e avaliar o produto software com o **PCC**.
 * **Análise**:
-* **Providência**:
+
+| INDICADOR |   PED   |
+|----------|:------:|
+| ÓTIMO    |   9% ~ 11%   |
+| RAZOÁVEL |   7% ~ 8.9% ou 11.1% ~ 13%   |
+| RUIM     |   < 7% ou > 13%  |
+
+* **Providência**: Se o valor do PED não estive satisfatório, deve-se refatorar o codigo de forma a adequar o número de linhas de comentários.
