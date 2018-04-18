@@ -19,12 +19,12 @@
 ##### 1.2.1.1.1 Percentual de critérios de aceitação concluídos por feature
 * **Objetivo de Medição**: Garantir que o software atende as necessidades do cliente
 * **Descrição**: Calcula a quantidade de critérios de aceitação validados pelo cliente, para cada feature.
-* **Fórmula**:
-* **Escala**:
-* **Coleta**:
-* **Procedimento**:
+* **Fórmula**: **PCAC = (QC/QF) * 100** onde **QC** é a quantidade de critérios de aceitação completados e **QF** é a quantidade de critérios de aceitação por feature
+* **Escala**: Racional
+* **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Reunião pautada para avaliação de critérios concluídos junto aos _stakeholders_ para validar quais foram finalizadas
 * **Análise**:
-* **Providência**:
+* **Providência**: Avaliar quais são os critérios não foram completados para cada _feature_ e caso necessário tratá-los como divida técnica para a próxima _sprint_
 
 ##### 1.2.1.1.2 Percentual de histórias entregues por sprints
 * **Objetivo de Medição**: Garantir que o software atende as necessidades do cliente
