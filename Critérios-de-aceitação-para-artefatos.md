@@ -58,7 +58,9 @@ O plano de Medição contempla as métricas que serão utilizadas para a realiza
 
 - [ ] Definir métricas, com suas respectivas descrições, escalas e procedimento de análise.
 - [ ] Explicar de a metodologia adotada na seleção das métricas
-- [ ] Estar de acordo com o [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
+
+
+- Para a criação deste artefato, recomenda-se o uso do [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
 
 ## Planejar Treinamentos
 
