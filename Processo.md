@@ -56,8 +56,8 @@ satisfazendo as necessidades do cliente.
 
 # 2. Processo do ciclo de desenvolvimento
 
-![Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/au1gcTZ.png)
-[Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/au1gcTZ.png)
+![Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/MY3P5gI.png)
+[Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/MY3P5gI.png)
 
 ## 2.0.1. Atividades do processo
 
@@ -144,9 +144,9 @@ papel na elaboração do projeto, reiniciando o ciclo.
 
 ## 2.1. Subprocesso Desenvolvimento
 
-![Imagem 3- Subprocesso Desenvolvimento](images/subprocesso-desenvolvimento.png)
+![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/FeG1uCH.png)
 
-[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/tEVgd68.png)
+[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/FeG1uCH.png)
 
 ### 2.1.1. Atividades do subprocesso de desenvolvimento
 
@@ -305,8 +305,8 @@ contrário, volta-se para a etapa de elicitação.
 
 # 3. Processo de Medição e Análise
 
-![processo de medição](https://i.imgur.com/cHdW1qO.png)
-[processo de medição](https://i.imgur.com/cHdW1qO.png)
+![processo de medição](https://i.imgur.com/evDVWWA.png)
+[processo de medição](https://i.imgur.com/evDVWWA.png)
 
 ## 3.1. Atividades do subprocesso de medição e análise
 
