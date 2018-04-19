@@ -10,9 +10,9 @@
 
   - [1.3. Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#13-garantia-da-qualidade)
 
-- [2. Processo do ciclo de desenvolvimento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento)
+- [2. Processo do ciclo de desenvolvimento](https://i.imgur.com/sCHBNiY.png)
 
-  - [2.1. Subprocesso Desenvolvimento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#21-subprocesso-desenvolvimento)
+  - [2.1. Subprocesso Desenvolvimento](https://i.imgur.com/sCHBNiY.png)
 
   - [2.2. Subprocesso Requisitos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#22-subprocesso-requisitos)
 
