@@ -2,7 +2,7 @@
 
 ### Descrição do Artefato:
 
-Trata-se de um documento composto por épicos e features, baseadas nas atividades do subprocesso de Requisitos. Conforme o documento de Detalhamento de requisitos, ele é resultado de uma série de subprodutos das atividades de Requisitos.
+Trata-se de um documento composto por épicos e features, baseadas nas atividades do subprocesso de Requisitos. Conforme o documento de Detalhamento de requisitos, ele é resultado de uma série de subprodutos das atividades de Requisitos. Este artefato é produzido no início do desenvolvimento e pode sofrer alterações sempre que necessário.
 
 ### Critérios de Aceitação:
 
@@ -13,7 +13,7 @@ Trata-se de um documento composto por épicos e features, baseadas nas atividade
 
 ### Descrição do Artefato:
 
-O backlog da Release possui o mesmo formato do backlog do Produto, mas conta apenas com os Épicos/Features que serão desenvolvidos na release em questão.
+O backlog da Release possui o mesmo formato do backlog do Produto, mas conta apenas com os Épicos/Features que serão desenvolvidos na release em questão. Para cada Release, um artefato deste é gerado.
 
 ### Critérios de Aceitação:
 
@@ -24,7 +24,7 @@ O backlog da Release possui o mesmo formato do backlog do Produto, mas conta ape
 
 ### Descrição do Artefato:
 
-O backlog da sprint deve ser composto por Histórias de Usuário ou Histórias Técnicas. Além de possuírem as suas respectivas pontuações e critérios de aceitação.
+O backlog da sprint deve ser composto por Histórias de Usuário ou Histórias Técnicas. Além de possuírem as suas respectivas pontuações e critérios de aceitação. Para cada sprint, um artefato deste é criado.
 
 ### Critérios de Aceitação:
 
@@ -35,7 +35,7 @@ O backlog da sprint deve ser composto por Histórias de Usuário ou Histórias T
 
 ## Relatório da Retrospectiva
 
-O artefato relatório da retrospectiva deve conter a resposta para algumas perguntas para ajudar o planejamento da próxima sprint, fornecendo uma visão mais detalhada dentro do processo do time ágil a partir de informações quantitativas. As perguntas serão utilizadas como critérios de aceitação.
+O artefato relatório da retrospectiva deve conter a resposta para algumas perguntas para ajudar o planejamento da próxima sprint, fornecendo uma visão mais detalhada dentro do processo do time ágil a partir de informações quantitativas. As perguntas serão utilizadas como critérios de aceitação. Um relatório é desenvolvido para cada sprint.
 
 ### Critérios de Aceitação:
 
@@ -50,7 +50,7 @@ O artefato relatório da retrospectiva deve conter a resposta para algumas pergu
 
 ### Descrição do Artefato:
 
-O plano de Medição contempla as métricas que serão utilizadas para a realização do controle de qualidade do processo e do produto.
+O plano de Medição contempla as métricas que serão utilizadas para a realização do controle de qualidade do processo e do produto. Ele deve ser produzido pela equipe de Processo durante o primeiro "ciclo de desenvolvimento" e pode ser refinado a cada ciclo, adaptando-se às necessidades da equipe.
 
 ### Critérios de Aceitação:
 
