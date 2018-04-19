@@ -49,4 +49,4 @@ Estes níveis se organizam de forma hierárquica e cada ítem de um nível é ca
 Figura 1: Estrutura hierárquica do GQM. FONTE: BASILI, 1994, p. 529.
 
 ### 3.2.1 GQM
-O GQM com as métricas definidas se encontra no documento: [Processo de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo-de-Garantia-da-Qualidade)
+O GQM com as métricas definidas se encontra no documento: [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)
