@@ -20,6 +20,13 @@
 
   - [3.1. Atividades do subprocesso de medição e análise](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#31-atividades-do-subprocesso-de-medi%C3%A7%C3%A3o-e-an%C3%A1lise)
 
+- [4. Inspirações para o Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo/_edit#4-inspira%C3%A7%C3%B5es-para-o-processo)
+
+  - [4.1. Scrum](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo/_edit#41-scrum)
+
+  - [4.2 SAFe](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo/_edit#42-safe)
+
+
 # 1. Processo Geral
 
 O processo de construção do ​ UnBFeelings da empresa ​ GoHorse+ ​ é composto por três macro-processos que se comunicam entre si. São eles: o processo de Desenvolvimento, de Medição e Análise e, por fim, o processo de Garantia da Qualidade.
@@ -388,3 +395,18 @@ apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor
 * **Participantes** Equipe de processo e Equipe de qualidade
 * **Produto Gerado** Relatório final
 * **Tarefas** Escrever o relatório
+
+# 4 Inspirações para o processo
+
+Apesar do processo ter sido criado para atender às necessidades da empresa, muitos dos conceitos foram retirados diretamente de outros modelos de processos. Sendo eles:
+
+* Scrum;
+* SAFe;
+
+### 4.1. Scrum
+
+Do Scrum retirou-se praticamente todos os conceitos utilizados na sprint, sendo eles: Product Backlog, Sprint Backlog. Revisão da Sprint e Retrospectiva da Sprint. Além disso, tornou-se opcional para o time de desenvolvimento a realização do Daily Scrum, assim como a frequência em que ele ocorre. Isso foi decidido tendo em vista as limitações e as necessidades da equipe.
+
+### 4.2. SAFe
+
+Retiramos a característica cíclica do SAFe para o projeto. Utilizamos o conceito de ciclos, assim como no processo original se utiliza o conceito de interações. Dessa maneira, planejamos o Product Backlog ao começo de cada ciclo, de maneira que sabe-se o que deve ser entregue ao final.
