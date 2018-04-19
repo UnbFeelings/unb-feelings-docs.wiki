@@ -10,11 +10,11 @@
 
   - [1.3. Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#13-garantia-da-qualidade)
 
-- [2. Processo do ciclo de desenvolvimento](https://i.imgur.com/sCHBNiY.png)
+- [2. Processo do ciclo de desenvolvimento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-garantia-da-qualidade)
 
-  - [2.1. Subprocesso Desenvolvimento](https://i.imgur.com/sCHBNiY.png)
+  - [2.1. Subprocesso Desenvolvimento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento)
 
-  - [2.2. Subprocesso Requisitos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#22-subprocesso-requisitos)
+  - [2.2. Subprocesso Requisitos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento)
 
 - [3. Processo de Medição e Análise](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3-processo-de-medi%C3%A7%C3%A3o-e-an%C3%A1lise)
 
@@ -144,9 +144,9 @@ papel na elaboração do projeto, reiniciando o ciclo.
 
 ## 2.1. Subprocesso Desenvolvimento
 
-![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/evDVWWA.png)
+![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/sCHBNiY.png)
 
-[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/evDVWWA.png)
+[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/sCHBNiY.png)
 
 ### 2.1.1. Atividades do subprocesso de desenvolvimento
 
