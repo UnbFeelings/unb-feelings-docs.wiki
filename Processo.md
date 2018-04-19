@@ -20,7 +20,7 @@
 
   - [3.1. Atividades do subprocesso de medição e análise](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#31-atividades-do-subprocesso-de-medi%C3%A7%C3%A3o-e-an%C3%A1lise)
 
-- [4. Inspirações para o Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo/_edit#4-inspira%C3%A7%C3%B5es-para-o-processo)
+- [4. Inspirações para o Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#4-inspira%C3%A7%C3%B5es-para-o-processo)
 
   - [4.1. Scrum](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo/_edit#41-scrum)
 
