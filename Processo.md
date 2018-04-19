@@ -22,9 +22,9 @@
 
 - [4. Inspirações para o Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#4-inspira%C3%A7%C3%B5es-para-o-processo)
 
-  - [4.1. Scrum](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo/_edit#41-scrum)
+  - [4.1. Scrum](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#41-scrum)
 
-  - [4.2 SAFe](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo/_edit#42-safe)
+  - [4.2 SAFe](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#42-safe)
 
 
 # 1. Processo Geral
