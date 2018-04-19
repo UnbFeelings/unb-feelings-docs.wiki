@@ -30,7 +30,7 @@ A Equipe de Processo tem como responsabilidades: planejar o que será medido e o
 A Equipe de Qualidade criará medidas de contingência caso sejam encontrados valores insatisfatórios para as métricas colhidas pela equipe de processo.
 
 ### 2.3 Coletor de metricas 
-O coletor de metricas possui a responsabilidade de coletar as metricas.
+O coletor de metricas deve ser um membro da equipe de processo, onde este possui a responsabilidade de coletar as metricas.
 
 ## 3. Especificações de medições do projeto de software
 ### 3.1 Necessidades de informação e objetivos do processo de medição
