@@ -12,13 +12,19 @@
 #### 1.1.1.1 Questão 1 - A equipe está aderindo ao processo?
 ##### 1.1.1.1.1 Percentual de aderência ao processo
 * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
-* **Descrição**: 
-* **Fórmula**:
-* **Escala**: 
-* **Coleta**: 
-* **Procedimento**: 
-* **Análise**:
-* **Providência**: 
+* **Descrição**: Razão entre a quantidade de atividades planejadas e atividades realizadas numa sprint.
+* **Fórmula**: **PAP = (QAP/QAR) * 100**, onde **QAP** é a quantidade de atividades planejadas para a sprint e **QAR** é a quantidade de atividades realizadas na sprint.
+* **Escala**: Racional.
+* **Coleta**: Responsável: Equipe de medição
+* **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se averiguar os artefatos entregues.
+* **Análise**: 
+|  INDICADOR   | PAP |
+|----------|:------:|
+| ÓTIMO    |   100%   |
+| BOM      |   70% ~ 99%   |
+| RAZOÁVEL |   50% ~ 69%   |
+| RUIM     |   0% ~ 49%  |
+* **Providência**: Deve-se investigar a razão da não realização das atividades, e de acordo com o resultado auxilar a equipe de desenvolvimento encontrar os gargalos e/ou melhorar o processo para melhor se adequar ao contexto da equipe.
 
 #### 1.1.1.2 Questão 2 - A equipe está executando as atividades propostas?
 ##### 1.1.1.2.1 Percentual de artefatos planejados concluídos por sprint
