@@ -57,3 +57,31 @@ O plano de Medição contempla as métricas que serão utilizadas para a realiza
 - [ ] Definir métricas, com suas respectivas descrições, escalas e procedimento de análise.
 - [ ] Explicar de a metodologia adotada na seleção das métricas
 - [ ] Estar de acordo com o [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
+
+## Planejar Treinamentos
+
+No planejamento de treinamentos cada equipe deve produzir um documento com os treinamentos que serão realizados e os temas que serão discutidos, e por que abordar tal tema tendo em vista o que foi realizado pela equipe até o momento.
+
+### Critérios de Aceitação
+
+Os critérios de aceitação desse plano são obtidos por meio de conversas com os membros das equipes.
+
+* [ ] A equipe treinada compreender o que lhe foi passada
+* [ ] A equipe que acabou de entrar em uma nova área não sofrer com grandes dificuldades
+
+## Incremento de software
+
+Estórias de usuário desenvolvidas
+
+### Critérios de aceitação:
+
+* [ ]  Estórias desenvolvidas e testadas
+
+
+## Requisitos
+
+Este artefato é um registro da reunião com o cliente, este artefato não precisa definir detalhadamente features mas precisa conter as idéias de onde elas derivarão.
+
+### Critérios de aceitação
+
+* [ ] Todas as features devem estar rastreadas com uma das idéias registradas neste documento
