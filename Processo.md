@@ -144,9 +144,9 @@ papel na elaboração do projeto, reiniciando o ciclo.
 
 ## 2.1. Subprocesso Desenvolvimento
 
-![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/FeG1uCH.png)
+![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/evDVWWA.png)
 
-[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/FeG1uCH.png)
+[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/evDVWWA.png)
 
 ### 2.1.1. Atividades do subprocesso de desenvolvimento
 
