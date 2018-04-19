@@ -209,9 +209,9 @@ aplicação.
   * Analisar critérios de aceitação.
   * Escrever testes baseado nos critérios de aceitação.
 
-#### 2.1.1.4. Realizar Daily Meeting
+#### 2.1.1.4. Realizar Reunião com a Equipe
 
-* **Descrição:** ​Também em paralelo ao desenvolvimento acontecem as reuniões de equipe, também conhecidas como ​ stand up’s, ​ como definidos na metodologia scrum, reuniões diárias com duração de no máximo 20 minutos.
+* **Descrição:** ​Também em paralelo ao desenvolvimento acontecem as reuniões de equipe, pelo menos duas vezes na semana, também conhecidas como ​ stand up’s, ​ como definidos na metodologia scrum, reuniões com duração de no máximo 20 minutos.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
 * **Produto Gerado** Não há.
