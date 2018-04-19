@@ -24,14 +24,16 @@ O backlog da Release possui o mesmo formato do backlog do Produto, mas conta ape
 
 ### Descrição do Artefato:
 
-O backlog da sprint deve ser composto por Histórias de Usuário ou Histórias Técnicas. Além de possuírem as suas respectivas pontuações e critérios de aceitação. Para cada sprint, um artefato deste é criado.
+O backlog da sprint deve ser composto por estórias de usuário, estórias técnicas ou ambos. Além de possuírem as suas respectivas pontuações, critérios de aceitação e os membros que irão desenvolvê-la.
 
-### Critérios de Aceitação:
+### Critérios de Aceitação
 
-- [ ] Nome das Histórias de Usuário/Histórias Técnicas
-- [ ] Descrições das Histórias
-- [ ] Pontuação das Histórias
-- [ ] Critérios de aceitação das Histórias
+* [ ] Nome das Histórias de Usuário/Histórias Técnicas
+* [ ] Descrições das Histórias
+* [ ] Pontuação das História
+* [ ] Critérios de aceitação das Histórias
+* [ ] Estórias devem abranger todo o requisito a qual ela foi originada
+* [ ] Estórias devem seguir o seguinte template “Eu como (ator) desejo (realizar esta atividade) com objetivo de (chegar a alguma finalidade)”
 
 ## Relatório da Retrospectiva
 
