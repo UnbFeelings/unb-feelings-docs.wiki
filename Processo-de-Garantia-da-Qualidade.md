@@ -18,12 +18,14 @@
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se averiguar os artefatos entregues.
 * **Análise**: 
+
 |  INDICADOR   | PAP |
 |----------|:------:|
 | ÓTIMO    |   100%   |
 | BOM      |   70% ~ 99%   |
 | RAZOÁVEL |   50% ~ 69%   |
 | RUIM     |   0% ~ 49%  |
+
 * **Providência**: Deve-se investigar a razão da não realização das atividades, e de acordo com o resultado auxilar a equipe de desenvolvimento encontrar os gargalos e/ou melhorar o processo para melhor se adequar ao contexto da equipe.
 
 #### 1.1.1.2 Questão 2 - A equipe está executando as atividades propostas?
