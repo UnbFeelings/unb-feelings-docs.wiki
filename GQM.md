@@ -1,5 +1,5 @@
 
-# 1. Processo de Garantia da Qualidade
+# 1. GQM
 
 ## 1.1 GQM do Processo
 
