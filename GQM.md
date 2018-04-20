@@ -5,6 +5,8 @@
 
 ### 1.1.1 Garantir que o processo seja adequado ao contexto da equipe
 
+![](https://i.imgur.com/wln1mls.png)
+
 ![GQM Processo](images/GQM_Processo.png)
 
 [GQM Processo](images/GQM_Processo.png)
@@ -86,6 +88,8 @@
 ## 1.2 GQM do Produto
 
 ### 1.2.1 Objetivo 2 - Garantir que o software atende as necessidades do cliente
+![](https://i.imgur.com/wln1mls.png)
+
 ![GQM Produto](images/GQM_Produto_p1.png)
 
 [GQM Produto](images/GQM_Produto_p1.png)
@@ -138,6 +142,8 @@
 [GQM Produto](images/GQM_Produto_p2-2.png)
 
 #### 1.2.2.1 Objetivo 3 - Garantir a manutenibilidade
+
+![](https://i.imgur.com/xTewYAq.png)
 
 ##### 1.2.2.1.1 Percentual de código testado
 * **Objetivo de Medição**: Manutenibilidade do código fonte.
