@@ -131,6 +131,8 @@
 
 ### 1.2.2 Garantir a manutenibilidade
 
+![](https://i.imgur.com/Os5ujpP.png)
+
 ![GQM Produto](images/GQM_Produto_p2-2.png)
 
 [GQM Produto](images/GQM_Produto_p2-2.png)
