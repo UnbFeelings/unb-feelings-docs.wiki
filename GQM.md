@@ -88,7 +88,7 @@
 ## 1.2 GQM do Produto
 
 ### 1.2.1 Objetivo 2 - Garantir que o software atende as necessidades do cliente
-![](https://i.imgur.com/wln1mls.png)
+![](https://i.imgur.com/yvNaZ0Z.png)
 
 ![GQM Produto](images/GQM_Produto_p1.png)
 
