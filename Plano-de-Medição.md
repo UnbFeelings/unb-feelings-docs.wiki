@@ -1,6 +1,6 @@
 ## 1. Introdução
 
-Em um projeto de desenvolvimento de software bem sucedido é importante que a equipe possua feedbacks sobre o status de desenvolvimento,para que desse moda possa-se ter a apreciação dos pontos fortes e fracos relevantes a código e  modo de trabalho da equipe.
+Em um projeto de desenvolvimento de software bem sucedido é importante que a equipe possua feedbacks sobre o status de desenvolvimento,para que desse modo possa-se ter a apreciação dos pontos fortes e fracos relevantes a código e  modo de trabalho da equipe.
 Através do feedback que o processo de medição proporciona, é possível ter um entendimento global do software, possibilitando tomadas de decisões que melhorem ou reduzam falhas encontradas no desenvolvimento do projeto.
 
 ### 1.1 Propósito
