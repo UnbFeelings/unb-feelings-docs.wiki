@@ -11,17 +11,19 @@ O modelo IDEAL, descreve cinco fases (Fígura 1) de uma iniciativa de SPI que fo
 ![mps](https://user-images.githubusercontent.com/18356890/39738983-cf15f0f2-5264-11e8-8778-96ba647316d6.jpeg)
 Fígura 1 - O modelo IDEAL Fonte: Slide da professora
 
-### Iniciação (Initiating) - 
+## Fases do Modelo IDEAL
+
+### Iniciação (Initiating)
 
 A fase de iniciação do modelo IDEAL é o ponto de partida. Aqui é onde a infra-estrutura de melhoria inicial é estabelecida, e suas funções e responsabilidades são definidas e os recursos iniciais são atribuídos. Nessa fase, um plano SPI é criado para orientar a organização durante as fases de inicialização, diagnóstico e estabelecimento.
 
 Os objetivos gerais do programa SPI são definidos durante a fase de iniciação. Eles são estabelecidos a partir das necessidades de negócios da organização e serão aperfeiçoados e tornados específicos durante a fase de estabelecimento do IDEAL.
 
-### Diagnóstico (Diagnosing) -
+### Diagnóstico (Diagnosing)
 
 A fase de Diagnóstico do modelo IDEAL inicia a organização no caminho da melhoria contínua do processo de software. Nessa fase, o plano de ação da SPI é iniciado de acordo com a visão da organização, plano estratégico de negócios, lições aprendidas de trabalhos de melhoria no passado, principais problemas de negócios enfrentados pela organização e metas de longo prazo. 
 
-### Estabelecimento (Establishing) - 
+### Estabelecimento (Establishing)
 
 Durante a fase de estabelecimento, ocorre a priorização das atividades de melhoria e se criam estratégias para buscar as soluções. O esboço do plano de ação da SPI será concluído de acordo com a visão da organização, plano estratégico de negócios, lições aprendidas de trabalhos de melhoria no passado, principais problemas de negócios enfrentados pela organização e metas de longo prazo.
 
@@ -29,11 +31,11 @@ Durante a fase de estabelecimento, metas mensuráveis ​​são desenvolvidas a
 
 Por fim, são definidas métricas para se monitorar o processo.
 
-### Ação (Acting) - 
+### Ação (Acting)
 
 Na fase de Ação do modelo IDEAL, as soluções para abordar as áreas de melhoria descobertas durante a fase de Diagnóstico são criadas, testadas e implantadas em toda a organização. Serão desenvolvidos planos para executar pilotos para testar e avaliar os processos novos ou aprimorados. 
 
-### Lições (Learning) - 
+### Lições (Learning)
 
 O objetivo desta fase é tornar a próxima passagem pelo modelo IDEAL mais eficaz. As soluções foram desenvolvidas, as lições foram aprendidas e as métricas de desempenho e realização de metas foram coletadas. Esses artefatos se tornarão uma fonte de informações para o pessoal envolvido na próxima passagem pelo modelo.
 
