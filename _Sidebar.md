@@ -11,6 +11,10 @@
 * [Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 * [Critérios de Aceitação para Artefatos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o-para-artefatos)
 
+## Melhoria do processo
+* [Proposta de melhoria do processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Proposta de melhoria do processo)
+* [Plano de comunicação](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano de comunicação)
+
 ## **Requisitos**
 * [Plano de Ensino](https://github.com/UnbFeelings/unb-feelings-documentos/wiki/Plano-de-Ensino)
 
