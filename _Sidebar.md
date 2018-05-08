@@ -13,7 +13,7 @@
 
 ## Melhoria do processo
 * [Abordagem utilizada](https://github.com/UnbFeelings/unb-feelings-docs/wiki/abordagem-utilizada)
-* [Fase de inicialização](https://github.com/UnbFeelings/unb-feelings-docs/wiki/fase-inicialização)
+* [Fase de inicialização](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Fase-de-inicializa%C3%A7%C3%A3o)
 * [Proposta de melhoria do processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/proposta-de-melhoria-do-processo)
 * [Plano de comunicação](https://github.com/UnbFeelings/unb-feelings-docs/wiki/plano-de-comunicação)
 
