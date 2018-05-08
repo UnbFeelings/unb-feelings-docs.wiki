@@ -4,7 +4,6 @@ Para a Segunda Release foram selecionadas as seguintes Features:
 ## 1. Features
 
 ### 1.1. EP01 - Compartilhar sentimentos sobre a UnB
-#### Features
 ##### 1.1.1. FT01 - Timeline
 Feed de postagens que varia em alguns níveis: de usuário, de uma disciplina, de um curso e de toda a UnB.
 
@@ -12,7 +11,6 @@ Feed de postagens que varia em alguns níveis: de usuário, de uma disciplina, d
 Funcionalidade que permite compartilhar os sentimentos do usuários através de um link. 
 
 ### 1.2. EP02 - Diagnosticar sentimentos sobre a UnB
-#### Features
 ##### 1.2.1. FT03 - Filtros
 Exibir apenas as postagens em um dado período de tempo, ou em relacionadas a um determinada disciplina.
 
