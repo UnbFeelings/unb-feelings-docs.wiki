@@ -21,6 +21,23 @@ E as necessidades do negócios podem ser encontradas [aqui](https://github.com/U
 
 A abordagem utilizada será o modelo [IDEAL](https://github.com/UnbFeelings/unb-feelings-docs/issues/31#issuecomment-387286134)
 
+## Maturidade 
+
+O modelo IDEAL, na maioria das vezes, é utilizado como mecanismo para implementar o **CMMI** - Capability Maturity Model. **CMMI** é um modelo de capacitação de maturidade, que tem como objetivo mais do que uma simples melhoria de processos.
+No Brasil, com o objetivo bem próximo, foi desenvolvido  E com um objetivo bem próximo ao CMMI, foi desenvolvido no Brasil, o
+MPS BR. (Weber et al., 2007) 
+
+CMMI
+
+![este](http://www.isdbrasil.com.br/img/cinco-niveis-maturidade-cmmi.jpg)
+
+### Atual
+
+
+
+### Esperada
+Data: fim do ciclo 02 (29/05/2018)
+
 ## Custo
 
 ## Tempo de resultado
