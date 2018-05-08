@@ -6,11 +6,11 @@ O processo inicialmente foi criado depois do início do desenvolvimento e não f
 
 Para alcançar este objetivo, algumas metas foram definidas:
 
-- [x] Estruturar o plano de comunicação
-- [x] Seguir o plano de comunicação
-- [x] Resolver dependências do ciclo anterior (tasks não resolvidas)
-- [x] Estruturar o novo processo
-- [x] Acompanhar a equipe de desenvolvimento com o novo processo
+- [] Estruturar o plano de comunicação
+- [] Seguir o plano de comunicação
+- [] Resolver dependências do ciclo anterior (tasks não resolvidas)
+- [] Estruturar o novo processo
+- [] Acompanhar a equipe de desenvolvimento com o novo processo
 
 
 As partes interessadas são a alta direção, o cliente e as equipes da empresa: desenvolvimento, processo e qualidade. E estão melhor descritas [aqui](https://github.com/UnbFeelings/unb-feelings-docs/issues/31#issuecomment-387245723).
