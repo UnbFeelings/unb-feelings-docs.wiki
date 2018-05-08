@@ -21,7 +21,7 @@ A comunicação interna de uma equipe deve ser feita de maneira orgânica, frequ
 
 ## 3.2. Comunicação externa
 
-Para a comunicação externa, isto é, entre as equipes e a cliente do projeto estabelece-se a utilização de canais de comunicação dentro da ferramenta slack. Inicialmente, propõe-se a criação de 3 canais (Geral, Alta Gerência e Feedback de Processo).
+Para a comunicação externa, isto é, entre as equipes e o cliente do projeto estabelece-se a utilização de canais de comunicação dentro da ferramenta slack. Inicialmente, propõe-se a criação de 3 canais (Geral, Alta Gerência e Feedback de Processo).
 
 ### 3.2.1. Geral
 
@@ -29,7 +29,7 @@ No canal geral tem a presença de *TODOS* os membros das equipes e pode ser util
 
 ### 3.2.2. Alta Gerência
 
-No canal da Alta Gerência têm-se a presença da equipe de GQA e da cliente. É uma alternativa aqueles que não podem se encontrar com ela em sala de aula, além de poder ter um canal privado de comunicação para estratégias de auditorias.
+No canal da Alta Gerência têm-se a presença da equipe de GQA e do cliente. É uma alternativa aqueles que não podem se encontrar com ela em sala de aula, além de poder ter um canal privado de comunicação para estratégias de auditorias.
  
 ### 3.2.3. Feedback de Processo
 
