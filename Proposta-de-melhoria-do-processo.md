@@ -13,4 +13,4 @@ A abordagem utilizada será o modelo [IDEAL](https://github.com/UnbFeelings/unb-
 ## Custo
 
 ## Tempo de resultado
-
+Com a mudança e melhoria do processo, esta só poderá ser avaliada ao fim do _ciclo 02_, por ser o primeiro ciclo que será aplicado as melhorias. E a partir dos resultados, pode ser feito uma comparação com os ciclos anteriores. 
