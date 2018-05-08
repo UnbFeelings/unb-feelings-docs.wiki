@@ -21,3 +21,4 @@ A fase de inicialização conta com os seguintes passos:
 * 1.9 Definir os Princípios Orientadores do Programa SPI
 * 1.10 Lançar o programa 
 
+> Para essa fase inicial, foi feito uma reunião com o grupo para definir o que faríamos e até onde faria sentido chegar para a reunião com a alta gerência (Aula do dia 08/05). Então foi definido que será feito os quatro primeiros passos, para se elaborar a proposta de melhoria do processo de software. E então durante a aula irá acontecer o passo 1.5 Obter Aprovação para a proposta do SPI.
