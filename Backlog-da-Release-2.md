@@ -20,5 +20,5 @@ Mostrar informações dos sentimentos em forma de gráficos, tanto para pessoas 
 
 
 ***
-**OBS:** Estes requisitos foram derivados de discussões e reuniões com o cliente e a equipe na sala de aula. O registro desses *resquisitos informais* pode ser encontrado [neste link](https://drive.google.com/drive/folders/1rM5C16fqk0GZhVcly-Jybytd3J8so-aY?usp=sharing).
+**OBS:** Estes requisitos foram derivados de discussões e reuniões com o cliente e a equipe na sala de aula. O registro desses *requisitos informais* pode ser encontrado [neste link](https://drive.google.com/drive/folders/1rM5C16fqk0GZhVcly-Jybytd3J8so-aY?usp=sharing).
 ***
