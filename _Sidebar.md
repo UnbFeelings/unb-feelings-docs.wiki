@@ -26,3 +26,4 @@
 * [Backlog da Release 2](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2)
 
 ### Sprint 1
+* [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01)
