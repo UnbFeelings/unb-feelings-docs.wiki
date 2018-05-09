@@ -16,3 +16,9 @@ Exibir apenas as postagens em um dado período de tempo, ou em relacionadas a um
 
 ##### 1.2.2. FT04 - Gráficos 
 Mostrar informações dos sentimentos em forma de gráficos, tanto para pessoas como para disciplinas, cursos e toda a UnB
+
+
+
+***
+**OBS:** Estes requisitos foram derivados de discussões e reuniões com o cliente e a equipe na sala de aula. O registro desses *resquisitos informais* pode ser encontrado [neste link](https://drive.google.com/open?id=1-uQnbFRqk2pHF2kCBU9klpNydC7PoKC9).
+***
