@@ -31,22 +31,22 @@
   * Determinar um plano de alto nível que inclui as atividades e o planejamento na fase de Estabelecimento.
   * Determinar os benefícios para a organização.
   * Iniciar a criação do plano de comunicação da organização.
-* 1.4 **Educar e Construir Suporte**: O objetivo dessa fase é comunicar para a organização que o processo de melhoria poderá acontecer na empresa, informando os envolvidos, quais são as expectativas, entre outros aspectos relacionados à comunicação. As atividades são:
+* **1.4 Educar e Construir Suporte**: O objetivo dessa fase é comunicar para a organização que o processo de melhoria poderá acontecer na empresa, informando os envolvidos, quais são as expectativas, entre outros aspectos relacionados à comunicação. As atividades são:
   * Criar vários _briefings_ que informem quais são os departamentos envolvidos, porque será iniciado, como irá afetar a empresa, e quais são os objetivos. Essas reuniões tem que ser direcionadas para cada "público alvo da organização"
-* 1.5 **Obter Aprovação para a Proposta do SPI e Recursos Iniciais**: O objetivo desta atividade é informar à alta gerência sobre o processo de melhoria de processo e conseguir aprovação para a alocação de pessoas e de recursos para a realização das melhorias.
-* 1.6 **Estabelecer Infraestrutura de Melhoria de Processos de Software**: O objetivo desta atividade é criar uma infraestrutura para a execução do processo de melhoria de processo. Essa infraestrutura tem como objetivo facilitar a execução do processo de melhoria, removendo bloqueios, facilitando a visibilidade, a troca de informações, e possibilitando que as lições aprendidas sejam de fácil acesso. As sub-tarefas desta atividade são:
+* **1.5 Obter Aprovação para a Proposta do SPI e Recursos Iniciais**: O objetivo desta atividade é informar à alta gerência sobre o processo de melhoria de processo e conseguir aprovação para a alocação de pessoas e de recursos para a realização das melhorias.
+* **1.6 Estabelecer Infraestrutura de Melhoria de Processos de Software**: O objetivo desta atividade é criar uma infraestrutura para a execução do processo de melhoria de processo. Essa infraestrutura tem como objetivo facilitar a execução do processo de melhoria, removendo bloqueios, facilitando a visibilidade, a troca de informações, e possibilitando que as lições aprendidas sejam de fácil acesso. As sub-tarefas desta atividade são:
   - Estabelecer Grupo de Gestão de Direção, para criar responsabilidade sobre o processo de melhoria de processo como um todo.
   - Estabelecer grupo de processo de engenharia de software, para criar responsabilidade no âmbito de facilitador da implementação do processo de melhoria.
   - Manter a visibilidade em relação ao progresso do processo de melhoria.
   - Facilitar e encorajar a troca de informações.
   - Guardar lições aprendidas e melhorias desenvolvidas.
   - Criar rede de suporte às pessoas envolvidas no processo de melhoria, para que estas possam obter ajuda e conselhos em relação às experiências durante o processo de melhoria.
-* 1.7 **Avaliar o clima para o SPI**: O propósito desta atividade é identificar quais são as possíveis barreiras na organização que terão impacto no programa de melhoria, e pensar em formas possíveis para garantir que as melhorias feitas durante o programa perdurem com o passar do tempo. As sub-atividades são:
+* **1.7 Avaliar o clima para o SPI**: O propósito desta atividade é identificar quais são as possíveis barreiras na organização que terão impacto no programa de melhoria, e pensar em formas possíveis para garantir que as melhorias feitas durante o programa perdurem com o passar do tempo. As sub-atividades são:
   - Avaliar a cultura organizacional, planos de comunicação existentes, resistência ao programa de melhoria e outras barreiras, de maneira a pensar em melhorias e estratégias para contornar possíveis barreiras.
-* 1.8 Definir metas gerais do SPI: O objetivo dessa atividade é definir objetivos para o processo de melhoria, possivelmente passíveis de medição, que possam permitir que os resultados do programa de melhoria sejam avaliados. As subatividades são:
+* **1.8 Definir metas gerais do SPI**: O objetivo dessa atividade é definir objetivos para o processo de melhoria, possivelmente passíveis de medição, que possam permitir que os resultados do programa de melhoria sejam avaliados. As subatividades são:
   - Obter informações sobre quais objetivos organizações bem sucedidas estão conseguindo realizar.
   - Definir objetivos de alto nível a partir da visão, plano de negócios e outros artefatos, sejam objetivos a longo prazo ou curto prazo.
-* 1.9 Definir os Princípios Orientadores do Programa SPI
-* 1.10 Lançar o programa 
+* **1.9** Definir os Princípios Orientadores do Programa SPI
+* **1.10** Lançar o programa 
 
 > Para essa fase inicial, foi feito uma reunião com o grupo para definir o que faríamos e até onde faria sentido chegar para a reunião com a alta gerência (Aula do dia 08/05). Então foi definido que será feito os quatro primeiros passos, para se elaborar a proposta de melhoria do processo de software. E então durante a aula irá acontecer o passo 1.5 Obter Aprovação para a proposta do SPI.
