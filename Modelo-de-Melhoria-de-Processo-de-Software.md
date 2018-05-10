@@ -9,6 +9,8 @@
       4. [Ação (Acting)](#214-ação-acting)  
       5. [Lições (Learning)](215-lições-learning)  
 
+---
+
 ## 1. Introdução
 
 Um processo de software é o conjunto de atividades e procedimentos que são executados com o objetivo de construir um produto de software. Para que o produto a ser obtido tenha uma qualidade alta, é importante que o seu processo de fabricação, ou seja, o processo utilizado para produzir o produto de software seja efetivo e melhorado continuamente. O ato de melhorar um processo de software é denominado Melhoria de Processo de Software, ou SPI.
@@ -18,6 +20,8 @@ Um modelo de melhoria de processo de software é um modelo que define atividades
 Existem vários modelos que podem ser utilizados para realizar a melhoria de processo de software, cada um com suas vantagens e desvantagens, podendo ser aplicados em diferentes contextos. No contexto da empresa **Go Horse +**, o modelo a ser utilizado é o **Modelo IDEAL**.
 
 <p align="justify"> Durante um programa de melhoria de processo de software é importante seguir um modelo para ter um rumo e conseguir ter melhores resultados durante a execução deste programa. No contexto da matéria de Melhoria de Processo de Software foi designado ao grupo utilizar o modelo IDEAL (Initiating-Diagnosing-Establishing-Acting-Learning).
+
+---
 
 ## 2. O Modelo IDEAL
 
