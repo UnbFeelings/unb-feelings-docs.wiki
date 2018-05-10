@@ -2,12 +2,12 @@
 
 [1. Introdução](#1-introdução)  
 [2. O Modelo IDEAL](#2-o-modelo-ideal)   
-  [2.1 Fases do Modelo IDEAL](#21-fases-do-modelo-ideal)
-    [2.1.1 Iniciação (Initiating)](#211-iniciação-initiating)  
-    [2.1.2 Diagnóstico (Diagnosing)](#212-diagnóstico-diagnosing)
-    [2.1.3 Estabelecimento (Establishing)](#213-estabelecimento-establishing)  
-    [2.1.4 Ação (Acting)](#214-ação-acting)  
-    [2.1.5 Lições (Learning)](215-lições-learning)  
+    [2.1 Fases do Modelo IDEAL](#21-fases-do-modelo-ideal)  
+      [2.1.1 Iniciação (Initiating)](#211-iniciação-initiating)  
+      [2.1.2 Diagnóstico (Diagnosing)](#212-diagnóstico-diagnosing)  
+      [2.1.3 Estabelecimento (Establishing)](#213-estabelecimento-establishing)  
+      [2.1.4 Ação (Acting)](#214-ação-acting)  
+      [2.1.5 Lições (Learning)](215-lições-learning)  
 
 ## 1. Introdução
 
