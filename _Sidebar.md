@@ -13,9 +13,9 @@
 
 ## Melhoria do processo
 * [Modelo de Melhoria de Processo de Software](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software)
-* [Fase de inicialização](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Fase-de-inicializa%C3%A7%C3%A3o)
-* [Proposta de melhoria do processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/proposta-de-melhoria-do-processo)
-* [Plano de comunicação](https://github.com/UnbFeelings/unb-feelings-docs/wiki/plano-de-comunicação)
+  * [Inicialização](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Fase-de-inicializa%C3%A7%C3%A3o)
+    * [Proposta de melhoria do processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/proposta-de-melhoria-do-processo)
+    * [Plano de comunicação](https://github.com/UnbFeelings/unb-feelings-docs/wiki/plano-de-comunicação)
 
 ## **Requisitos**
 * [Plano de Ensino](https://github.com/UnbFeelings/unb-feelings-documentos/wiki/Plano-de-Ensino)
