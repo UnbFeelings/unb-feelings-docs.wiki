@@ -12,9 +12,25 @@
 
 ![iniciacao](https://user-images.githubusercontent.com/18356890/39739994-08923aac-526a-11e8-9eba-0870ea1c71fe.jpeg)
 
-* 1.1 Começando
-* 1.2 Identificar as necessidades de negócios e os drivers para melhoria
-* 1.3 Criar uma proposta de melhoria do processo de software (SPI)
+* **1.1 Começando**: O objetivo desta atividade é organizar uma equipe que irá criar uma proposta de melhoria que dê fundamento para o início de um processo de melhoria de software. Essa equipe terá que:
+  * Criar uma equipe de melhoria.
+  * Identificar "o clima para a mudança".
+  * Identificar políticas que deem suporte ou impeçam a criação de um programa de melhoria de processo de software.
+  * Identificar abordagens para a realização de SPI, e selecionar a que melhor se enquadra na organização.
+* 1.2 Identificar as necessidades de negócios e os drivers para melhoria: O objetivo dessa atividade é entender quais são as necessidades que fundamentam a necessidade de melhoria do processo de software. É importante que essas necessidades sejam alinhadas aos objetivos organizacionais e de negócio, e não à desejos pessoas de cada indivíduo. Os passos para concluir essa atividade são:
+  * Identificar as necessidades de negócio, realizando entrevistas com os gerentes do projeto e recorrendo a documentos de que relatam a visão da organização.
+  * Revisar as necessidades, se verificando se elas podem ou não ser satisfeitas seguindo um processo de melhoria de software.
+  * Definir como um programa de melhoria de processo de software pode satisfazer às necessidades de negócio.
+* 1.3 Criar uma proposta de melhoria do processo de software (SPI): O objetivo desse passo é criar uma proposta que irá ser apresentada para o gerente da empresa, explicando o que o programa de melhoria de processo é, porque ele deve ser feito, quanto irá custar, quanto tempo vai demorar, e qual será a abordagem utilizada. As atividades dessa tarefa são:
+  * Identificar os stakeholders gerenciais;
+  * Chegar a um consenso em relação aos problemas que serão endereçados pela proposta do processo de melhoria.
+  * Estabelecer objetivos para o programa de melhoria, garantindo consistência com os objetivos de negócio.
+  * Iniciar uma visão do estado de maturidade desejado para o processo da organização.
+  * Determinar escopo.
+  * Determinar as responsabilidades dos envolvidos.
+  * Determinar um plano de alto nível que inclui as atividades e o planejamento na fase de Estabelecimento.
+  * Determinar os benefícios para a organização.
+  * Iniciar a criação do plano de comunicação da organização.
 * 1.4 Educar e Construir Suporte
 * 1.5 Obter Aprovação para a Proposta do SPI e Recursos Iniciais
 * 1.6 Estabelecer Infraestrutura de Melhoria de Processos de Software
