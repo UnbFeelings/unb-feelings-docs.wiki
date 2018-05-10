@@ -1,10 +1,12 @@
-## Visão geral
+## 1. Visão geral
 
 <p align="justify"> A fase de iniciação do modelo IDEAL é o ponto de partida. Aqui é onde a infra-estrutura de melhoria inicial é estabelecida, e suas funções e responsabilidades são definidas e os recursos iniciais são atribuídos. Nessa fase, um plano SPI é criado para orientar a organização durante as fases de inicialização, diagnóstico e estabelecimento.
 
 <p align="justify"> Os objetivos gerais do programa SPI são definidos durante a fase de iniciação. Eles são estabelecidos a partir das necessidades de negócios da organização e serão aperfeiçoados e tornados específicos durante a fase de estabelecimento do IDEAL.
 
-## Passos 
+---
+
+## 2. Atividades
 
 <p align="justify"> A fase de inicialização conta com os seguintes passos:
 
