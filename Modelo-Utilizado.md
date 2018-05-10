@@ -1,3 +1,14 @@
+## Sumário
+
+[1. Introdução][1. Introdução]  
+[2. O Modelo IDEAL][2. O Modelo IDEAL]  
+  [2.1 Fases do Modelo IDEAL][2.1 Fases do Modelo IDEAL]
+    [2.1.1 Iniciação (Initiating)][2.1.1 Iniciação (Initiating)]
+    [2.1.2 Diagnóstico (Diagnosing)][2.1.2 Diagnóstico (Diagnosing)]
+    [2.1.3 Estabelecimento (Establishing)][2.1.3 Estabelecimento (Establishing)]
+    [2.1.4 Ação (Acting)][2.1.4 Ação (Acting)]
+    [2.1.5 Lições (Learning)][2.1.5 Lições (Learning)]
+
 ## 1. Introdução
 
 Um processo de software é o conjunto de atividades e procedimentos que são executados com o objetivo de construir um produto de software. Para que o produto a ser obtido tenha uma qualidade alta, é importante que o seu processo de fabricação, ou seja, o processo utilizado para produzir o produto de software seja efetivo e melhorado continuamente. O ato de melhorar um processo de software é denominado Melhoria de Processo de Software, ou SPI.
