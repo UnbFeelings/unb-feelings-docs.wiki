@@ -52,7 +52,7 @@
 ##### 1.1.1.2.2 Percentual de métricas coletadas
 * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
 * **Descrição**: Calcula a razão entre métricas planejadas e métricas coletadas.
-* **Fórmula**: **PMS = (QMP/QMC) * 100**, onde **QMP** é a quantidade de métricas planejadas para a sprint e **QMC** é a quantidade de métricas coletadas na sprint.
+* **Fórmula**: **PMS = (QMC/QMP) * 100**, onde **QMP** é a quantidade de métricas planejadas para a sprint e **QMC** é a quantidade de métricas coletadas na sprint.
 * **Escala**: Racional
 * **Coleta**: Responsável: Equipe de Medição
 * **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas foram devidamente coletadas.
