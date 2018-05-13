@@ -7,9 +7,12 @@
 * [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo)
 * [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)
 * [Políticas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Pol%C3%ADticas)
-* [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
 * [Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 * [Critérios de Aceitação para Artefatos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o-para-artefatos)
+
+## Templates
+* [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
+* [Template para Resultado de Métricas Coletadas por Sprint](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint)
 
 ## Métricas
 ### Iteração 2
