@@ -101,3 +101,5 @@ utilizado independente do Product Owner decidir por liberá-lo ou não.
 
 # REFERÊNCIAS
 > SCHWABER, Ken. SUTHERLAND, Jeff. The Scrum Guide The Definitive Guide to Scrum: The Rules of the Game. 2017         < https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf >
+
+> https://br.atlassian.com/agile/kanban
