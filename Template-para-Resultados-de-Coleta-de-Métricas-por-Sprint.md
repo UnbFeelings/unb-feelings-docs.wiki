@@ -6,15 +6,14 @@ O Resultado de Coleta de Métrica por Sprint é o resultado obtido após a colet
 
 ## 2. Template para Resultados de Coleta de Métricas por Sprint
 ### 2.1 Identificadores da Sprint
-#### 2.1.1 Número e Planejamento da Sprint
+#### 2.1.1 Número, data, e planejamento da Sprint
 
-Deve-se identificar a sprint pelo seu número dentro da iteração e também _linkar_ seu artefato de planejamento.
+Deve-se identificar a sprint pelo seu número dentro da iteração e também _linkar_ seu artefato de planejamento, além de indicar qual a data na qual a sprint foi realizada.
 
 Exemplo:
-
-_Sprint 1_
-
-[_Planejamento_](https://)
+* _Número da Sprint: 1_
+* _Planejamento da Sprint: [Planejamento](https://)_
+* _Data: 13/05/2018 até 21/05/2018_
 
 #### 2.1.2 Responsáveis
 
