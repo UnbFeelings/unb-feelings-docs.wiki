@@ -98,4 +98,4 @@ passo na direção de uma visão ou de um objetivo. O incremento deve estar na c
 utilizado independente do Product Owner decidir por liberá-lo ou não.
 
 # REFERÊNCIAS
-> https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-Portuguese-Brazilian.pdf
+> SCHWABER, Ken. SUTHERLAND, Jeff. The Scrum Guide The Definitive Guide to Scrum: The Rules of the Game. 2017         < https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf >
