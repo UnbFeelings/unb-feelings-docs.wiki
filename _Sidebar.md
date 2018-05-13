@@ -1,38 +1,40 @@
-## **UnB Feelings**
-* [Home](https://github.com/UnbFeelings/unb-feelings-documentos/wiki)
-* [Visão](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Vis%C3%A3o)
-* [Arquitetura](https://github.com/UnbFeelings/unb-feelings-documentos/wiki/Documento-de-Arquitetura)
+# [UnB Feelings](https://github.com/UnbFeelings/unb-feelings-documentos/wiki)
 
-## Processo
-* [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo)
+## Equipe de Processo
+
+### Processo da Empresa
+* [Processo Geral](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo)
 * [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)
 * [Políticas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Pol%C3%ADticas)
 * [Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 * [Critérios de Aceitação para Artefatos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o-para-artefatos)
 
-## Templates
+### Templates
 * [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
 * [Template para Resultado de Métricas Coletadas por Sprint](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint)
 
-## Métricas
-### Iteração 2
+### Métricas
+#### Iteração 2
 * [Sprint 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-1)
 * [Sprint 2](https://)
 * [Sprint 3](https://)
 
-
-## Melhoria do processo
+### Melhoria do processo
 * [Modelo de Melhoria de Processo de Software](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software)
   * [Inicialização](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Fase-de-inicializa%C3%A7%C3%A3o)
     * [Proposta de melhoria do processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/proposta-de-melhoria-do-processo)
     * [Plano de comunicação](https://github.com/UnbFeelings/unb-feelings-docs/wiki/plano-de-comunicação)
-  * [Diagnóstico]()
+  * [Diagnóstico](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software#212-diagn%C3%B3stico-diagnosing)
     * [Estado Desejado](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Estado-Desejado)
 
-## **Requisitos**
+## Equipe de Desenvolvimento
+
+### **Requisitos**
 * [Plano de Ensino](https://github.com/UnbFeelings/unb-feelings-documentos/wiki/Plano-de-Ensino)
 
-## **Documentação do Desenvolvimento**
+### Artefatos
+* [Visão](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Vis%C3%A3o)
+* [Arquitetura](https://github.com/UnbFeelings/unb-feelings-documentos/wiki/Documento-de-Arquitetura)
 * [Backlog do Produto](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-do-Produto)
 * [Backlog da Release 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-1)
 * [Backlog da Release 2](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2)
