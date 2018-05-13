@@ -96,3 +96,6 @@ atender a definição de “Pronto” do Time Scrum. Um incremento é uma parte 
 inspecionável de trabalho pronto que suporta empirismo no final da sprint. O incremento é um
 passo na direção de uma visão ou de um objetivo. O incremento deve estar na condição de ser
 utilizado independente do Product Owner decidir por liberá-lo ou não.
+
+# REFERÊNCIAS
+> https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-Portuguese-Brazilian.pdf
