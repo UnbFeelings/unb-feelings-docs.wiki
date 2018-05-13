@@ -99,7 +99,7 @@ inspecionável de trabalho pronto que suporta empirismo no final da sprint. O in
 passo na direção de uma visão ou de um objetivo. O incremento deve estar na condição de ser
 utilizado independente do Product Owner decidir por liberá-lo ou não.
 
-# 1.5 Referências
+### 1.5 Referências
 > SCHWABER, Ken. SUTHERLAND, Jeff. The Scrum Guide The Definitive Guide to Scrum: The Rules of the Game. 2017         < https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf >
 
 > Como a metodologia Kanban é aplicada ao desenvolvimento de software https://br.atlassian.com/agile/kanban
