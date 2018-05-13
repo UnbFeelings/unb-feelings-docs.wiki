@@ -24,7 +24,7 @@ Exemplo:
   - _Métrica A_
   - _Métrica B_
 
-* _ Responsável Genérico_ 
+* _Responsável Genérico_ 
   - _Métrica X_
   - _Métrica Y_
 
