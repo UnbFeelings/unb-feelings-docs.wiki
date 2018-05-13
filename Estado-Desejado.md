@@ -99,7 +99,159 @@ inspecionável de trabalho pronto que suporta empirismo no final da sprint. O in
 passo na direção de uma visão ou de um objetivo. O incremento deve estar na condição de ser
 utilizado independente do Product Owner decidir por liberá-lo ou não.
 
-# REFERÊNCIAS
+# 1.5 Referências
 > SCHWABER, Ken. SUTHERLAND, Jeff. The Scrum Guide The Definitive Guide to Scrum: The Rules of the Game. 2017         < https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf >
 
 > Como a metodologia Kanban é aplicada ao desenvolvimento de software https://br.atlassian.com/agile/kanban
+
+# 2. Qualidade
+
+### 2.1. Modelo
+
+Em geral, "medição" é o processo pelo qual números ou símbolos são atribuídos a atributos de entidades no mundo real, de modo a descrevê-los de acordo com regras claramente definidas (Fenton e Pfleeger, 1996). O resultado numérico é chamado de "medição". Isso pode ser aplicado a um processo de desenvolvimento de software e a um produto de software.
+
+Medição de software é o processo contínuo de definir, coletar e analisar dados sobre o processo de desenvolvimento de software e seus produtos, a fim de compreender e controlar o processo e seus produtos, e fornecer informações significativas para melhorar esse processo e seus produtos.
+
+A medição de software deve ser realizada apenas para um propósito explicitamente declarado. Assim, o GQM (_goal-oriented measurement_) é um modelo utilizado usado especialmente para programas de melhoria baseados na medição.Seu funcionamento está de acordo com o objetivo da disciplina, sendo assim escolhido para ser utilizado no controle da qualidade do projeto.
+
+### 2.2. O GQM[1]
+
+O GQM representa uma abordagem sistemática para adaptar e integrar metas a modelos de processos de software, produtos e perspectivas de qualidade de interesse, com base nas necessidades do projeto e da organização (Basili et al, 1994a). O resultado da aplicação do método GQM é a especificação de um programa de medição visando um determinado conjunto de questões e um conjunto de regras para a interpretação dos dados de medição.
+
+O método GQM contém quatro fases:
+
+1. A fase de planejamento, durante a qual um projeto para aplicação de medição é selecionado,
+definidos, caracterizados e planejados, resultando em um plano de projeto.
+2. A fase de definição, durante a qual o programa de medição é definido (objetivo,
+perguntas, métricas e hipóteses são definidas) e documentadas.
+3. A fase de Coleta de Dados, durante a qual a coleta de dados real ocorre, resultando em
+Dados coletados.
+4. A fase de Interpretação, durante a qual os dados coletados são processados em relação ao
+métricas definidas nos resultados das medições, que fornecem respostas para as
+perguntas, após as quais a obtenção de metas pode ser avaliada.
+
+A fase de planejamento é realizada para cumprir todos os requisitos básicos para tornar um programa de medição GQM um sucesso, incluindo treinamento, envolvimento de gerenciamento e planejamento de projetos. Durante a fase de definição, todas as entregas GQM são desenvolvidas, principalmente com base em entrevistas estruturadas ou outras técnicas de aquisição de conhecimento. A fase de definição identifica um objetivo, todas as questões, métricas e expectativas relacionadas (hipóteses) das medições. Quando todas as atividades de definição estão concluídas, a medição real pode começar. Durante esta fase de coleta de dados, os formulários de coleta de dados são definidos, preenchidos e armazenados em um banco de dados de medição.
+
+Então, o "trabalho real" pode começar usando os dados de medição. Durante a fase de interpretação,
+as medições são usadas para responder às perguntas declaradas, e essas respostas são novamente usadas para ver se os objetivos declarados foram atingidos
+
+Ao longo dos anos, o GQM evoluiu para incluir modelos de processos e produtos de software,
+resultando em uma abordagem GQM baseada em modelo (Solingen et al, 1995), que define métricas
+duas perspectivas diferentes.Sendo: 
+
+• Definição de métricas por membros da equipe do projeto, usando técnicas de GQM.
+• Definição de métricas com base em modelos de processos e produtos de software.
+
+A modelagem GQM pode ser verificada quanto à consistência e completude com base em processos de software e modelos de produtos. As seguintes atividades são requeridas:
+
+1. Verifique a presença de todas as métricas diretas baseadas em GQM no desenvolvimento do modelo de processo de desenvolvimento de software.
+2. Ajuste o modelo de processo de desenvolvimento de software, adicionando as métricas diretas ausentes.
+3. Verifique a definição do GQM sobre métricas ausentes definidas no modelo de processo de desenvolvimento de software e identifique sua relevância.
+4. Ajuste a definição do GQM, adicionando as métricas diretas (ou indiretas) ausentes.
+5. Decida aceitar o conjunto de métricas diretas.
+
+A verificação de consistência e integralidade entre os modelos de processo de desenvolvimento de software e o GQM significa que todas as métricas definidas em um programa de medição também precisam ser definidas no modelo de processo de desenvolvimento de software. No entanto, se uma determinada métrica direta não estiver definida no modelo de processo de desenvolvimento de software, conforme necessário no modelo GQM, o modelo de processo de desenvolvimento de software deverá ser aprimorado, adicionando a métrica específica. Desta forma, o GQM também suporta a melhoria de seus modelos de processo de desenvolvimento de software.
+
+### 2.3. Técnicas para estruturar o GQM [3]
+
+Um plano GQM consiste em um único objetivo mais os conjuntos de perguntas e métricas necessárias para fornecer uma definição operacional desse objetivo. Três técnicas são introduzidas para o desenvolvimento de planos GQM. Primeiro, são mostrados modelos de metas que auxiliam na geração de uma meta do GQM. Em segundo lugar, as folhas de abstração (um tipo de formulário) são definidas para auxiliar na coleta das informações necessárias para construir um plano detalhado do GQM. Em terceiro e último lugar, são fornecidas duas estruturas que documentam informações relacionadas a produtos e processos nos planos GQM. Um produto que está intimamente relacionado a um plano GQM é um plano de medição.
+A estrutura do GQM consiste em: 
+
+#### 2.3.1. Template de Objetivos
+
+O modelo identifica cinco aspectos principais: o objeto, finalidade, foco de qualidade, ponto de vista e ambiente de um programa de medição. Primeiro, o aspecto do objeto expressa o alvo primário do estudo; isto é, o processo ou produto que será analisado. Segundo, o aspecto objetivo expressa como o objeto será analisado; isto é, será analisado para fins de compreensão e caracterização, será comparado com algum outro objeto, etc. Terceiro, o aspecto do foco de qualidade expressa a propriedade particular do objeto que será analisado no decorrer do estudo,
+como custo, confiabilidade, etc. Em quarto lugar, o aspecto do ponto de vista expressa informações sobre o grupo de pessoas que verá e interpretará os dados.Finalmente, o aspecto do ambiente expressa o contexto no qual o estudo será realizado e é usado para fazer fatores de influência explícito.
+
+Um exemplo de meta de produto construída usando esse modelo pode ser:
+ * Analise o produto final (objeto)
+ * para fins de caracterização (finalidade)
+ * com relação à confiabilidade (foco na qualidade)
+ * do ponto de vista do testador (ponto de vista)
+ * no contexto do Projeto X (ambiente).
+
+Um exemplo de objetivo de processo construído usando esse modelo pode ser:
+* Analise o processo de teste (objeto)
+* com a finalidade de melhoria (propósito)
+* com relação à confiabilidade (foco na qualidade)
+* do ponto de vista do desenvolvedor (ponto de vista)
+* no contexto do Projeto Y (meio ambiente).
+
+#### 2.3.2. Folha de abstração GQM ( _GQM abstraction sheet_ )
+
+Uma folha de abstração GQM é um documento, geralmente uma única folha de papel, que ajuda a elicitar e estruturar informações durante uma entrevista e auxilia na construção, refinamento e revisão de um único plano de GQM. O design da folha de abstração reflete a questão que as pessoas podem pular de um problema para outro durante uma entrevista. Uma folha de abstração ajuda a lidar com esse problema e fornece um lembrete sobre quais questões de categorias genéricas devem ser abordadas. Uma folha de abstração também pode ser usada como uma visão abstrata de um plano GQM que ajuda a revelar as dependências entre as questões desse plano GQM.
+
+
+Uma folha de abstração consiste em quatro quadrantes mais uma seção intitulada "Feedback" .Os quadrantes são: foco na qualidade, fatores de variação, hipótese da linha de base, impacto na hipótese da linha de base
+
+#### 2.3.3. Estrutura dos planos GQM
+
+Um plano GQM documenta o refinamento operacional de uma tarefa de análise. A tarefa é especificada com precisão como uma meta de medição que é refinada por meio de perguntas em métricas. As três camadas de um plano correspondem aos três seguintes níveis[2]:
+
+* Nível conceitual (meta)
+  * Um objetivo é definido para um objeto, por uma variedade de razões, com relação a vários modelos de qualidade, de vários pontos de vista e relativos a um ambiente particular.
+
+* Nível operacional (pergunta)
+   * Um conjunto de perguntas é usado para definir modelos do objeto de estudo e, em seguida, enfoca esse objeto para caracterizar a avaliação ou a realização de um objetivo específico.
+
+* Nível quantitativo (métrico)
+   * Um conjunto de métricas, baseado nos modelos, está associado a todas as perguntas para respondê-las de maneira mensurável.
+
+##### 2.3.3.1 Estrutura para planos GQM orientados a produtos
+
+Três grandes categorias de questões precisam ser abordadas para cada produto em estudo, ou seja, a definição do produto, a definição do foco da qualidade e o feedback relacionado ao foco da qualidade.
+
+* **Definição do produto:** Esta primeira categoria de perguntas inclui questões relacionadas a atributos lógicos e físicos, custo de desenvolvimento, mudanças durante o desenvolvimento, contexto operacional e outros aspectos que ajudam a caracterizar o produto.
+
+* **Definição do foco de qualidade:** Esta segunda categoria inclui questões relacionadas ao modelo principal do foco de qualidade que é usado, a validade do modelo para o ambiente específico, a validade dos dados coletados e também pode incluir uma fundamentação do modelo. Por exemplo, um modelo de “confiabilidade” de foco de qualidade pode ser simplesmente o número de falhas operacionais críticas e não críticas que foram relatadas durante a fase de teste de aceitação.
+
+* **Feedback relacionado ao foco da qualidade:** Essa terceira categoria inclui perguntas, relativas ao foco da qualidade, que pedem as informações necessárias ao tentar melhorar o produto.
+
+##### 2.3.3.1 Estrutura para planos GQM orientados a processo
+
+Três grandes categorias de questões precisam ser abordadas para cada processo em estudo, ou seja, a definição do processo, a definição do foco da qualidade e o feedback relativo ao foco da qualidade do uso desse processo. Um plano GQM orientado ao processo é o mesmo que um plano GQM orientado para o produto em relação às duas últimas categorias de questões.
+
+* **Definição do processo:** A primeira categoria inclui questões relacionadas à conformidade do processo e à conformidade do domínio. Conformidade do processo inclui tanto uma caracterização do processo e uma avaliação de quão bem o processo foi seguido. Conformidade de domínio inclui uma caracterização do objeto ao qual o processo é aplicado e uma análise do conhecimento do executor do processo referente ao objeto.
+
+* **Definição do foco e feedback da qualidade:** Os propósitos e estruturas da segunda e terceira categorias de perguntas para um plano orientado para o processo são essencialmente idênticos aos seus correspondentes no plano orientado para o produto; seus conteúdos são naturalmente muito diferentes
+
+#### 2.3.4. Planos de Medição
+
+Um plano de medição descreve quando, como e por quem os dados exigidos pelas métricas no plano GQM são coletados. Essencialmente, o plano de medição deve determinar o procedimento de coleta (quem, como e quando) para cada métrica no plano GQM. Se formulários ou ferramentas forem usados para coletar dados, eles devem ser incluídos (formulários) ou descritos em detalhes (ferramentas) no plano de medição.
+
+### 2.4. Papéis do GQM
+
+Segundo Sollingen [1], temos as seguintes informações em relação aos papéis necessários durante a utilização do GQM.
+
+Um requisito importante para o sucesso de um programa de medição é o nível de confiança mútua e cooperação entre a equipe do GQM e a equipe do projeto [4]. Portanto, é importante que a equipe do GQM não tenha interesse nos dados que a equipe de projeto se reúne. Para poder orientar e apoiar um programa de medição, a equipe GQM precisa ter um certo nível de conhecimento a fundo sobre o processos de desenvolvimento e produtos nos quais o programa de medição se concentra. Isto é um pré-requisito importante, pois a equipe do GQM deve ser capaz de discutir as interpretações com o equipe de projeto.
+
+Além disso, a equipe do GQM deve considerar-se um facilitador da aprendizagem [4] e têm uma mente orientada para a melhoria. A equipe do GQM deve mostrar respeito à equipe do projeto em relação à execução das tarefas de desenvolvimento, como nem sempre predefinidas
+os procedimentos serão ou poderão ser seguidos. A equipe do GQM deve ter uma mente aberta
+para tais questões, como no final, os desenvolvedores têm todo o conhecimento sobre os processos
+e produtos e são responsáveis pelo seu projeto e suas medições.
+
+Os papéis da equipe GQM são "gerente" (responsável pela continuação do programa de medição), 'coach' (especialista em GQM) e 'engenheiro de suporte' (para atividades de medição). As principais atividades da equipe do GQM são:
+
+* Planejar programas de medição dentro de projetos de desenvolvimento.
+* Realize atividades de definição de medição e desenvolva as entregas do GQM.
+* Verifique a coleta de dados pela equipe do projeto e processe os dados disponíveis.
+* Prepare a interpretação dos dados de medição, organizando sessões de feedback.
+* Moderar as sessões de feedback.
+* Relate o progresso para a equipe e a gerência do projeto, e divulgue e empacote os resultados.
+
+Habilidades pessoais dos membros da equipe GQM desempenham um papel crucial no sucesso de um programa de medição, particularmente em sua capacidade de motivar os outros. Quando uma equipe do GQM não tem capacidade, todo o programa de medição tem pouco sucesso. Uma equipe GQM deve
+portanto, incluir funcionários respeitáveis.
+
+
+### 2.5. Referências
+
+> [1] Solingen, Rini & Berghout, Egon. (1999). The Goal/Question/Metric Method: A Practical Guide for Quality Improvement of Software Development. 
+
+> [2] Basili, V.R., D.M. Weiss, ‘A methodology for collecting valid software engineering data’,
+IEEE Transactions on Software Engineering, Vol. SE-10, No. 6, 1984
+
+> [3] C. Differding, B. Hoisl, C. M. Lott. Technology Package f or the Goal Question Metric Paradigm. 281/96 
+
+> [4] Solingen, R. van, E.W. Berghout, E. Kooiman, ‘Assessing feedback of measurement data:
+Schlumberger practices with reflection to theory’, Proceedings of the 4th International
+Symposium on Software Metrics (Metrics’97), Albuquerque, New Mexico, USA, IEEE
+Computer Society Press, pp 152-164, November, 1997.
