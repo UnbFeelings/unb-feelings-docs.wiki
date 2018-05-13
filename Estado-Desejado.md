@@ -110,11 +110,11 @@ utilizado independente do Product Owner decidir por liberá-lo ou não.
 
 Em geral, "medição" é o processo pelo qual números ou símbolos são atribuídos a atributos de entidades no mundo real, de modo a descrevê-los de acordo com regras claramente definidas (Fenton e Pfleeger, 1996). O resultado numérico é chamado de "medição". Isso pode ser aplicado a um processo de desenvolvimento de software e a um produto de software.
 
-Medição de software é o processo contínuo de definir, coletar e analisar dados sobre o processo de desenvolvimento de software e seus produtos, a fim de compreender e controlar o processo e seus produtos, e fornecer informações significativas para melhorar esse processo e seus produtos.
+Medição de software é o processo contínuo de definir, coletar e analisar dados sobre o processo de desenvolvimento de software e seus produtos, a fim de compreender e controlar o processo e seus produtos, e fornecer informações significativas para melhorar esse processo e seus produtos.Sendo assim, é necessário que o processo da organização contenha em seu entendimento um momento para a realização dessa atividade de suma importância.
 
-A medição de software deve ser realizada apenas para um propósito explicitamente declarado. Assim, o GQM (_goal-oriented measurement_) é um modelo utilizado usado especialmente para programas de melhoria baseados na medição.Seu funcionamento está de acordo com o objetivo da disciplina, sendo assim escolhido para ser utilizado no controle da qualidade do projeto.
+A medição de software deve ser realizada apenas para um propósito explicitamente declarado. Assim,para definir esse propósito, a organização utilizará o GQM (_goal-oriented measurement_) que é um modelo utilizado usado especialmente para programas de melhoria baseados na medição.Fazendo com que a organização respeite e realize todas as atividades e artefatos descritos como necessários por este modelo.
 
-### 2.2. O GQM[1]
+### 2.2. O GQM [1]
 
 O GQM representa uma abordagem sistemática para adaptar e integrar metas a modelos de processos de software, produtos e perspectivas de qualidade de interesse, com base nas necessidades do projeto e da organização (Basili et al, 1994a). O resultado da aplicação do método GQM é a especificação de um programa de medição visando um determinado conjunto de questões e um conjunto de regras para a interpretação dos dados de medição.
 
@@ -132,12 +132,9 @@ perguntas, após as quais a obtenção de metas pode ser avaliada.
 
 A fase de planejamento é realizada para cumprir todos os requisitos básicos para tornar um programa de medição GQM um sucesso, incluindo treinamento, envolvimento de gerenciamento e planejamento de projetos. Durante a fase de definição, todas as entregas GQM são desenvolvidas, principalmente com base em entrevistas estruturadas ou outras técnicas de aquisição de conhecimento. A fase de definição identifica um objetivo, todas as questões, métricas e expectativas relacionadas (hipóteses) das medições. Quando todas as atividades de definição estão concluídas, a medição real pode começar. Durante esta fase de coleta de dados, os formulários de coleta de dados são definidos, preenchidos e armazenados em um banco de dados de medição.
 
-Então, o "trabalho real" pode começar usando os dados de medição. Durante a fase de interpretação,
-as medições são usadas para responder às perguntas declaradas, e essas respostas são novamente usadas para ver se os objetivos declarados foram atingidos
+Então, o "trabalho real" pode começar usando os dados de medição. Durante a fase de interpretação, as medições são usadas para responder às perguntas declaradas, e essas respostas são novamente usadas para ver se os objetivos declarados foram atingidos
 
-Ao longo dos anos, o GQM evoluiu para incluir modelos de processos e produtos de software,
-resultando em uma abordagem GQM baseada em modelo (Solingen et al, 1995), que define métricas
-duas perspectivas diferentes.Sendo: 
+Ao longo dos anos, o GQM evoluiu para incluir modelos de processos e produtos de software,resultando em uma abordagem GQM baseada em modelo (Solingen et al, 1995), que define métricas duas perspectivas diferentes.Sendo: 
 
 • Definição de métricas por membros da equipe do projeto, usando técnicas de GQM.
 • Definição de métricas com base em modelos de processos e produtos de software.
@@ -238,8 +235,9 @@ Os papéis da equipe GQM são "gerente" (responsável pela continuação do prog
 * Moderar as sessões de feedback.
 * Relate o progresso para a equipe e a gerência do projeto, e divulgue e empacote os resultados.
 
-Habilidades pessoais dos membros da equipe GQM desempenham um papel crucial no sucesso de um programa de medição, particularmente em sua capacidade de motivar os outros. Quando uma equipe do GQM não tem capacidade, todo o programa de medição tem pouco sucesso. Uma equipe GQM deve
-portanto, incluir funcionários respeitáveis.
+Habilidades pessoais dos membros da equipe GQM desempenham um papel crucial no sucesso de um programa de medição, particularmente em sua capacidade de motivar os outros. Quando uma equipe do GQM não tem capacidade, todo o programa de medição tem pouco sucesso. Uma equipe GQM deve portanto, incluir funcionários respeitáveis.
+
+No caso da organização, esses papéis devem estar claramente definidos e as informações divulgadas a todos os membros do projeto.
 
 
 ### 2.5. Referências
