@@ -1,4 +1,4 @@
-# [UnB Feelings](https://github.com/UnbFeelings/unb-feelings-documentos/wiki)
+<h1 align="center"><a href="https://github.com/UnbFeelings/unb-feelings-documentos/wiki">UnB Feelings</a></h1>
 
 ## Equipe de Processo
 
