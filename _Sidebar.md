@@ -11,6 +11,13 @@
 * [Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 * [Critérios de Aceitação para Artefatos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o-para-artefatos)
 
+## Métricas
+### Iteração 2
+* [Sprint 1](https://)
+* [Sprint 2](https://)
+* [Sprint 3](https://)
+
+
 ## Melhoria do processo
 * [Modelo de Melhoria de Processo de Software](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software)
   * [Inicialização](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Fase-de-inicializa%C3%A7%C3%A3o)
