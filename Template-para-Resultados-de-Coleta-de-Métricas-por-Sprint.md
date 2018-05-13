@@ -36,6 +36,18 @@ Deve-se identificar, com uma tabela, quais das métricas definidas no [Plano GQM
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| ✔ | -- |
 |Percentual de artefatos planejados concluídos por sprint| ❌ | Não foram planejados artefatos para esta Sprint |
+|Percentual de métricas coletadas|||
+|Percentual de melhoria de métricas|||
+|Percentual de critérios de aceitação concluídos por feature|||
+|Percentual de histórias entregues por sprints|||
+|Percentual de código testado|||
+|Complexidade Ciclomática|||
+|Número de erros referentes a folha de estilo proposta|||
+|Duplicação de código|||
+|Percentual de endpoints documentados|||
+|Percentual de comentários no código|||
+|Burndown|||
+|Velocity|||
 
 ### 2.2 Métricas Coletadas
 
