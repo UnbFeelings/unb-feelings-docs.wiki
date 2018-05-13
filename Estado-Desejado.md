@@ -61,3 +61,26 @@ Todo código deve ser integrado diariamente e todos testes devem passar antes e 
 
 Todos mexem em todos os códigos, todos refatoram e todos trabalham em pares. Assim é interessante mantermos um padrão para termos algo solidificado. Por isso a melhor forma é a equipe definir um padrão de codificação sempre no inicio dos projetos.
 
+## 1.4 Artefatos
+
+### 1.4.1 **Backlog do Produto** 
+O Backlog do Produto é uma lista ordenada de tudo que é conhecido ser necessário no
+produto. É a única origem dos requisitos para qualquer mudança a ser feita no produto. O
+Product Owner é responsável pelo Backlog do Produto, incluindo seu conteúdo,
+disponibilidade e ordenação.
+
+### 1.4.2 **Backlog da Sprint** 
+O Backlog da Sprint é um conjunto de itens do Backlog do Produto selecionados para a Sprint,
+juntamente com o plano para entregar o incremento do produto e atingir o objetivo da Sprint.
+O Backlog da Sprint é a previsão do Time de Desenvolvimento sobre qual funcionalidade estará
+no próximo incremento e sobre o trabalho necessário para entregar essa funcionalidade em
+um incremento “Pronto”.
+
+### 1.4.3 **Incremento**
+O incremento é a soma de todos os itens do Backlog do Produto completados durante a Sprint
+e o valor dos incrementos de todas as Sprints anteriores. Ao final da Sprint um novo
+incremento deve estar “Pronto”, o que significa que deve estar na condição de ser utilizado e
+atender a definição de “Pronto” do Time Scrum. Um incremento é uma parte principal
+inspecionável de trabalho pronto que suporta empirismo no final da sprint. O incremento é um
+passo na direção de uma visão ou de um objetivo. O incremento deve estar na condição de ser
+utilizado independente do Product Owner decidir por liberá-lo ou não.
