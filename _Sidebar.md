@@ -16,6 +16,8 @@
   * [Inicialização](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Fase-de-inicializa%C3%A7%C3%A3o)
     * [Proposta de melhoria do processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/proposta-de-melhoria-do-processo)
     * [Plano de comunicação](https://github.com/UnbFeelings/unb-feelings-docs/wiki/plano-de-comunicação)
+  * [Diagnóstico]()
+    * [Estado Desejado](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Estado-Desejado)
 
 ## **Requisitos**
 * [Plano de Ensino](https://github.com/UnbFeelings/unb-feelings-documentos/wiki/Plano-de-Ensino)
