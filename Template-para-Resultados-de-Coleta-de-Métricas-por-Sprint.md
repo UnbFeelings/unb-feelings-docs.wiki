@@ -6,7 +6,6 @@ O Resultado de Coleta de Métrica por Sprint é o resultado obtido após a colet
 
 ## 2. Template para Resultados de Coleta de Métricas por Sprint
 ### 2.1 Identificadores da Sprint
-#### 2.1.1 Número, data, e planejamento da Sprint
 
 Deve-se identificar a sprint pelo seu número dentro da iteração e também _linkar_ seu artefato de planejamento, além de indicar qual a data na qual a sprint foi realizada.
 
@@ -15,7 +14,7 @@ Exemplo:
 * _Planejamento da Sprint: [Planejamento](https://)_
 * _Data: 13/05/2018 até 21/05/2018_
 
-#### 2.1.2 Responsáveis
+#### 2.1.1 Responsáveis
 
 Deve-se identificar o responsável/responsáveis pelas coletas das métricas desta Sprint.
 
@@ -29,7 +28,7 @@ Exemplo:
   - _Métrica X_
   - _Métrica Y_
 
-#### 2.1.3 Índice de Métricas
+#### 2.1.2 Índice de Métricas
 
 Deve-se identificar, com uma tabela, quais das métricas definidas no [Plano GQM][Plano GQM] foram coletadas nesta sprint, justificando aquelas as quais não foram coletadas.
 
