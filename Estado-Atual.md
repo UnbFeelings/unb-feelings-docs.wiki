@@ -18,6 +18,9 @@ O processo de construção do ​UnBFeelings da empresa ​ GoHorse+ ​ é comp
 
 ### Tabela de GAPS
 
+Como método de avaliação para a definição dos critérios de avaliação e caracterização das práticas
+realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Method for Process Improvement).
+
 | | |
 |-|-|
 |Análise|GAP|
