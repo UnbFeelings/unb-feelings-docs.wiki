@@ -253,3 +253,109 @@ IEEE Transactions on Software Engineering, Vol. SE-10, No. 6, 1984
 Schlumberger practices with reflection to theory’, Proceedings of the 4th International
 Symposium on Software Metrics (Metrics’97), Albuquerque, New Mexico, USA, IEEE
 Computer Society Press, pp 152-164, November, 1997.
+
+# 3. Requisitos
+
+## 3.1 Modelo
+
+O modelo utilizado como base para o projeto será uma adaptação do **_SAFe_**, Scaled Agile Framework, é um framework projetado por Dean Leffingwell para expandir o desenvolvimento ágil a nível corporativo, permitindo que o Scrum e o XP, sejam aplicados a grandes organizações, facilitando o gerenciamento de tarefas em empresas com vários desenvolvedores integrados.
+
+O **_SAFe_** descreve uma hierarquia de artefatos que descrevem o comportamento funcional do sistema, sendo eles: Epic> Features> Stories. Porém para neste projeto será utilizado apenas as Features e Stories.
+
+### 3.1.1 _Feature_
+* _**Feature**_ é um serviço que atende às necessidades de uma parte interessada. Cada **Feature** inclui uma hipótese de benefício e critérios de aceitação, e é dimensionado ou dividido conforme necessário para ser entregue por um único Agile Release Train (ART - é uma equipe de equipes Agile)  em um Incremento de Programa (PI) - é um timebox durante o qual um (ART) fornece um valor incremental na forma de software e sistemas testados e em funcionamento.
+
+#### 3.1.1.1 Criação e gerenciamento de _Features_
+Os Gerentes de Produto, em colaboração com os Product Owners e outras partes interessadas importantes, definem _Features_ no contexto local de um ART.
+
+#### 3.1.1.2 Priorização de _Features_
+O modelo de priorização WSJF(O trabalho mais rápido ponderado em primeiro lugar) é usado para sequenciar tarefas com base na economia do fluxo de desenvolvimento do produto. Como implementar os trabalhos certos na sequência certa produz o máximo benefício econômico.
+
+### 3.1.2 Histórias (_Stories_)
+* Histórias (Stories) são descrições curtas de uma pequena parte da funcionalidade desejada, escrita no idioma do usuário. As equipes ágeis  implementam pequenas fatias verticais de funcionalidade do sistema e são dimensionadas para que possam ser concluídas em uma única iteração. As histórias são o artefato principal usado para definir o comportamento do sistema no Agile.  Eles não são requisitos. Em vez disso, são descrições simples e curtas de funcionalidade, geralmente contadas da perspectiva do usuário e escritas em seu idioma. Cada um deles destina-se a permitir a implementação de uma pequena fatia vertical de comportamento do sistema que suporte o desenvolvimento incremental.
+
+#### 3.1.2.1 Estimativa de Histórias
+Equipes ágeis usam pontos de história para valorizar seu trabalho. Um ponto de história é um número singular que representa uma combinação de qualidades: 
+
+* Volume - Quanto custa? 
+* Complexidade - quão difícil é isso? 
+* Conhecimento - O que é conhecido? 
+* Incerteza - O que é desconhecido? 
+
+Os pontos da história são relativos, sem conexão com nenhuma unidade de medida específica. O tamanho (esforço) de cada história é estimado em relação à menor história, à qual é atribuído um tamanho de 'um'. Uma seqüência de Fibonacci modificada (1, 2, 3, 5, 8, 13, 20, 40, 100) é aplicada, refletindo a incerteza inerente na estimativa, especialmente números grandes (por exemplo, 20, 40, 100) [2].
+
+
+### 3.1.3 Nível Organizacional (Nível de Equipe)
+Além disso, o **_SAFe_* é divido organizacionalmente em três níveis: nível Portfólio, nível do programa (Program) e nível de Equipe (Team). Porém, o modelo adotado para o projeto utilizará apenas o nível de time que fornece um modelo de processo para equipes ágeis baseadas em Scrum e práticas do XP.
+
+O  nível de equipe  contém as funções, atividades, eventos e processos que os Agile Teams criam e fornecem valor no contexto do Agile Release Train (ART) .
+
+Cada equipe ágil é responsável por definir, construir e testar as histórias de seu Backlog de equipe. Usando cadência e sincronização de Iteração comuns , as equipes se alinham a uma série de Iterações de comprimento fixo para garantir que todo o sistema esteja interagindo. As equipes usam ScrumXP ou Kanban para fornecer sistemas de alta qualidade, produzindo uma demonstração do sistema a cada período de tempo fixo pré-determinado. Isso garante que todas as equipes do ART criem um sistema integrado e testado que as partes interessadas possam avaliar e responder com feedback rápido. 
+
+São aplicados o ScrumXP ou o Team Kanban, juntamente com as práticas internas de qualidade que garantem um produto de qualidade. Cada equipe tem cinco a nove membros e inclui todas as funções necessárias para criar um incremento de valor de qualidade em cada iteração . As funções do ScrumXP incluem o  Scrum Master , o  Product Owner (PO), colaboradores individuais dedicados e quaisquer especialistas no assunto que a equipe precisa para agregar valor.
+
+
+
+O modelo do projeto será baseado no _SAFe_ (Scaled Agile Framework). Onde o serão definidos na escala negocial os épicos, que são divididos em funcionalidades como _features_, que por fim são destrinchados em histórias de usuários. Mantendo assim uma rastreabilidade. 
+
+Do _SAFe_ só serão utilizados os épicos, as features e as histórias. E quanto a questão de nível, só será utilizada o nível de **time**.
+
+## 3.2 Elicitação de requisitos
+
+A elicitação de requisitos compreende um conjunto de atividades em que os desenvolvedores utilizam para descobrir as necessidades dos _stakeholders_, buscando aplicar da melhor maneira os requisitos essenciais do sistema a ser desenvolvido. As necessidades, expectativas e recursos esperados do sistema serão levados em consideração de cada _stakeholder_. O intuito é prover de forma correta e completa entendimento do sistema.
+
+Podem ser utilizadas inúmeras técnicas para elicitação de requisitos com o objetivo de colher informações como:
+
+* Entrevistas: Questionar os _stakeholders_ sobre o sistema (ou processo) atual e sobre o sistema que será desenvolvido
+ entrevistas, observação, cenários e leitura de documentos.
+  * Tipos de entrevistas
+    * Entrevistas fechadas: conjunto pré-definido de perguntas
+    * Entrevistas abertas: sem agenda pré-definida; se adapta para explorar o conhecimento do _stakeholder_
+
+* Prototipagem: Protótipo tem por objetivo explorar aspectos críticos dos requisitos de um produto, implementando de forma rápida um pequeno subconjunto de funcionalidades deste produto. O protótipo é indicado para estudar as alternativas de interface do usuário; problemas de comunicação com outros produtos; e a viabilidade de atendimento dos requisitos de desempenho.
+
+* Questionários: Existem vários tipos de questionários que podem ser utilizados. Entre estes podemos listar: múltipla escolha, lista de verificação e questões com espaços em branco. O questionário deve ser desenvolvido de forma a minimizar o tempo gasto em sua resposta
+
+* Brainstorming: é uma técnica para geração de idéias. Ela consiste em uma ou várias reuniões que permitem que as pessoas sugiram e explorem idéias.
+
+* Técnica de Cenários: Descreve uma situação de uso do sistema, que inclui informações como:
+  * Nome do Cenário
+  * Ator(es)
+  * Pré-condição
+  * Fluxo normal
+  * Fluxos alternativos
+  * Pós-condição
+
+
+## 3.3 Documentação
+Artefatos que devem ser documentados:
+
+- [x] Features
+- [x] Backlog da release (Histórias de usuário)
+
+### 3.3.1 Descrição de _Feature_
+As _Features_ são definidos usando uma Matriz de Recursos e Benefícios (FAB):
+* **_Features_** - Uma frase curta que dá nome e contexto 
+* **Hipótese de benefício** - O benefício mensurável proposto para o usuário final ou empresa
+
+| **Feature** | **Hipótese de Benefício** (Descrição) |
+| --- | --- |
+| FExx[Nome Significativo]  | [Benefício mensurável proposto para o usuário final ou empresa] |
+
+### 3.3.2 Descrição de Histórias _Stories_
+As histórias são descrições curtas de uma pequena peça de funcionalidade desejada, escrita na linguagem do usuário. As histórias implementam pequenas fatias de funcionalidades do sistema dimensionadas para que possam ser completadas pela equipe ágil em uma única iteração.
+
+O SAFe recomenda a utilização da Voz de Usuário para a escrita das histórias, já que estas são voltadas para o próprio usuário e não ao sistema em si. Dessa forma, as histórias de usuário e as histórias técnicas serão descritas da seguinte forma:
+
+| **Nome da História** | **Eu, como...** | **desejo...** | **para...** |
+| --- | --- | --- | --- |
+| USxx[Atividade] | [Papel] | [Atividade] | [Valor de Negócio] |
+
+### 3.4 Referências
+> [1] Leffingwell, Dean. Requisitos ágeis de software: Práticas de requisitos enxutos para equipes, programas e a empresa . Addison-Wesley, 2011.
+
+> [2] https://www.scaledagileframework.com
+
+> [3] http://www2.uesb.br/computacao/wp-content/uploads/2014/09/AN%C3%81LISE-DAS-T%C3%89CNICAS-DE-LEVANTAMENTO-DE-REQUISITOS-PARA-DESENVOLVIMENTO-DE-SOFTWARE-NAS-EMPRESAS-DE-VIT%C3%93RIA-DA-CONQUISTA-%E2%80%93-BA.pdf
+
+
