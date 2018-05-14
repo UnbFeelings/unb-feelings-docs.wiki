@@ -257,6 +257,14 @@ Computer Society Press, pp 152-164, November, 1997.
 # 3. Requisitos
 
 ## 3.1 Modelo
+Os requisitos de um sistema são as descrições do que o sistema deve fazer, os serviços que oferece e as restrições a seu funcionamento. Esses requisitos refletem as necessidades dos clientes para um sistema que serve a uma finalidade determinada, como controlar um dispositivo, colocar um pedido ou encontrar informações. O processo de descobrir, analisar, documentar e verificar esses serviços e restrições é chamado engenharia de requisitos.
+
+Os requisitos de software são frequentemente classificados como requisitos funcionais e requisitos não funcionais:
+
+**Requisitos funcionais:** São declarações de serviços que o sistema deve fornecer, de como o sistema deve reagir a entradas específicas e de como o sistema deve se comportar em determinadas situações. Em alguns casos, os requisitos funcionais também podem explicitar o que o sistema não deve fazer.
+
+**Requisitos não funcionais:** São restrições aos serviços ou funções oferecidos pelo sistema. Incluem restrições de _timing_, restrições no processo de desenvolvimento e restrições impostas pelas normas. Ao contrário das características individuais ou serviços do sistema, os requisitos não funcionais, muitas vezes, aplicam-se ao sistema como um todo.
+
 
 O modelo utilizado como base para o projeto será uma adaptação do **_SAFe_**, Scaled Agile Framework, é um framework projetado por Dean Leffingwell para expandir o desenvolvimento ágil a nível corporativo, permitindo que o Scrum e o XP, sejam aplicados a grandes organizações, facilitando o gerenciamento de tarefas em empresas com vários desenvolvedores integrados.
 
