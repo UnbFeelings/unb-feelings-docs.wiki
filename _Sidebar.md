@@ -27,6 +27,7 @@
     * [Plano de comunicação](https://github.com/UnbFeelings/unb-feelings-docs/wiki/plano-de-comunicação)
   * [Diagnóstico](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software#212-diagn%C3%B3stico-diagnosing)
     * [Estado Desejado](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Estado-Desejado)
+    * [Estado Atual](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Estado-Atual)
 
 ## Equipe de Desenvolvimento
 
