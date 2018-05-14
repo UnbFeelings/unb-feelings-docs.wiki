@@ -257,21 +257,21 @@ Computer Society Press, pp 152-164, November, 1997.
 # 3. Requisitos
 
 ## 3.1 Modelo
-Os requisitos de um sistema são as descrições do que o sistema deve fazer, os serviços que oferece e as restrições a seu funcionamento. Esses requisitos refletem as necessidades dos clientes para um sistema que serve a uma finalidade determinada, como controlar um dispositivo, colocar um pedido ou encontrar informações. O processo de descobrir, analisar, documentar e verificar esses serviços e restrições é chamado engenharia de requisitos.
+Os requisitos de um sistema são as descrições do que o sistema deve fazer, os serviços que oferece e as restrições a seu funcionamento. Esses requisitos refletem as necessidades dos clientes para um sistema que serve a uma finalidade determinada, como controlar um dispositivo, colocar um pedido ou encontrar informações. O processo de descobrir, analisar, documentar e verificar esses serviços e restrições é chamado engenharia de requisitos [1].
 
 Os requisitos de software são frequentemente classificados como requisitos funcionais e requisitos não funcionais:
 
 **Requisitos funcionais:** São declarações de serviços que o sistema deve fornecer, de como o sistema deve reagir a entradas específicas e de como o sistema deve se comportar em determinadas situações. Em alguns casos, os requisitos funcionais também podem explicitar o que o sistema não deve fazer.
 
-**Requisitos não funcionais:** São restrições aos serviços ou funções oferecidos pelo sistema. Incluem restrições de _timing_, restrições no processo de desenvolvimento e restrições impostas pelas normas. Ao contrário das características individuais ou serviços do sistema, os requisitos não funcionais, muitas vezes, aplicam-se ao sistema como um todo.
+**Requisitos não funcionais:** São restrições aos serviços ou funções oferecidos pelo sistema. Incluem restrições de _timing_, restrições no processo de desenvolvimento e restrições impostas pelas normas. Ao contrário das características individuais ou serviços do sistema, os requisitos não funcionais, muitas vezes, aplicam-se ao sistema como um todo[1].
 
 
-O modelo utilizado como base para o projeto será uma adaptação do **_SAFe_**, Scaled Agile Framework, é um framework projetado por Dean Leffingwell para expandir o desenvolvimento ágil a nível corporativo, permitindo que o Scrum e o XP, sejam aplicados a grandes organizações, facilitando o gerenciamento de tarefas em empresas com vários desenvolvedores integrados.
+O modelo utilizado como base para o projeto será uma adaptação do **_SAFe_**, Scaled Agile Framework, é um framework projetado por Dean Leffingwell para expandir o desenvolvimento ágil a nível corporativo, permitindo que o Scrum e o XP, sejam aplicados a grandes organizações, facilitando o gerenciamento de tarefas em empresas com vários desenvolvedores integrados[3].
 
 O **_SAFe_** descreve uma hierarquia de artefatos que descrevem o comportamento funcional do sistema, sendo eles: Epic> Features> Stories. Porém para neste projeto será utilizado apenas as Features e Stories.
 
 ### 3.1.1 _Feature_
-* _**Feature**_ é um serviço que atende às necessidades de uma parte interessada. Cada **Feature** inclui uma hipótese de benefício e critérios de aceitação, e é dimensionado ou dividido conforme necessário para ser entregue por um único Agile Release Train (ART - é uma equipe de equipes Agile)  em um Incremento de Programa (PI) - é um timebox durante o qual um (ART) fornece um valor incremental na forma de software e sistemas testados e em funcionamento.
+* _**Feature**_ é um serviço que atende às necessidades de uma parte interessada. Cada **Feature** inclui uma hipótese de benefício e critérios de aceitação, e é dimensionado ou dividido conforme necessário para ser entregue por um único Agile Release Train (ART - é uma equipe de equipes Agile)  em um Incremento de Programa (PI) - é um timebox durante o qual um (ART) fornece um valor incremental na forma de software e sistemas testados e em funcionamento[3].
 
 #### 3.1.1.1 Criação e gerenciamento de _Features_
 Os Gerentes de Produto, em colaboração com os Product Owners e outras partes interessadas importantes, definem _Features_ no contexto local de um ART.
@@ -280,7 +280,7 @@ Os Gerentes de Produto, em colaboração com os Product Owners e outras partes i
 O modelo de priorização WSJF(O trabalho mais rápido ponderado em primeiro lugar) é usado para sequenciar tarefas com base na economia do fluxo de desenvolvimento do produto. Como implementar os trabalhos certos na sequência certa produz o máximo benefício econômico.
 
 ### 3.1.2 Histórias (_Stories_)
-* Histórias (Stories) são descrições curtas de uma pequena parte da funcionalidade desejada, escrita no idioma do usuário. As equipes ágeis  implementam pequenas fatias verticais de funcionalidade do sistema e são dimensionadas para que possam ser concluídas em uma única iteração. As histórias são o artefato principal usado para definir o comportamento do sistema no Agile.  Eles não são requisitos. Em vez disso, são descrições simples e curtas de funcionalidade, geralmente contadas da perspectiva do usuário e escritas em seu idioma. Cada um deles destina-se a permitir a implementação de uma pequena fatia vertical de comportamento do sistema que suporte o desenvolvimento incremental.
+* Histórias (Stories) são descrições curtas de uma pequena parte da funcionalidade desejada, escrita no idioma do usuário. As equipes ágeis  implementam pequenas fatias verticais de funcionalidade do sistema e são dimensionadas para que possam ser concluídas em uma única iteração. As histórias são o artefato principal usado para definir o comportamento do sistema no Agile.  Eles não são requisitos. Em vez disso, são descrições simples e curtas de funcionalidade, geralmente contadas da perspectiva do usuário e escritas em seu idioma. Cada um deles destina-se a permitir a implementação de uma pequena fatia vertical de comportamento do sistema que suporte o desenvolvimento incremental[3].
 
 #### 3.1.2.1 Estimativa de Histórias
 Equipes ágeis usam pontos de história para valorizar seu trabalho. Um ponto de história é um número singular que representa uma combinação de qualidades: 
@@ -290,7 +290,7 @@ Equipes ágeis usam pontos de história para valorizar seu trabalho. Um ponto de
 * Conhecimento - O que é conhecido? 
 * Incerteza - O que é desconhecido? 
 
-Os pontos da história são relativos, sem conexão com nenhuma unidade de medida específica. O tamanho (esforço) de cada história é estimado em relação à menor história, à qual é atribuído um tamanho de 'um'. Uma seqüência de Fibonacci modificada (1, 2, 3, 5, 8, 13, 20, 40, 100) é aplicada, refletindo a incerteza inerente na estimativa, especialmente números grandes (por exemplo, 20, 40, 100) [2].
+Os pontos da história são relativos, sem conexão com nenhuma unidade de medida específica. O tamanho (esforço) de cada história é estimado em relação à menor história, à qual é atribuído um tamanho de 'um'. Uma seqüência de Fibonacci modificada (1, 2, 3, 5, 8, 13, 20, 40, 100) é aplicada, refletindo a incerteza inerente na estimativa, especialmente números grandes (por exemplo, 20, 40, 100) [1][3].
 
 
 ### 3.1.3 Nível Organizacional (Nível de Equipe)
@@ -298,13 +298,13 @@ Além disso, o **_SAFe_* é divido organizacionalmente em três níveis: nível 
 
 O  nível de equipe  contém as funções, atividades, eventos e processos que os Agile Teams criam e fornecem valor no contexto do Agile Release Train (ART) .
 
-Cada equipe ágil é responsável por definir, construir e testar as histórias de seu Backlog de equipe. Usando cadência e sincronização de Iteração comuns , as equipes se alinham a uma série de Iterações de comprimento fixo para garantir que todo o sistema esteja interagindo. As equipes usam ScrumXP ou Kanban para fornecer sistemas de alta qualidade, produzindo uma demonstração do sistema a cada período de tempo fixo pré-determinado. Isso garante que todas as equipes do ART criem um sistema integrado e testado que as partes interessadas possam avaliar e responder com feedback rápido. 
+Cada equipe ágil é responsável por definir, construir e testar as histórias de seu Backlog de equipe. Usando cadência e sincronização de Iteração comuns , as equipes se alinham a uma série de Iterações de comprimento fixo para garantir que todo o sistema esteja interagindo. As equipes usam ScrumXP ou Kanban para fornecer sistemas de alta qualidade, produzindo uma demonstração do sistema a cada período de tempo fixo pré-determinado. Isso garante que todas as equipes do ART criem um sistema integrado e testado que as partes interessadas possam avaliar e responder com feedback rápido[1][3]. 
 
 São aplicados o ScrumXP ou o Team Kanban, juntamente com as práticas internas de qualidade que garantem um produto de qualidade. Cada equipe tem cinco a nove membros e inclui todas as funções necessárias para criar um incremento de valor de qualidade em cada iteração . As funções do ScrumXP incluem o  Scrum Master , o  Product Owner (PO), colaboradores individuais dedicados e quaisquer especialistas no assunto que a equipe precisa para agregar valor.
 
 
 
-O modelo do projeto será baseado no _SAFe_ (Scaled Agile Framework). Onde o serão definidos na escala negocial os épicos, que são divididos em funcionalidades como _features_, que por fim são destrinchados em histórias de usuários. Mantendo assim uma rastreabilidade. 
+O modelo do projeto será baseado no _SAFe_ (Scaled Agile Framework). Onde o serão definidos na escala negocial os épicos, que são divididos em funcionalidades como _features_, que por fim são destrinchados em histórias de usuários. Mantendo assim uma rastreabilidade[1][3]. 
 
 Do _SAFe_ só serão utilizados os épicos, as features e as histórias. E quanto a questão de nível, só será utilizada o nível de **time**.
 
@@ -351,7 +351,7 @@ As _Features_ são definidos usando uma Matriz de Recursos e Benefícios (FAB):
 | FExx[Nome Significativo]  | [Benefício mensurável proposto para o usuário final ou empresa] |
 
 ### 3.3.2 Descrição de Histórias _Stories_
-As histórias são descrições curtas de uma pequena peça de funcionalidade desejada, escrita na linguagem do usuário. As histórias implementam pequenas fatias de funcionalidades do sistema dimensionadas para que possam ser completadas pela equipe ágil em uma única iteração.
+As histórias são descrições curtas de uma pequena peça de funcionalidade desejada, escrita na linguagem do usuário. As histórias implementam pequenas fatias de funcionalidades do sistema dimensionadas para que possam ser completadas pela equipe ágil em uma única iteração[3][1].
 
 O SAFe recomenda a utilização da Voz de Usuário para a escrita das histórias, já que estas são voltadas para o próprio usuário e não ao sistema em si. Dessa forma, as histórias de usuário e as histórias técnicas serão descritas da seguinte forma:
 
@@ -362,8 +362,10 @@ O SAFe recomenda a utilização da Voz de Usuário para a escrita das histórias
 ### 3.4 Referências
 > [1] Leffingwell, Dean. Requisitos ágeis de software: Práticas de requisitos enxutos para equipes, programas e a empresa . Addison-Wesley, 2011.
 
-> [2] https://www.scaledagileframework.com
+> [2] SOMMERVILLE. Software Engineering, 9th edition, publicada pela Pearson Education, Inc
 
-> [3] http://www2.uesb.br/computacao/wp-content/uploads/2014/09/AN%C3%81LISE-DAS-T%C3%89CNICAS-DE-LEVANTAMENTO-DE-REQUISITOS-PARA-DESENVOLVIMENTO-DE-SOFTWARE-NAS-EMPRESAS-DE-VIT%C3%93RIA-DA-CONQUISTA-%E2%80%93-BA.pdf
+> [3] https://www.scaledagileframework.com
+
+> [4] http://www2.uesb.br/computacao/wp-content/uploads/2014/09/AN%C3%81LISE-DAS-T%C3%89CNICAS-DE-LEVANTAMENTO-DE-REQUISITOS-PARA-DESENVOLVIMENTO-DE-SOFTWARE-NAS-EMPRESAS-DE-VIT%C3%93RIA-DA-CONQUISTA-%E2%80%93-BA.pdf
 
 
