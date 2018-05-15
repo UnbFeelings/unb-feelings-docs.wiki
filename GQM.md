@@ -15,10 +15,10 @@
 ##### 1.1.1.1.1 Percentual de aderência ao processo
 * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
 * **Descrição**: Razão entre a quantidade de atividades planejadas e atividades realizadas numa sprint.
-* **Fórmula**: **PAP = (QAP/QAR) * 100**, onde **QAP** é a quantidade de atividades planejadas para a sprint e **QAR** é a quantidade de atividades realizadas na sprint.
+* **Fórmula**: **PAP = (QAR/QAP) * 100**, onde **QAP** é a quantidade de atividades planejadas para a sprint e **QAR** é a quantidade de atividades realizadas na sprint.
 * **Escala**: Racional.
 * **Coleta**: Responsável: Equipe de medição
-* **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se averiguar os artefatos entregues.
+* **Procedimento**: Deve se observar quais são as atividades do processo que são realizadas a cada sprint e verificar quais delas foram de fato realizadas.
 * **Análise**: 
 
 |  INDICADOR   | PAP |
