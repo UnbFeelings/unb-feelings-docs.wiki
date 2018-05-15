@@ -35,7 +35,11 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 
 #### Processo de Requisitos
 
-...
+|Estado Desejado|Estado Atual|Diagnóstico|
+|---------------|------------|-----------|
+|Lista informal de requisitos|CI|Evidenciado no backlog da Release 2, o seguinte link redireciona para a documentação dos mesmos: https://bit.ly/2Kqmcz3|
+|Descrição das features|CI|Existe a evidência da descrição das features selecionadas para a Release 2.|
+|Descrição das user stories|CI|Descritas nas issues, com a aplicação das estimativas de cada User Story.|
 
 #### Processo de Medição e Análise
 
