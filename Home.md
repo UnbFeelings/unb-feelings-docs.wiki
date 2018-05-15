@@ -1,5 +1,60 @@
-># UnB Feelings
+# UnB Feelings
 
 O projeto **UnB Feelings** possui como objetivo diagnosticar o estado psicológico de alunos e professores da Universidade de Brasília através de notificações voluntárias.
 
 O nome é inspirado em hashtags utilizadas em redes sociais (como Twitter, Facebook e Instagram) para descrever situações típicas ou excêntricas que aconteceram na universidade.
+
+# Equipes
+
+## Apolo
+
+|               Membro              |           E-mail           |       GitHub      |
+|:---------------------------------:|:-------------------------:|:-----------------:|
+|     Daniel Teles    |     | [@danielteles](https://github.com/danielteles) |
+|     Fábio Teixeira    |     | [@fabio1079](https://github.com/fabio1079) |
+|     Gustavo Moreira    |     | [@gustavonascimento](https://github.com/gustavonascimento) |
+|     Matheus Joranhezon    |     | [@Joranhezon](https://github.com/Joranhezon) |
+|     Marcelo Cristiano    |     | [@marceloabk](https://github.com/marceloabk) |
+|     Marco Kuroiva    |     | [@MarcoRLK](https://github.com/MarcoRLK) |
+|     Marlon Mendes    |     | [@marlonbymendes](https://github.com/marlonbymendes) |
+|     Lucas Martins    |     | [@MartinsLucas](https://github.com/MartinsLucas) |
+|     Matheus Richard    |     | [@MatheusRich](https://github.com/MatheusRich) |
+|     Flavio Costa    |     | [@SkiNgK](https://github.com/SkiNgK) |
+|     ThalissonMelo    |     | [@ThalissonMelo](https://github.com/ThalissonMelo) |
+|     Ulysses Lara    |     | [@ulyssesBML](https://github.com/ulyssesBML) |
+
+## Athena
+
+|               Membro              |           E-mail           |       GitHub      |
+|:---------------------------------:|:-------------------------:|:-----------------:|
+| Eliseu Egewarth | eliseuegewarth@gmail.com | [@eliseuegewarth](https://github.com/eliseuegewarth) |
+| Felipe Osório | felipe.osorio72@outlook.com.br | [@felipe72](https://github.com/felipe72) |
+| Gabriela Alves da Gama | gabrielaalvesdagama@gmail.com | [@gag2502](https://github.com/gag2502) |
+| Guilherme Sant'Ana | guilherme.sant_ana@outlook.com | [@GDSRS](https://github.com/GDSRS) |
+| Halê Valente Silva |   | [@halevalente](https://github.com/halevalente) |
+| Henrique Dutra | contato@henriquedutra.com.br  | [@henriquedutra](https://github.com/henriquedutra) |
+| Jeferson Alves | ferreira.jefersonn@gmail.com | [@Jefersonalves](https://github.com/Jefersonalves) |
+| Gustavo Lopes | gustavo.ldbrito@gmail.com | [@lopes05](https://github.com/lopes05) |
+| Mariana Mendes | mare.s.mendes@gmail.com | [@marimendes](https://github.com/marimendes) |
+| Mateus de Morais | mateusmorais78@gmail.com | [@mateusdemorais](https://github.com/mateusdemorais) |
+| Harrison Pedro | hpedro1195@gmail.com | [@peddrro](https://github.com/peddrro) |
+| Renata Francelino | renata.rfsouza@gmail.com | [@Renatafsouza](https://github.com/Renatafsouza) |
+| Victor Arnaud | victorhad@gmail.com | [@VictorArnaud](https://github.com/VictorArnaud) |
+| Wesley Araujo | wparaujo7@gmail.com | [@wparaujo](https://github.com/wparaujo) |
+
+## Thêmis
+
+|               Membro              |           E-mail           |       GitHub      |
+|:---------------------------------:|:-------------------------:|:-----------------:|
+| Allan Jefrey Pereira Nobre |   allanjefrey9@hotmail.com  |[@AllanNobre](https://github.com/AllanNobre)|
+| Igor Gabriel Marciano Evangelista |  igorgabriel515@gmail.com |[@igor-gme](https://github.com/igor-gme)|
+| João Paulo Nunes Soares |  paulonsoares18@gmail.com |[@joaopaulonsoares](https://github.com/joaopaulonsoares)|
+| Marcelo Augusto Araújo dos Reis |    mekmay@gmail.com   |[@maugustoo](https://github.com/maugustoo)|
+| Ronyell Henrique dos Santos | ronyellhenrique@gmail.com |[@Ronyell](https://github.com/Ronyell)|
+| Thiago Nogueira Freire | thiagonf10@gmail.com | [@thiagonf](https://github.com/thiagonf) |
+| Matheus Figueiredo Pimenta | ultra10vascaino@gmail.com | [@Matheusss03](https://github.com/Matheusss03) |
+| Roger Lenke | rogerlenke@gmail.com | [@rdlenke](https://github.com/Rdlenke) |
+| Fabíola Malta Fleury| fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
+| Pedro Ivo de Andrade | andradepedroivo@gmail.com | [@freemanpivo](https://github.com/freemanpivo) |
+| Jonathan Rufino | jonathanrufinopaiva@gmail.com | [@JonathanRufino](https://github.com/JonathanRufino) |
+| Naiara Andrade | andradenaiara@hotmail.com | [@naiieandrade](https://github.com/naiieandrade) |
