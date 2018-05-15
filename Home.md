@@ -16,7 +16,7 @@ O nome é inspirado em hashtags utilizadas em redes sociais (como Twitter, Faceb
 |     Matheus Joranhezon    |     | [@Joranhezon](https://github.com/Joranhezon) |
 |     Marcelo Cristiano    |     | [@marceloabk](https://github.com/marceloabk) |
 |     Marco Kuroiva    |     | [@MarcoRLK](https://github.com/MarcoRLK) |
-|     Marlon Mendes    |     | [@marlonbymendes](https://github.com/marlonbymendes) |
+|     Marlon Mendes    | marlonciriatico@gmail.com | [@marlonbymendes](https://github.com/marlonbymendes) |
 |     Lucas Martins    |     | [@MartinsLucas](https://github.com/MartinsLucas) |
 |     Matheus Richard    |     | [@MatheusRich](https://github.com/MatheusRich) |
 |     Flavio Costa    |     | [@SkiNgK](https://github.com/SkiNgK) |
