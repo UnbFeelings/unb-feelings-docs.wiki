@@ -21,6 +21,7 @@
   * [Diagnóstico](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software#212-diagn%C3%B3stico-diagnosing)
     * [Estado Desejado](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Estado-Desejado)
     * [Estado Atual](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Estado-Atual)
+    * [[Recomendações]]
 
 ## Equipe de Desenvolvimento
 
