@@ -34,7 +34,7 @@
 ##### 1.1.1.2.1 Percentual de artefatos planejados concluídos por sprint
 * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
 * **Descrição**: Calcula a razão entre artefatos planejados e artefados concluídos. 
-* **Fórmula**: **PAPCS = (QAP/QAC) * 100**, onde **QAP** é a quantidade de artefatos planejados para a sprint e **QAC** é a quantidade de artefatos concluídos na sprint.
+* **Fórmula**: **PAPCS = (QAC/QAP) * 100**, onde **QAP** é a quantidade de artefatos planejados para a sprint e **QAC** é a quantidade de artefatos concluídos na sprint.
 * **Escala**: Racional
 * **Coleta**: Responsável: Equipe de medição
 * **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se averiguar os artefatos entregues.
