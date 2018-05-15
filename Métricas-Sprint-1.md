@@ -13,19 +13,19 @@ Roger Lenke
 | Métrica | Coletada? | Justificativa |
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| ✔ | -- |
-|Percentual de artefatos planejados concluídos por sprint| ✔ | |
-|Percentual de métricas coletadas| ✔ ||
-|Percentual de melhoria de métricas| ✔ ||
+|Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
+|Percentual de métricas coletadas| ✔ | -- |
+|Percentual de melhoria de métricas| ✔ | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica não considera os critérios de aceitação planejados para a sprint, mas sim os critérios de aceitação de toda uma feature, portanto, não faz sentido coletá-la na sprint 1. |
-|Percentual de histórias entregues por sprints|✔||
-|Percentual de código testado|✔||
-|Complexidade Ciclomática|✔||
-|Número de erros referentes a folha de estilo proposta|✔||
-|Duplicação de código|✔||
-|Percentual de endpoints documentados|✔||
-|Percentual de comentários no código|✔||
-|Burndown|✔||
-|Velocity|✔||
+|Percentual de histórias entregues por sprints|✔| -- |
+|Percentual de código testado|✔| -- |
+|Complexidade Ciclomática|✔| -- |
+|Número de erros referentes a folha de estilo proposta|✔| -- |
+|Duplicação de código|✔| -- |
+|Percentual de endpoints documentados|✔| -- |
+|Percentual de comentários no código|✔| -- |
+|Burndown|❌| A métrica não foi coletada porque não existe pontuação nas histórias.|
+|Velocity|❌| A métrica não foi coletada porque não existe pontuação nas histórias.|
 
 ## 2. Métricas Coletadas
 
@@ -52,16 +52,14 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 * **Percentual de artefatos planejados concluídos por sprint**
 
-A **quantidade de artefatos planejados** foi coletada do [Planejamento da Sprint][Planejamento da Sprint].
-A **quantidade de artefatos concluídos** foi coletada do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP].
+A **quantidade de artefatos planejados** foi coletada do [Processo de Desenvolvimento][Processo de Desenvolvimento].
+A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|US 01||
-|US 02||
-|US 03||
-|US 04||
-|US 05||
+|Backlog da Sprint||
+|Testes de Software||
+|Incremento de Software||
 
 ---
 
@@ -74,12 +72,76 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 
 ---
 
+* **Percentual de histórias entregues por sprints**
 
+A **quantidade de histórias planejadas** foi retirada do [Planejamento da Sprint][Planejamento da Sprint].
+A **quantidade de histórias concluídas** foi retirada do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP].
+
+|Artefato|Concluído?|
+|:--:|:--:|
+|US 01||
+|US 02||
+|US 03||
+|US 04||
+|US 05||
+
+---
+
+* **Percentual de código testado**
+
+O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua.
+
+[Imagem do Resultado de Código Testado]
+
+---
+
+* **Complexidade Ciclomática**
+
+A complexidade ciclomática foi obtida através da análise na ferramenta X.
+
+[Resultado da Análise da Complexidade Ciclomática]
+
+---
+
+* **Número de erros referentes a folha de estilo proposta**
+
+O número de erros foi obtido através da análise realizada pela ferramenta X incluída na integração contínua.
+
+[Resultado do número de erros]
+
+---
+
+* **Duplicação de código**
+
+A porcentagem de duplicação de código foi obtida através da análise realizada pela ferramenta X incluída na integração contínua.
+
+[Resultado da Porcentagem de Duplicação de Código]
+
+---
+
+* **Percentual de endpoints documentados**
+
+A quantidade de endpoints documentados foi obtida da documentação da [API][Repositório da API] no _Swagger_.
+A quantidade total de endpoints foi obtida de maneira X.
+
+[Resultado do percentual de endpoints documentados]
+
+---
+
+* **Percentual de comentários no código**
+
+A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta X.
+
+[Resultado do percentual de comentários no código]
+
+---
 
 ## 3. Análise
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
+
+---
 
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM  
