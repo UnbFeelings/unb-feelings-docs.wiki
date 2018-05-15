@@ -29,6 +29,53 @@ Roger Lenke
 
 ## 2. Métricas Coletadas
 
+* **Percentual de aderência ao processo**
+
+A **quantidade de atividades planejadas para a sprint** foi coletada do conjunto de atividades definidas no [processo de desenvolvimento][processo de desenvolvimento].
+A **quantidade de atividades realizadas** foi coletada com uma entrevista com um dos membros da equipe de desenvolvimento.
+
+| Atividade | Realizada? |
+|:--:|:--:|
+|Elicitar Requisitos||
+|Analisar Requisitos||
+|Refinar Requisitos||
+|Documentar Requisitos||
+|Validar Requisitos||
+|Planejar Sprint||
+|Desenvolver||
+|Testar||
+|Realizar reunião com a equipe||
+|Revisar||
+|Realizar Retrospectiva||
+
+---
+
+* **Percentual de artefatos planejados concluídos por sprint**
+
+A **quantidade de artefatos planejados** foi coletada do [Planejamento da Sprint][Planejamento da Sprint].
+A **quantidade de artefatos concluídos** foi coletada do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP].
+
+|Artefato|Concluído?|
+|:--:|:--:|
+|US 01||
+|US 02||
+|US 03||
+|US 04||
+|US 05||
+
+---
+
+* **Percentual de métricas coletadas**
+A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas][Planejamento das Coletas].
+A **quantidade de métricas coletadas** foi retirada deste documento.
+
+|Métrica|Coletada?|
+|:--:|:--:|
+
+---
+
+
+
 ## 3. Análise
 
 | Métrica | Resultado | Análise segundo indicador |
