@@ -13,13 +13,6 @@
 * [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
 * [Template para Resultado de Métricas Coletadas por Sprint](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint)
 
-### Métricas
-
-* Iteração 2
-  * [Sprint 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-1)
-  * [Sprint 2](https://)
-  * [Sprint 3](https://)
-
 ### Melhoria do processo
 * [Modelo de Melhoria de Processo de Software](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software)
   * [Inicialização](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Fase-de-inicializa%C3%A7%C3%A3o)
@@ -43,3 +36,4 @@
 
 ### Sprint 1
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01)
+* [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-1)
