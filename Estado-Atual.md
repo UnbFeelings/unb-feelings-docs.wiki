@@ -56,3 +56,6 @@ realizadas pela Empresa GoHorse+ aplicou-se um método de avaliação inspirado 
 |Template de coleta de métricas|CI|Presente no documento https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint|
 
 ![medição](https://user-images.githubusercontent.com/14116020/40031940-691e9fd8-57c8-11e8-8548-bfc1013d438d.png)
+
+## Referências
+* [ Diagnostico ER - IDEAL, CMMI, SCAMPI - Um estudo de caso](http://www.lbd.dcc.ufmg.br/colecoes/sbqs/2005/013.pdf)
