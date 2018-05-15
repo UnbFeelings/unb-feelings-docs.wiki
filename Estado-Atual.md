@@ -32,6 +32,7 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 |Padronização do código|IG|Utiliza-se do pep8 para o código do back-end e a configuração do ESLint no front-end|
 |Kanban|PI|O Kanban é implementado nesse link: https://github.com/UnbFeelings/unb-feelings-web-app/wiki#boards?repos=125416175,125415509 Não existe evidência da utilização do Kanban pelo repositório do Frontend, conforme o link: https://github.com/UnbFeelings/unb-feelings-web-app#boards?repos=125416175 Sugere-se a aplicação do Kanban para melhor organização da equipe.|
 
+![desenvolvimento](https://user-images.githubusercontent.com/14116020/40031939-68fc3452-57c8-11e8-94b6-4c673ab8045a.png)
 
 #### Processo de Requisitos
 
@@ -40,6 +41,8 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 |Lista informal de requisitos|CI|Evidenciado no backlog da Release 2, o seguinte link redireciona para a documentação dos mesmos: https://bit.ly/2Kqmcz3|
 |Descrição das features|CI|Existe a evidência da descrição das features selecionadas para a Release 2.|
 |Descrição das user stories|CI|Descritas nas issues, com a aplicação das estimativas de cada User Story.|
+
+![requisitos](https://user-images.githubusercontent.com/14116020/40031941-6946b568-57c8-11e8-89ae-432875b15673.png)
 
 #### Processo de Medição e Análise
 
@@ -54,3 +57,4 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 |Plano de medição|IG|Evidenciado desde a Release 1, falta só um pequeno tópico de planejamento da coleta das métricas|
 |Template de coleta de métricas|CI|Presente no documento https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint|
 
+![medição](https://user-images.githubusercontent.com/14116020/40031940-691e9fd8-57c8-11e8-8548-bfc1013d438d.png)
