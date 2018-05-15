@@ -13,19 +13,19 @@ Roger Lenke
 | Métrica | Coletada? | Justificativa |
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| ✔ | -- |
-|Percentual de artefatos planejados concluídos por sprint| ❌ | Não foram planejados artefatos para esta Sprint |
-|Percentual de métricas coletadas|||
-|Percentual de melhoria de métricas|||
-|Percentual de critérios de aceitação concluídos por feature|||
-|Percentual de histórias entregues por sprints|||
-|Percentual de código testado|||
-|Complexidade Ciclomática|||
-|Número de erros referentes a folha de estilo proposta|||
-|Duplicação de código|||
-|Percentual de endpoints documentados|||
-|Percentual de comentários no código|||
-|Burndown|||
-|Velocity|||
+|Percentual de artefatos planejados concluídos por sprint| ✔ | |
+|Percentual de métricas coletadas| ✔ ||
+|Percentual de melhoria de métricas| ✔ ||
+|Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica não considera os critérios de aceitação planejados para a sprint, mas sim os critérios de aceitação de toda uma feature, portanto, não faz sentido coletá-la na sprint 1. |
+|Percentual de histórias entregues por sprints|✔||
+|Percentual de código testado|✔||
+|Complexidade Ciclomática|✔||
+|Número de erros referentes a folha de estilo proposta|✔||
+|Duplicação de código|✔||
+|Percentual de endpoints documentados|✔||
+|Percentual de comentários no código|✔||
+|Burndown|✔||
+|Velocity|✔||
 
 ## 2. Métricas Coletadas
 
