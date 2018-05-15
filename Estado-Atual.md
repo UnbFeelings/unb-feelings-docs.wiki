@@ -16,7 +16,22 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 
 #### Processo de desenvolvimento
 
-...
+|Estado Desejado|Estado Atual|Diagnóstico|
+|---------------|------------|-----------|
+|Planejamento da Sprint|CI|O planejamento da Sprint está evidenciado no seguinte link: https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01|
+|Reunião diária|NI|Reuniões diárias não são implementadas. Sugere-se que esse rito ágil seja seguido com outra abordagem regular|
+|Revisão da Sprint|PI|Artefato gerado proposto pelo processo atual é “Backlog da sprint refinado”. O estado ideal define um “Backlog do Produto revisado” , o que no contexto da metodologia ágil é o mais adequado| 
+|Retrospectiva da Sprint|NI|Como a sprint ainda não foi finalizada, não há como concluir sobre a realização de retrospectiva da mesma|
+|Papéis (P.O, Team, Scrum Master)|NI|O processo atual prevê papéis dentro do time de desenvolvimento, porém não está sendo seguido já que não há membros alocados na documentação.|
+|Teste|PI|A cobertura do teste está em 35% o que seria uma nota C de acordo com o GQM.|
+|Backlog do produto|CI|O Backlog do produto está evidenciado por meio desse link : https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-do-Produto|
+|Backlog da sprint|CI|Há evidências do uso do Kanban para acompanhar as atividades definidas no backlog da sprint.|
+|Incremento do produto|NI|No dado momento, 14/05/2018 às 22h , não há nenhuma issue em “Done” no Kanban usado.|
+|Pareamento|IG|Existe a evidência de commit utilizando co-authored, o que indica a ocorrência de pareamento.|
+|Integração contínua|CI|Utiliza-se a ferramenta Travis para realização da integração contínua|
+|Padronização do código|IG|Utiliza-se do pep8 para o código do back-end e a configuração do ESLint no front-end|
+|Kanban|PI|O Kanban é implementado nesse link: https://github.com/UnbFeelings/unb-feelings-web-app/wiki#boards?repos=125416175,125415509 Não existe evidência da utilização do Kanban pelo repositório do Frontend, conforme o link: https://github.com/UnbFeelings/unb-feelings-web-app#boards?repos=125416175 Sugere-se a aplicação do Kanban para melhor organização da equipe.|
+
 
 #### Processo de Requisitos
 
