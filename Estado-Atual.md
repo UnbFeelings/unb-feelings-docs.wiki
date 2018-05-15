@@ -43,4 +43,13 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 
 #### Processo de Medição e Análise
 
-...
+|Estado Desejado|Estado Atual|Diagnóstico| 
+|Template de objetivos|NI|Sugere-se a criação desse novo artefato.|
+|Plano de Medição|CI|Há evidências de um plano de medição por meio desse link: https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o|
+|Folha de abstração GQM|NI|Não há evidência da folha de abstração no documento de GQM.|
+|Nível conceitual (objetivos)|CI|Está presente no documento de GQM.|
+|Nível operacional (questões)|CI|Está presente no documento de GQM.|
+|Nível quantitativo (métricas)|CI|Está presente no documento de GQM.|
+|Plano de medição|IG|Evidenciado desde a Release 1, falta só um pequeno tópico de planejamento da coleta das métricas|
+|Template de coleta de métricas|CI|Presente no documento https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint|
+
