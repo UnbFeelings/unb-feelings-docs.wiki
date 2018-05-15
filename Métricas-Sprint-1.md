@@ -1,7 +1,7 @@
 ## 1. Identificadores da Sprint
 
 * Número da Sprint: 1
-* Planejamento da Sprint: Planejamento
+* Planejamento da Sprint: [Planejamento][Planejamento da Sprint]
 * Data: 13/05/2018 até 21/05/2018
 
 ### 1.1 Responsáveis
@@ -52,7 +52,7 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 * **Percentual de artefatos planejados concluídos por sprint**
 
-A **quantidade de artefatos planejados** foi coletada do [Processo de Desenvolvimento][Processo de Desenvolvimento].
+A **quantidade de artefatos planejados** foi coletada do [Processo de Desenvolvimento][processo de desenvolvimento].
 A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
@@ -147,3 +147,7 @@ A métrica total de percentual de comentários no código foi obtida após a an�
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM  
 [Apolo]:https://github.com/orgs/UnbFeelings/teams/apolo
 [Template para resultado de métricas por sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint
+[processo de desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento
+[Planejamento da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01
+[Repositório da API]:https://github.com/UnbFeelings/unb-feelings-api
+[Repositório do APP]:https://github.com/UnbFeelings/unb-feelings-web-app
