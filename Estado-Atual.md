@@ -7,10 +7,10 @@ O processo de construção do ​UnBFeelings da empresa ​ GoHorse+ ​ é comp
 Como método de avaliação para a definição dos critérios de avaliação e caracterização das práticas
 realizadas pela Empresa GoHorse+ aplicou-se um método de avaliação inspirado no SCAMPI (Standard CMMI Appraisal Method for Process Improvement), ou seja, em cada prática proposta no estado desejado para o processo definido na empresa será mapeado com as seguintes siglas:
 
-* **CI** - Completamente implementado 
-* **IG** - Implementado em grande parte
-* **PI** - Parcialmente Implementado
-* **NI** - Não implementado
+* **CD** - Completamente definido 
+* **DG** - Definido em grande parte
+* **PD** - Parcialmente definido
+* **ND** - Não definido
 
 ### Processo de desenvolvimento
 
