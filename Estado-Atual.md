@@ -4,8 +4,6 @@ O modelo utilizado como base para o projeto será o Scrum que é um framework pa
 
 O processo de construção do ​UnBFeelings da empresa ​ GoHorse+ ​ é composto por três macro-processos que se comunicam entre si. São eles: o processo de Desenvolvimento, de Medição e Análise e, por fim, o processo de Garantia da Qualidade.
 
-### Tabela de GAPS em relação aos processos definidos
-
 Como método de avaliação para a definição dos critérios de avaliação e caracterização das práticas
 realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Method for Process Improvement), ou seja, em cada prática proposta no estado desejado para o processo definido na empresa será mapeado com as seguintes labels:
 
@@ -14,7 +12,7 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 * PI - Parcialmente Implementado
 * NI - Não implementado
 
-#### Processo de desenvolvimento
+### Processo de desenvolvimento
 
 |Estado Desejado|Estado Atual|Diagnóstico|
 |---------------|------------|-----------|
@@ -34,7 +32,7 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 
 ![desenvolvimento](https://user-images.githubusercontent.com/14116020/40031939-68fc3452-57c8-11e8-94b6-4c673ab8045a.png)
 
-#### Processo de Requisitos
+### Processo de Requisitos
 
 |Estado Desejado|Estado Atual|Diagnóstico|
 |---------------|------------|-----------|
@@ -44,7 +42,7 @@ realizadas pela Empresa GoHorse+ aplicou-se o SCAMPI (Standard CMMI Appraisal Me
 
 ![requisitos](https://user-images.githubusercontent.com/14116020/40031941-6946b568-57c8-11e8-89ae-432875b15673.png)
 
-#### Processo de Medição e Análise
+### Processo de Medição e Análise
 
 |Estado Desejado|Estado Atual|Diagnóstico|
 |---------------|------------|-----------|
