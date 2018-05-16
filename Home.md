@@ -12,7 +12,7 @@ O nome é inspirado em hashtags utilizadas em redes sociais (como Twitter, Faceb
 |:---------------------------------:|:-------------------------:|:-----------------:|
 |     Daniel Teles    |     | [@danielteles](https://github.com/danielteles) |
 |     Fábio Teixeira    |     | [@fabio1079](https://github.com/fabio1079) |
-|     Gustavo Moreira    |     | [@gustavonascimento](https://github.com/gustavonascimento) |
+|     Gustavo Moreira    |  gustavomn93@gmail.com   | [@gustavonascimento](https://github.com/gustavonascimento) |
 |     Matheus Joranhezon    |     | [@Joranhezon](https://github.com/Joranhezon) |
 |     Marcelo Cristiano    |     | [@marceloabk](https://github.com/marceloabk) |
 |     Marco Kuroiva    |     | [@MarcoRLK](https://github.com/MarcoRLK) |
