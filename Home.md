@@ -14,7 +14,7 @@ O nome é inspirado em hashtags utilizadas em redes sociais (como Twitter, Faceb
 |     Fábio Teixeira    |     | [@fabio1079](https://github.com/fabio1079) |
 |     Gustavo Moreira    |  gustavomn93@gmail.com   | [@gustavonascimento](https://github.com/gustavonascimento) |
 |     Matheus Joranhezon    |     | [@Joranhezon](https://github.com/Joranhezon) |
-|     Marcelo Cristiano    |     | [@marceloabk](https://github.com/marceloabk) |
+|     Marcelo Cristiano    | marceloabk@hotmail.com | [@marceloabk](https://github.com/marceloabk) |
 |     Marco Kuroiva    |     | [@MarcoRLK](https://github.com/MarcoRLK) |
 |     Marlon Mendes    | marlonciriatico@gmail.com | [@marlonbymendes](https://github.com/marlonbymendes) |
 |     Lucas Martins    |     | [@MartinsLucas](https://github.com/MartinsLucas) |
