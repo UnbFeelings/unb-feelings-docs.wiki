@@ -28,7 +28,7 @@ realizadas pela Empresa GoHorse+ aplicou-se um método de avaliação inspirado 
 |Pareamento|ND|Não foi encontrado nenhum documento que especifique que está sendo utilizado pareamento.|
 |Integração contínua|ND|Não foi encontrado nenhum documento que especifique que está sendo utilizado CI.|
 |Padronização do código|ND|Não foi encontrado nenhum documento que comprove que está sendo utilizado folha de estilo como PEP8 ou ESLint|
-|Kanban|ND|Não há nenhum documento que comprove que está sendo utilizado o kanban|
+|Kanban|CD|Foi definido no documento [Estrutura organizacional do trabalho](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho)|
 
 ![desenvolvimento](https://user-images.githubusercontent.com/14116020/40031939-68fc3452-57c8-11e8-94b6-4c673ab8045a.png)
 
