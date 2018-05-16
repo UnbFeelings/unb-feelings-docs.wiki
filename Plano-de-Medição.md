@@ -56,3 +56,20 @@ Figura 1: Estrutura hierárquica do GQM. FONTE: BASILI, 1994, p. 529.
 
 ### 3.2.1 GQM
 O GQM com as métricas definidas se encontra no documento: [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)
+
+## 4. Planejamento das Coletas
+
+O planejamento das coletas define o momento dentro do [processo][processo] no qual as métricas vão ser coletadas, além de também indicarem a frequência das coletas de cada conjunto. Esse planejamento foi definido de acordo com a tabela abaixo:
+
+| Conjunto de Métricas | Frequência | Ponto do processo onde a coleta é realizada |
+|:--:|:--:|:--:|
+|[Métricas Relacionadas ao Processo][GQM do Processo]| Uma vez a cada sprint | [Revisão][Revisão] |
+|[Métricas Relacionadas ao Produto][GQM do Produto]| Uma vez a cada sprint, com exceção da métrica [Percentual de critérios de aceitação concluídos por feature][Percentual de critérios de aceitação concluídos por feature], que é coletada ao fim de uma release | [Revisão][Revisão] |
+|[Métricas Relacionadas à Equipe][GQM da Equipe]| Uma vez a cada sprint | [Revisão][Revisão] |
+
+[GQM do Processo]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#11-gqm-do-processo
+[Revisão]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2114-revisar
+[Percentual de critérios de aceitação concluídos por feature]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#12111-percentual-de-crit%C3%A9rios-de-aceita%C3%A7%C3%A3o-conclu%C3%ADdos-por-feature
+[GQM da Equipe]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#13-gqm-da-equipe
+[GQM do Produto]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#12-gqm-do-produto
+[processo]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo
