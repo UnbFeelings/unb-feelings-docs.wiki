@@ -24,8 +24,8 @@ Roger Lenke
 |Duplicação de código|✔| -- |
 |Percentual de endpoints documentados|✔| -- |
 |Percentual de comentários no código|✔| -- |
-|Burndown|❌| A métrica não foi coletada porque não existe pontuação nas histórias.|
-|Velocity|❌| A métrica não foi coletada porque não existe pontuação nas histórias.|
+|Burndown|✔| -- |
+|Velocity|✔| -- |
 
 ## 2. Métricas Coletadas
 
@@ -133,6 +133,22 @@ A quantidade total de endpoints foi obtida de maneira X.
 A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta X.
 
 [Resultado do percentual de comentários no código]
+
+---
+
+* **Burndown**
+
+O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] e do [Repostório do APP][Repostório do APP].
+
+[Gráfico Burndown]
+
+---
+
+* **Velocity**
+
+O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Os pontos concluídos foram retirados do [Repositório do APP][Repositório do APP] e do [Repositório da API][Repositório da API]. O número de sprints foi retirado do número de planejamentos existentes.
+
+[Velocity]
 
 ---
 
