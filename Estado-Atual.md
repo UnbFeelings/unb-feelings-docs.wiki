@@ -18,7 +18,7 @@ realizadas pela Empresa GoHorse+ aplicou-se um método de avaliação inspirado 
 
 ### Processo de desenvolvimento
 
-|Estado Desejado|Estado Atual|Diagnóstico||
+|Estado Desejado|Estado Atual|Diagnóstico|
 |---------------|------------|-----------|
 |Planejamento da Sprint|CD/CI|O planejamento da Sprint está evidenciado no seguinte link: https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01|
 |Reunião diária|CD/NI|Foi definido no tópico "2.1.1.4. Realizar Reunião com a Equipe" do Processo Geral porém as reuniões diárias não são implementadas. Sugere-se que esse rito ágil seja seguido com outra abordagem regular|
