@@ -40,9 +40,9 @@ realizadas pela Empresa GoHorse+ aplicou-se um método de avaliação inspirado 
 
 |Estado Desejado|Estado Atual|Diagnóstico|
 |---------------|------------|-----------|
-|Elicitação de Requisitos|CD/CI|Definido no documento [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento) no subprocesso de Requisitos. A implementação é evidenciada no [Backlog da Release 2](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2). O seguinte link redireciona para a documentação dos mesmos: https://bit.ly/2Kqmcz3|
-|Descrição das features|CD/CI|Definido no documento [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento) pelo subprocesso de Requisitos, tópico *2.2.1.4. Documentar Requisitos*. Existe a evidência da descrição das features selecionadas no [Backlog da Release 2](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2).|
-|Descrição das user stories|CD/CI|Definido no documento [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento) no subprocesso de Desenvolvimento, item *2.1.1.2 Planejar Sprint*. Documentado pela equipe de desenvolvimento no [Backlog da Sprint 01](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01)|
+|Elicitação de Requisitos|CD/CI|Definido no documento [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento) no subprocesso de Requisitos.|
+|Descrição das features|CD/CI|Definido no documento [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento) pelo subprocesso de Requisitos, tópico *2.2.1.4. Documentar Requisitos*. |
+|Descrição das user stories|CD/CI|Definido no documento [Processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento) no subprocesso de Desenvolvimento, item *2.1.1.2 Planejar Sprint*. |
 
 ![requisitos](https://user-images.githubusercontent.com/14116020/40031941-6946b568-57c8-11e8-89ae-432875b15673.png)
 
