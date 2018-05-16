@@ -16,7 +16,7 @@ Roger Lenke
 |Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
 |Percentual de métricas coletadas| ✔ | -- |
 |Percentual de melhoria de métricas| ✔ | -- |
-|Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica não considera os critérios de aceitação planejados para a sprint, mas sim os critérios de aceitação de toda uma feature, portanto, não faz sentido coletá-la na sprint 1. |
+|Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
 |Percentual de histórias entregues por sprints|✔| -- |
 |Percentual de código testado|✔| -- |
 |Complexidade Ciclomática|✔| -- |
@@ -64,7 +64,7 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 ---
 
 * **Percentual de métricas coletadas**
-A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas][Planejamento das Coletas].
+A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas][plano de medição] e do [Plano GQM][Plano GQM].
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
 |Métrica|Coletada?|
