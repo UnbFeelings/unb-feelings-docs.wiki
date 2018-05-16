@@ -20,7 +20,7 @@ O nome é inspirado em hashtags utilizadas em redes sociais (como Twitter, Faceb
 |     Lucas Martins    |     | [@MartinsLucas](https://github.com/MartinsLucas) |
 |     Matheus Richard    | matheusrichardt@gmail.com | [@MatheusRich](https://github.com/MatheusRich) |
 |     Flavio Costa    |  flaviocosta12@gmail.com   | [@SkiNgK](https://github.com/SkiNgK) |
-|     ThalissonMelo    |     | [@ThalissonMelo](https://github.com/ThalissonMelo) |
+|     ThalissonMelo    |  tallisonmelo@hotmail.com  | [@ThalissonMelo](https://github.com/ThalissonMelo) |
 |     Ulysses Lara    |     | [@ulyssesBML](https://github.com/ulyssesBML) |
 
 ## Athena
