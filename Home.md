@@ -19,7 +19,7 @@ O nome é inspirado em hashtags utilizadas em redes sociais (como Twitter, Faceb
 |     Marlon Mendes    | marlonciriatico@gmail.com | [@marlonbymendes](https://github.com/marlonbymendes) |
 |     Lucas Martins    |     | [@MartinsLucas](https://github.com/MartinsLucas) |
 |     Matheus Richard    | matheusrichardt@gmail.com | [@MatheusRich](https://github.com/MatheusRich) |
-|     Flavio Costa    |     | [@SkiNgK](https://github.com/SkiNgK) |
+|     Flavio Costa    |  flaviocosta12@gmail.com   | [@SkiNgK](https://github.com/SkiNgK) |
 |     ThalissonMelo    |     | [@ThalissonMelo](https://github.com/ThalissonMelo) |
 |     Ulysses Lara    |     | [@ulyssesBML](https://github.com/ulyssesBML) |
 
