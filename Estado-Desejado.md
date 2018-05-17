@@ -277,7 +277,7 @@ O **_SAFe_** descreve uma hierarquia de artefatos que descrevem o comportamento 
 Os Gerentes de Produto, em colaboração com os Product Owners e outras partes interessadas importantes, definem _Features_ no contexto local de um ART.
 
 #### 3.1.1.2 Priorização de _Features_
-O modelo de priorização WSJF(O trabalho mais rápido ponderado em primeiro lugar) é usado para sequenciar tarefas com base na economia do fluxo de desenvolvimento do produto. Como implementar os trabalhos certos na sequência certa produz o máximo benefício econômico.
+A priorização das features deve ser feita com base no scrum que diz que o product owner ou cliente que deve escolher a preferência do que deve ser desenvolvido anteposto as demais features.
 
 ### 3.1.2 Histórias (_Stories_)
 * Histórias (Stories) são descrições curtas de uma pequena parte da funcionalidade desejada, escrita no idioma do usuário. As equipes ágeis  implementam pequenas fatias verticais de funcionalidade do sistema e são dimensionadas para que possam ser concluídas em uma única iteração. As histórias são o artefato principal usado para definir o comportamento do sistema no Agile.  Eles não são requisitos. Em vez disso, são descrições simples e curtas de funcionalidade, geralmente contadas da perspectiva do usuário e escritas em seu idioma. Cada um deles destina-se a permitir a implementação de uma pequena fatia vertical de comportamento do sistema que suporte o desenvolvimento incremental[3].
