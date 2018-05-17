@@ -17,6 +17,7 @@ A fase de Ação, onde as melhorias serão aplicadas, deve compreender o períod
 |Reunião Diária|Completamente Definido (CD)|Foi estabelecido que a reunião diária encontra-se como (CD) mas ela na verdade encontra-se como Parcialmente Definida (PD), pois não há definições de locais, horários da reunião **periódica**| 
 |Papéis|Não definido (ND) e não implementado (NI)|---| 
 |Fazer GQM|ND|Esse GAP compreende um conjunto de GAPs do processo de medição e análise| 
+|Integração Contínua (api)|ND|---|
 
 ...
 
@@ -62,6 +63,11 @@ Ao final das fases de planejamento e definição, o plano GQM e seus artefatos d
   - Nível operacional (**Q**uestion - Perguntas);
   - Nível quantitativo (**M**etric - Métricas);
   - Plano de Medição.
+
+### 3.4 Integração Contínua (api)
+De acordo com as boas práticas do XP, recomenda-se que todo o incremento de código deva passar por uma _build_ automatizada para verificar, de forma fácil e mais rapidamente, se o novo código que foi desenvolvido quebrou ou não o que já estava funcionando, para que assim, seja possível arrumá-lo rapidamente.
+
+Na auditoria para verificar o estado atual do processo de desenvolvimento, foi identificado que não há nenhum documento que defina o uso da integração contínua (CI). Recomenda-se, para que fique evidenciado que a integração contínua deve ser utilizada, a criação de uma política de desenvolvimento que especifique a importância da utilização desse recurso. Observando o processo de desenvolvimento, esta política pode ser associada tanto na atividade de Desenvolver quanto na de atividade de Testar.
 
 ## 4. Estratégia de Aplicação das Melhorias
 A aplicação das melhorias será feita do dia 18 ao dia 21 de Maio, de modo que todos os GAPs priorizados devem ser corrigidos no processo de acordo com a proposta de melhoria aceita. Essas correções devem ser todas aplicadas neste período de tempo para que no dia 22 de Maio o processo melhorado seja executado.
