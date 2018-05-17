@@ -16,7 +16,8 @@ A fase de Ação, onde as melhorias serão aplicadas, deve compreender o períod
 |---|---|---| 
 |Reunião Diária|Completamente Definido (CD)|Foi estabelecido que a reunião diária encontra-se como (CD) mas ela na verdade encontra-se como Parcialmente Definida (PD), pois não há definições de locais, horários da reunião **periódica**| 
 |Papéis|Não definido (ND) e não implementado (NI)|---| 
-|GAP 3|---|---| 
+|Fazer GQM|ND|Esse GAP compreende um conjunto de GAPs do processo de medição e análise| 
+
 ...
 
 ## 3. Proposta de Melhoria
@@ -40,8 +41,28 @@ De acordo com o estado atual dos papéis no processo de desenvolvimento foi veri
 2. Definir as atribuições de cada papel em um documento formal, facilitando então a compreensão dos papéis durante o processo de desenvolvimento.
 3. Definição em um tópico da atividade de planejamento da _sprint_ quem foi alocado para cada papel, facilitando a identificação de quem deve responder pelas atividades atribuídas ao processo.
 
-### 3.3 [GAP 3]
+### 3.3 Fazer GQM
 
-...
+Fazer GQM
+
+Recomenda-se que o processo de medição e análise da organização seja construído de acordo com as diretrizes do GQM, já que o resultado do GQM é um processo de medição bem definido. Sendo assim, se faz necessário que o processo de Medição e Análise da organização Go-horse+ seja reorganizado e refeito, de maneira realizar as fazes previstas no modelo.
+
+Para isso, a equipe de melhoria do processo faz as seguintes recomendações:
+
+1. Realizar uma nova modelagem do processo, onde as atividades sejam separadas de acordo com cada uma das fazes do GQM:
+   1. A fase de planejamento, durante a qual um projeto da organização é selecionado para a aplicação da medição, os times do GQM são estabelecidos e treinamentos são feitos.
+   2. A fase de definição, durante a qual o programa de medição é definido, sendo identificados os objetivos da organização e do projeto, as questões relacionadas a esses objetivos e as métricas que ajudam a responder  essas questões, com o uso de abstraction sheets para definir métricas prováveis e fatores que impactam essas métricas para cada foco de qualidade. Além disso, é necessário produzir de o plano GQM, o plano de medição, que descreve **quem irá coletar a métrica, em qual momento, e com qual ferramenta**, descrevendo em detalhes as ferramentas utilizadas para a coleta, e o plano de análise, que define, com dados hipotéticos, como cada métrica deve ser analisada.
+   3. A fase de coleta de dados, na qual  os dados são de fatos coletados, seguindo as diretrizes definidas no plano GQM e no plano de medição.
+   4. A fase de interpretação, na qual os dados coletados são processados e interpretados, fornecendo respostas para as perguntas definidas em fases anteriores e também onde são gerados os relatórios de feedback da organização..
+
+Também é recomendado que se descreva, nas atividades do processo, o papel responsável por desempenhar e executá-la.
+
+Ao final das fases de planejamento e definição, o plano GQM e seus artefatos derivados devem, em conjunto, conter, pelo menos, as seguintes seções finalizadas:
+  - Template de Objetivos;
+  - Folha de abstração;
+  - Nível conceitual (**G**oal - Objetivos);
+  - Nível operacional (**Q**uestion - Perguntas);
+  - Nível quantitativo (**M**etric - Métricas);
+  - Plano de Medição.
 
 ## 4. Estratégia de Aplicação das Melhorias
