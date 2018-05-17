@@ -36,17 +36,19 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 | Atividade | Realizada? |
 |:--:|:--:|
-|Elicitar Requisitos||
-|Analisar Requisitos||
-|Refinar Requisitos||
-|Documentar Requisitos||
-|Validar Requisitos||
-|Planejar Sprint||
-|Desenvolver||
-|Testar||
-|Realizar reunião com a equipe||
-|Revisar||
-|Realizar Retrospectiva||
+|Elicitar Requisitos|✔|
+|Analisar Requisitos|✔|
+|Refinar Requisitos|✔|
+|Documentar Requisitos|✔|
+|Validar Requisitos|✔|
+|Planejar Sprint|✔|
+|Desenvolver|✔|
+|Testar|❌|
+|Realizar reunião com a equipe|✔|
+|Revisar|✔|
+|Realizar Retrospectiva|✔|
+
+QPS = 11, QAR = 10; PAP = 10/11 * 100 => 90%
 
 ---
 
@@ -57,9 +59,11 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|Backlog da Sprint||
-|Testes de Software||
-|Incremento de Software||
+|Backlog da Sprint|✔|
+|Testes de Software|❌|
+|Incremento de Software|✔|
+
+QAP = 3, QAC = 2. PAP = 2/3 * 100 = 66%
 
 ---
 
@@ -90,8 +94,6 @@ A **quantidade de histórias concluídas** foi retirada do [Repositório da API]
 * **Percentual de código testado**
 
 O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua.
-
-[Imagem do Resultado de Código Testado]
 
 ---
 
