@@ -158,7 +158,8 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-
+|Percentual de aderência ao processo| 90% | BOM |
+|Percentual de artefatos planejados concluídos por sprint| 66% | RAZOÁVEL|
 ---
 
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
