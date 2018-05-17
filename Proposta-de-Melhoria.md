@@ -64,3 +64,4 @@ Ao final das fases de planejamento e definição, o plano GQM e seus artefatos d
   - Plano de Medição.
 
 ## 4. Estratégia de Aplicação das Melhorias
+A aplicação das melhorias será feita do dia 18 ao dia 21 de Maio, de modo que todos os GAPs priorizados devem ser corrigidos no processo de acordo com a proposta de melhoria aceita.
