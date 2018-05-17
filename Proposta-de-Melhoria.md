@@ -43,8 +43,6 @@ De acordo com o estado atual dos papéis no processo de desenvolvimento foi veri
 
 ### 3.3 Fazer GQM
 
-Fazer GQM
-
 Recomenda-se que o processo de medição e análise da organização seja construído de acordo com as diretrizes do GQM, já que o resultado do GQM é um processo de medição bem definido. Sendo assim, se faz necessário que o processo de Medição e Análise da organização Go-horse+ seja reorganizado e refeito, de maneira realizar as fazes previstas no modelo.
 
 Para isso, a equipe de melhoria do processo faz as seguintes recomendações:
