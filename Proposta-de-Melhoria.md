@@ -14,8 +14,8 @@ A fase de Ação, onde as melhorias serão aplicadas, deve compreender o períod
 
 | GAP | Completude | Observações | 
 |---|---|---| 
-|Reunião Diária|Completamente Definido (CD)|Foi estabelecido que a reunião diária encontra-se como (CD) mas ela na verdade encontra-se como Parcialmente Definida (PD), pois não definições de locais, horários da reunião **periódica**| 
-|GAP 2|---|---| 
+|Reunião Diária|Completamente Definido (CD)|Foi estabelecido que a reunião diária encontra-se como (CD) mas ela na verdade encontra-se como Parcialmente Definida (PD), pois não há definições de locais, horários da reunião **periódica**| 
+|Papéis|Não definido e não implementado|---| 
 |GAP 3|---|---| 
 ...
 
@@ -30,7 +30,15 @@ A primeira opção determina a utilização de um canal no slack exclusivamente 
 A segunda opção determina a utilização da reunião periódica, **presencial**, nos horários de aula **(14:00 às 16:00)** com duração máxima de 20 minutos, em que os membros discutem o andamento do projeto, suas dificuldades, possíveis soluções, e alinhamento de ideias. Os dias da semana se restringem a **terça e quinta-feiras** (dias em que teoricamente os alunos devem estar em sala de aula da Faculdade da UnB - Gama). A utilização deste método, permite que a equipe de desenvolvimento tenha horários de trabalho bem definidos, foco em produção de funcionalidades, e evitaria que tarefas fossem adiadas, porque garantiria que as equipes estivessem integradas.
 
 
-### 3.2 [GAP 2]
+### 3.2 Papéis
+
+Conforme estabelece o SCRUM e foi definido pelo processo da Equipe GoHorse+, existe a necessidade de se definir os papéis no processo. É esperado que a Organização siga os papéis definidos pelo SCRUM, tais como: Product Owner, Scrum Master e Time.
+
+De acordo com o estado atual dos papéis no processo de desenvolvimento foi verificado que o mesmo se encontra não definido e não implementado. O recomendado a ser feito para melhorar tanto o entendimento do processo quanto a própria atividade seriam os seguintes pontos:
+
+1. Separar por raias de papéis o processo, facilitando assim o entendimento de onde cada papel entra e também a verificação de qual atividade está atribuída a qual papel.
+2. Definir as atribuições de cada papel em um documento formal, facilitando então a compreensão dos papéis durante o processo de desenvolvimento.
+3. Definição em um tópico da atividade de planejamento da _sprint_ quem foi alocado para cada papel, facilitando a identificação de quem deve responder pelas atividades atribuídas ao processo.
 
 ### 3.3 [GAP 3]
 
