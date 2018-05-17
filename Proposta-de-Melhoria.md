@@ -18,9 +18,7 @@ A fase de Ação, onde as melhorias serão aplicadas, deve compreender o períod
 |Papéis|Não definido (ND) e não implementado (NI)|---| 
 |Fazer GQM|ND|Esse GAP compreende um conjunto de GAPs do processo de medição e análise| 
 |Integração Contínua (api)|ND|---|
-
-...
-
+|Padronização de código|Não documentada (ND) e Implementada em grande parte(IG)|É difícil encontrar uma área do processo para alocar essa tarefa|
 ## 3. Proposta de Melhoria
 
 ### 3.1 Reunião Diária
@@ -68,6 +66,16 @@ Ao final das fases de planejamento e definição, o plano GQM e seus artefatos d
 De acordo com as boas práticas do XP, recomenda-se que todo o incremento de código deva passar por uma _build_ automatizada para verificar, de forma fácil e mais rapidamente, se o novo código que foi desenvolvido quebrou ou não o que já estava funcionando, para que assim, seja possível arrumá-lo rapidamente.
 
 Na auditoria para verificar o estado atual do processo de desenvolvimento, foi identificado que não há nenhum documento que defina o uso da integração contínua (CI). Recomenda-se, para que fique evidenciado que a integração contínua deve ser utilizada, a criação de uma política de desenvolvimento que especifique a importância da utilização desse recurso. Observando o processo de desenvolvimento, esta política pode ser associada tanto na atividade de Desenvolver quanto na de atividade de Testar.
+
+### 3.5 Padronização de código
+
+Segundo o estado desejado e a literatura, a padronização de código é necessária pelo fator de diferentes pessoas mexerem e adicionarem incrementos ao código ao mesmo tempo, e então essa padronização auxilia no entendimento do mesmo.
+
+No estado atual está definido que a padronização de código está Não documentada (ND) e Implementada em grande parte (IG), pois por mais que não exista uma documentação que comprove como deve ser essa padronização o pode-se ver uma padronização em grande parte do sistema.
+
+Dado essa visão de como está sendo feito a padronização do código, é necessário definir uma política no processo de desenvolvimento que diga que uma folha de estilo para o sistema front-end e outra para o back-end para então termos um modelo de padronização de código a seguir.
+
+Essa política pode ser definida como uma política na atividade do processo **Planejamento da release**, deixando bem explícito que os incrementos de código gerados devem seguir a folha de estilo determinado pela equipe de desenvolvimento.
 
 ## 4. Estratégia de Aplicação das Melhorias
 A aplicação das melhorias será feita do dia 18 ao dia 21 de Maio, de modo que todos os GAPs priorizados devem ser corrigidos no processo de acordo com a proposta de melhoria aceita. Essas correções devem ser todas aplicadas neste período de tempo para que no dia 22 de Maio o processo melhorado seja executado.
