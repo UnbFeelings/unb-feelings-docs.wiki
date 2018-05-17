@@ -15,7 +15,7 @@ A fase de Ação, onde as melhorias serão aplicadas, deve compreender o períod
 | GAP | Completude | Observações | 
 |---|---|---| 
 |Reunião Diária|Completamente Definido (CD)|Foi estabelecido que a reunião diária encontra-se como (CD) mas ela na verdade encontra-se como Parcialmente Definida (PD), pois não há definições de locais, horários da reunião **periódica**| 
-|Papéis|Não definido e não implementado|---| 
+|Papéis|Não definido (ND) e não implementado (NI)|---| 
 |GAP 3|---|---| 
 ...
 
