@@ -19,6 +19,8 @@ A fase de Ação, onde as melhorias serão aplicadas, deve compreender o períod
 |Fazer GQM|ND|Esse GAP compreende um conjunto de GAPs do processo de medição e análise| 
 |Integração Contínua (api)|ND|---|
 |Padronização de código|Não documentada (ND) e Implementada em grande parte(IG)|É difícil encontrar uma área do processo para alocar essa tarefa|
+|Pareamento|Não definido|Não definido (ND) e implementado em grande parte (IG)|Apesar do pareamento estar sendo realizado não está definido no processo que esta técnica deve ser utilizada|
+
 ## 3. Proposta de Melhoria
 
 ### 3.1 Reunião Diária
@@ -76,6 +78,20 @@ No estado atual está definido que a padronização de código está Não docume
 Dado essa visão de como está sendo feito a padronização do código, é necessário definir uma política no processo de desenvolvimento que diga que uma folha de estilo para o sistema front-end e outra para o back-end para então termos um modelo de padronização de código a seguir.
 
 Essa política pode ser definida como uma política na atividade do processo **Planejamento da release**, deixando bem explícito que os incrementos de código gerados devem seguir a folha de estilo determinado pela equipe de desenvolvimento.
+
+### 3.6 Pareamento
+
+Outra prática recomendada pelo _XP_, é a programação em pares. Esta prática auxilia no desenvolvimento de soluções de software com maior qualidade em comparação ao seu desenvolvimento por uma única pessoa. Essa maior qualidade se da por alguns benefícios listados abaixo:
+- Detecção de _bugs_ devido as diferentes percepções dos desenvolvedores envolvidos, já que a pessoa que está em posse do teclado tem uma percepção do código diferente de quem está apenas observando, permitindo assim que o observador pense em situações problemáticas que seu parceiro não percebu.
+- Simplicidade do código devido à colaboração mútua entre os desenvolvedores que permite a otimização e escolha da melhor solução para o problema
+- Maior produtividade devido ao tempo de foco na atividade se manter constante pelo fato da atividade ser desenvolvida em dupla, diminuindo o tempo de distrações como por exemplo checar emails e outras distrações.
+- Disseminação do conhecimento, apontada como uma das principais características do pareamento. Esse benefício é proveniente da rotatividade no pareamento, já que um desenvolvedor trabalha com outro desenvolvedor B e num momento posterior com o desenvolvedor C. Neste segundo momento é explicado o que foi realizado anteriormente e assim o conhecimento rotaciona rapidamente.
+
+Durante a análise entre o processo ideal e o processo atual foi identificado que esta técnica não está descrita no processo mas está Implementada em grande parte. Para que fique claro que a técnica deve ser utilizada durante o desenvolvimento recomenda-se a criação de uma política de desenvolvimento contendo as diretrizes básicas para desenvolvimento, sendo uma delas possíveis técnicas a serem utilizadas, como o pareamento, e que esta política esteja associada com as atividade de **Desenvolver** e **Testar** que fazem parte do processo de desenvolvimento.
+
+Recomenda-se ainda que seja estipulado um mínimo de pareamentos a ser realizado durante a sprint para que se garanta a utilização da técnica, e quando possível realizar o planejamento dos pareamentos ao iniciar a sprint.
+
+Já para que seja evidenciado a utilização do pareamento os _commits_ que foram realizados em pares devem fazer o uso do recurso [Co-authored-by](https://help.github.com/articles/creating-a-commit-with-multiple-authors/) para registrar os desenvolvedores envolvidos.
 
 ## 4. Estratégia de Aplicação das Melhorias
 A aplicação das melhorias será feita do dia 18 ao dia 21 de Maio, de modo que todos os GAPs priorizados devem ser corrigidos no processo de acordo com a proposta de melhoria aceita. Essas correções devem ser todas aplicadas neste período de tempo para que no dia 22 de Maio o processo melhorado seja executado.
