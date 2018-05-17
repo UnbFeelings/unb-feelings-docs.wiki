@@ -22,6 +22,8 @@
     * [Estado Desejado](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Estado-Desejado)
     * [Estado Atual](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Estado-Atual)
     * [[Recomendações]]
+  * [Estabelecimento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software#213-estabelecimento-establishing)
+    * [Proposta de Melhoria](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Proposta-de-Melhoria)
 
 ## Equipe de Desenvolvimento
 
