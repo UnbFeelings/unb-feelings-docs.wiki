@@ -1,6 +1,6 @@
 ## Prefácio
 
-Este documento trata-se das estratégias discutidas entre as equipes e Alta Gerência e aprovadas por todos no dia 17 de Maio de 2018. Caso queira saber quais eram todas as propostas iniciais visite a [Proposta de Melhoria](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Proposta-de-Melhoria) para saber as discussões levantadas.
+Este documento trata-se das estratégias discutidas entre as equipes e Alta Gerência e aprovadas por todos no dia 17 de Maio de 2018. Caso queira saber quais eram todas as propostas iniciais visite a [Proposta de Melhoria](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Proposta-de-Melhoria) para entender as discussões levantadas.
 
 ## 1. Estabelecendo Proposta de Melhoria
 
