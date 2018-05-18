@@ -19,11 +19,11 @@ A fase de Ação, onde as melhorias serão aplicadas, deve compreender o períod
 | GAP | Completude | Observações | 
 |---|---|---| 
 |Reunião Diária|Completamente Definido (CD)|Foi estabelecido que a reunião diária encontra-se como (CD) mas ela na verdade encontra-se como Parcialmente Definida (PD), pois não há definições de locais, horários da reunião **periódica**| 
-|Papéis|Não definido (ND) e não implementado (NI)|---| 
-|Fazer GQM|ND|Esse GAP compreende um conjunto de GAPs do processo de medição e análise| 
-|Integração Contínua (api)|ND|---|
-|Padronização de código|Não documentada (ND) e Implementada em grande parte(IG)|É difícil encontrar uma área do processo para alocar essa tarefa|
-|Pareamento|Não definido|Não definido (ND) e implementado em grande parte (IG)|Apesar do pareamento estar sendo realizado não está definido no processo que esta técnica deve ser utilizada|
+|Papéis|Não definido (ND)|---| 
+|Fazer GQM|Não definido (ND)|Esse GAP compreende um conjunto de GAPs do processo de medição e análise| 
+|Integração Contínua (api)|Não definido (ND)|---|
+|Padronização de código|Não documentada (ND)|É difícil encontrar uma área do processo para alocar essa tarefa|
+|Pareamento|Não definido (ND)|Apesar do pareamento estar sendo realizado não está definido no processo que esta técnica deve ser utilizada|
 
 ## 3. Proposta de Melhoria
 
