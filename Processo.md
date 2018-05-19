@@ -382,7 +382,7 @@ contrário, volta-se para a etapa de elicitação.
   * **Hipotése de Baseline** - O que se conhecer sobre as métricas identificadas? Quais as expectativas de resultados? 
   * **Impactos nas hipotéses de baseline** - Como os fatores de variancia influenciam nas medições atuais? Que tipo de dependência entre métricas e fatores são assumidos?
 
-### 3.1.6. Identificar métricas
+### 3.1.7. Identificar métricas
 
 * **Descrição** Associar um conjunto de dados a cada questão de forma a respondê-la quantitativamente
 * **Responsável** Equipe de processo
@@ -390,7 +390,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** Métricas definidas
 * **Tarefas** Documentar as métricas no documento GQM
 
-### 3.1.7. Validar objetivos, questões e métricas
+### 3.1.8. Validar objetivos, questões e métricas
 
 * **Descrição** Verificar a consistência e completude das métricas em relação ao objeto que desejamos medir
 * **Responsável** Equipe de processo
@@ -398,7 +398,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** N/A
 * **Tarefas** Verificar a consistência e completude das métricas, questões e objetivos.
 
-### 3.1.8 Definir rastreabilidade
+### 3.1.9. Definir rastreabilidade
 
 * **Descrição** Após as métricas, questões e objetivos estiverem validados, definir a rastreabilidade das mesmas.
 * **Responsável** Equipe de processo
@@ -406,7 +406,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** Diagrama de rastreabilidade
 * **Tarefas** Inserir o diagrama no documento GQM
 
-### 3.1.8 Criar template de coleta
+### 3.1.10. Criar template de coleta
 
 * **Descrição** Criar um template para começar a coleta de métricas.
 * **Responsável** Equipe de processo
@@ -414,7 +414,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** Template de coleta
 * **Tarefas** Criar um template de coleta de dados
 
-### 3.1.9 Coleta de dados
+### 3.1.11. Coleta de dados
 
 * **Descrição** Executar o plano de medição, realizando as medições definidas e armazenando os resultados
 * **Responsável** Equipe de processo e Equipe de Desenvolvimento
@@ -422,7 +422,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** Métricas de processo, produto e equipe coletados
 * **Tarefas** Documentar os dados coletados, utilizando um template de coleta para padronização.
 
-### 3.1.10 Análise de dados
+### 3.1.12 Análise de dados
 
 * **Descrição** Envolvidos analisam e interpretam as medições
 * **Responsável** Equipe de processo e Equipe de GQA
@@ -430,7 +430,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** Relatório de Feedbacks
 * **Tarefas** Analisar e interpretar os dados e gerar o relatório de feedback.
 
-### 3.1.11 Comunicar resultados
+### 3.1.13 Comunicar resultados
 
 * **Descrição** Comunicar aos envolvidos os resultados da métricas coletadas no relatório para que se possa identificar melhorias e implementa-las
 * **Responsável** Equipe de processo
@@ -438,7 +438,7 @@ contrário, volta-se para a etapa de elicitação.
 * **Produto Gerado** N/A
 * **Tarefas** Mostrar relatório de feedbacks aos envolvidos
 
-### 3.1.12 Identificar melhorias
+### 3.1.14 Identificar melhorias
 
 * **Descrição** O relatório deve conter todas as medições coletadas, interpretações, conclusões e Ações a serem tomadas a partir dos resultados.
 * **Responsável** Equipe de processo
