@@ -2,10 +2,10 @@
 
 A documentação abaixo segue o seguinte modelo de acordo com o processo.
 
-* x. **Nome da área de medição** (processo ou equipe ou produto)
-* x.y. **Nível conceitual** (Goal - Objetivos)
-* x.y.z **Nível operacional** (Question - Perguntas - Abstraction Sheet)
-* x.y.z **Nível quantitativo** (Metric - Métricas e Rastreabilidade)
+* **x. Nome da área de medição** (processo ou equipe ou produto)
+* **x.y Nível conceitual** (Goal - Objetivos)
+* **x.y Nível operacional** (Question - Perguntas - Abstraction Sheet)
+* **x.y Nível quantitativo** (Metric - Métricas e Rastreabilidade)
 
 As coletas serão feitas utilizando o [template de coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint) realizada de acordo com o especificado no [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 
@@ -13,47 +13,20 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 1.1 Nível conceitual: Objetivos estratégicos
 
-<table>
-  <thead>
-    <tr>
-      <th colspan="2">O1: Garantir que o processo seja adequado ao contexto da equipe</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Objetivo</b></td>
-      <td>Processo</td>
-    </tr>
-    <tr>
-      <td><b>Propósito</b></td>
-      <td>Garantir adequação do processo</td>
-    </tr>
-    <tr>
-      <td><b>Foco de qualidade</b></td>
-      <td>Melhoria de processo</td>
-    </tr>
-    <tr>
-      <td><b>Ponto de vista</b></td>
-      <td>Da equipe de processo e desenvolvimento</td>
-    </tr>
-    <tr>
-      <td><b>Contexto</b></td>
-      <td><b>UnBFeelings</b></td>
-    </tr>
-  </tbody>
-</table>
-
-### 1.1. Garantir que o processo seja adequado ao contexto da equipe
-
 ![](https://i.imgur.com/wln1mls.png)
 
-![GQM Processo](images/GQM_Processo.png)
+### 1.2 Nível operacional: Questões
 
-[GQM Processo](images/GQM_Processo.png)
+|Tópico|Descrição|
+|------|---------|
+|Foco na qualidade|São as questões focadas na qualidade|
+|Fontes de variação|É o que pode variar no decorrer da coleta das métricas para responder às questões|
+|Hipótese de Baseline|Como a equipe no momento responderia essas questões|
+|Impactos nas hipóteses de Baseline|São os impactos que as fontes de variação causam nas hipóteses de baseline.|
 
-#### 1.1.1 Abstraction sheet
-
-* **Foco na qualidade**: A equipe está aderindo ao processo?
+* **Foco na qualidade**:
+  - A equipe está aderindo ao processo?
+  - A equipe está executando as atividades propostas?
 * **Fontes de variação**:
   - Disposição da equipe
   - Tempo para realizar as atividade
@@ -64,26 +37,62 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   - Caso a equipe esteja disposta a aderir ao novo processo melhorado, o projeto terá uma melhoria, caso contrario o projeto ficara estagnado.
   - Caso a equipe tenha tempo ele conseguirar realizar todas as atividades definidas, caso contrario, tende a piorar
 
-#### 1.1.2 Métricas
+### 1.3 Nível quantitativo: Métricas e Rastreabilidade
 
-* **Percentual de aderência ao processo**:
+![GQM Processo](images/GQM_Processo.png)
 
-  * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
-  * **Descrição**: Razão entre a quantidade de atividades planejadas e atividades realizadas numa sprint.
-  * **Fórmula**: **PAP = (QAR/QAP) * 100**, onde **QAP** é a quantidade de atividades planejadas para a sprint e 
-  **QAR** é a quantidade de atividades realizadas na sprint.
-  * **Escala**: Racional.
-  * **Coleta**: Responsável: Equipe de medição
-  * **Procedimento**: Deve se observar quais são as atividades do processo que são realizadas a cada sprint e 
-  verificar quais delas foram de fato realizadas.
-  * **Análise**:
-    - Ótimo: 100%
-    - Bom: 70% ~ 99%
-    - Regular: 50% ~ 69%
-    - Ruim: 0% ~ 49%
-  * **Providência**: Deve-se investigar a razão da não realização das atividades, e de acordo com o resultado 
+[GQM Processo](images/GQM_Processo.png)
+
+* **Q1: A equipe está aderindo ao processo?**:
+
+<table align="center">
+  <tr>
+    <th colspan="2">Percentual de aderência ao processo</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Garantir que o processo seja adequado ao contexto da equipe.</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Razão entre a quantidade de atividades planejadas e atividades realizadas numa sprint.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>**PAP = (QAR/QAP) * 100**, onde **QAP** é a quantidade de atividades planejadas para a sprint e 
+  **QAR** é a quantidade de atividades realizadas na sprint.</td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Deve se observar quais são as atividades do processo que são realizadas a cada sprint e 
+  verificar quais delas foram de fato realizadas.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Ótimo: 100%</li>
+        <li>Bom: 70% ~ 99%</li>
+        <li>Regular: 50% ~ 69%</li>
+        <li>Ruim: 0% ~ 49%</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Deve-se investigar a razão da não realização das atividades, e de acordo com o resultado 
   auxilar a equipe de desenvolvimento encontrar os gargalos e/ou melhorar o processo para melhor se adequar ao 
-  contexto da equipe.
+  contexto da equipe.</td>
+  </tr>
+</table>
 
 #### 1.1.1.2 Questão 2 - A equipe está executando as atividades propostas?
 ##### 1.1.1.2.1 Percentual de artefatos planejados concluídos por sprint
