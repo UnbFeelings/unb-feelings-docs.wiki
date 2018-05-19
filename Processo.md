@@ -377,10 +377,10 @@ contrário, volta-se para a etapa de elicitação.
 * **Participantes** Equipe de processo
 * **Produto Gerado** Abstraction Sheets
 * **Tarefas**:
-  * **Foco de qualidade** - Quais as métricas possíveis para medir o objeto de um objetivo de acordo com a equipe de projeto?.
-  * **Fatores de variança** - Quais fatores (ambientais) os membros da equipe de projeto esperam influenciar nas métricas
-  * **Hipotése de Baseline** - O que se conhecer sobre as métricas identificadas? Quais as expectativas de resultados? 
-  * **Impactos nas hipotéses de baseline** - Como os fatores de variancia influenciam nas medições atuais? Que tipo de dependência entre métricas e fatores são assumidos?
+  * **Foco de qualidade** - São as questões focadas na qualidade
+  * **Fatores de variança** - É o que pode variar no decorrer da coleta das métricas para responder às questões
+  * **Hipotése de Baseline** - Como a equipe no momento responderia essas questões
+  * **Impactos nas hipotéses de baseline** - São os impactos que as fontes de variação causam nas hipóteses de baseline.
 
 ### 3.1.7. Identificar métricas
 
