@@ -316,68 +316,69 @@ contrário, volta-se para a etapa de elicitação.
 
 ## 3.1. Atividades do subprocesso de medição e análise
 
-### 3.1.1. Planejar medições
+### 3.1.1. Elaboração do contexto
 
-* **Descrição** Planeja-se nessa etapa o que será medido e porque.
+* **Descrição** Identificar o contexto na qual o GQM será aplicado.
 * **Responsável** Equipe de processo.
 * **Participantes** Equipe de processo.
 * **Produto Gerado** Plano de medição.
-* **Próxima Atividade** Definir medições
+* **Próxima Atividade** Definir áreas de melhoria
 * **Tarefas**
-  * Análise do que será medido
-  * Planejar coletas
+  * Identificar o contexto na qual o GQM será aplicado
+  * Documentar no plano de medição
 
-### 3.1.2. Atividade Definir medições
+### 3.1.2. Definição da área de melhoria.
 
-*  **Descrição** É definido como serão feitas as medições planejadas anteriormente.
+*  **Descrição** Selecionar melhorias de produto ou processo ou equipe desejada
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo
 * **Produto Gerado** Plano de medição refinado
 * **Próxima Atividade** Coletar métricas do processo
 * **Tarefas**
-  * Seleção das métricas
-  * Seleção de técnicas de coleta
+  * Selecionar a melhoria que irá realizar (produto, processo, equipe) ou uma combinação deles
 
-### 3.1.3. Atividade Coletar métricas do processo
+### 3.1.3. Estabelecer e treinar time GQM
 
-* **Descrição** Nessa etapa são coletadas as métricas do processo, conforme foi definido anteriormente.
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
-* **Produto Gerado** Métricas do Processo
+* **Descrição** De acordo com a melhoria selecionada estabelecer e treinar a equipe que irá executar o GQM.
+* **Responsável** Alta gerência
+* **Participantes** Alta gerência
+* **Produto Gerado** Plano de medição refinado
 * **Tarefas**
-  * Seleção das métricas
-  * Seleção de técnicas de coleta
-  * Coleta de métricas
+  * Selecionar equipe de processo
+  * Treinar equipe de acordo com o processo.
 
-### 3.1.4. Atividade Coletar Métricas do Código
+### 3.1.4. Criar ou Rever plano de medição
 
-* **Descrição** ​Nessa etapa são coletadas as métricas referentes ao código,
-conforme foi definido anteriormente.
+* **Descrição** ​Nessa etapa é criado ou refinado o plano de medição.
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo
-* **Produto Gerado** Métricas de código
+* **Produto Gerado** Plano de medição
 * **Tarefas**
-  * Seleção das métricas
-  * Seleção de técnicas de coleta
-  * Coleta de métricas
+  * Criar uma leve introdução do plano
+  * Descrição organizacional
+  * Definir papéis e responsabilidades no processo de Medição
+  * Especificações de medições do projeto de software (GQM)
+  * Planejamento das Coletas
 
-### 3.1.5. Atividade Analisar Métricas
+### 3.1.5. Estabelecer objetivos de medição
 
-* **Descrição** ​Utiliza-se os dados obtidos das coletas para se realizar a análise das
-métricas.
+* **Descrição** Elaborar definições claras e estruturadas para os objetivos de medição
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo
-* **Produto Gerado** Documentação da análise das métricas
-* **Tarefas** Documentar a análise das métricas
+* **Produto Gerado** Objetivos de medição
+* **Tarefas** Documentar os objetivos de medição no documento GQM
 
-### 3.1.6. Atividade Gerar Relatório
+### 3.1.6. Especificar Questões
 
-* **Descrição** ​​Gera-se um relatório especificando quais foram as métricas que
-apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado.
+* **Descrição** Identificar as questões relacionadas aos objetivos propostos
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo
-* **Produto Gerado** Relatório de desempenho
-* **Tarefas** Verificar quais análises então dentro e quais estão fora do esperado.
+* **Produto Gerado** Abstraction Sheets
+* **Tarefas**:
+  * **Foco de qualidade** - Quais as métricas possíveis para medir o objeto de um objetivo de acordo com a equipe de projeto?.
+  * **Fatores de variança** - Quais fatores (ambientais) os membros da equipe de projeto esperam influenciar nas métricas
+  * **Hipotése de Baseline** - O que se conhecer sobre as métricas identificadas? Quais as expectativas de resultados? 
+  * **Impactos nas hipotéses de baseline** - Como os fatores de variancia influenciam nas medições atuais? Que tipo de dependência entre métricas e fatores são assumidos?
 
 ### 3.1.6. Atividade Ação Referente à Valor de Métrica Insatisfatório
 
