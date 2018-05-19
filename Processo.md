@@ -320,7 +320,7 @@ contrário, volta-se para a etapa de elicitação.
 
 ### 3.1.1. Elaboração do contexto
 
-* **Descrição** Identificar o contexto na qual o GQM será aplicado.
+* **Descrição** Identificar e elaborar o contexto na qual o GQM será aplicado.
 * **Responsável** Equipe de processo.
 * **Participantes** Equipe de processo.
 * **Produto Gerado** Plano de medição.
