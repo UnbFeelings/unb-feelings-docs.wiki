@@ -3,9 +3,9 @@
 A documentação abaixo segue o seguinte modelo de acordo com o processo.
 
 * **x. Nome da área de medição** (processo ou equipe ou produto)
-* **x.y Nível conceitual** (Goal - Objetivos)
-* **x.y Nível operacional** (Question - Perguntas - Abstraction Sheet)
-* **x.y Nível quantitativo** (Metric - Métricas e Rastreabilidade)
+* **x.y Nível conceitual** (Objetivos)
+* **x.y Nível operacional** (Perguntas - Abstraction Sheet)
+* **x.y Nível quantitativo** (Métricas e Rastreabilidade)
 
 As coletas serão feitas utilizando o [template de coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint) realizada de acordo com o especificado no [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 
@@ -36,7 +36,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 [GQM Processo](images/GQM_Processo.png)
 
-* **Q1: A equipe está aderindo ao processo?**:
+#### Q1: A equipe está aderindo ao processo?
 
 <table>
   <tr>
@@ -87,7 +87,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
 </table>
 
-* **A equipe está executando as atividades propostas?**
+#### Q2: A equipe está executando as atividades propostas?
 
 <table>
   <tr>
