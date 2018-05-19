@@ -17,13 +17,6 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 1.2 Nível operacional: Questões
 
-|Tópico|Descrição|
-|------|---------|
-|Foco na qualidade|São as questões focadas na qualidade|
-|Fontes de variação|É o que pode variar no decorrer da coleta das métricas para responder às questões|
-|Hipótese de Baseline|Como a equipe no momento responderia essas questões|
-|Impactos nas hipóteses de Baseline|São os impactos que as fontes de variação causam nas hipóteses de baseline.|
-
 * **Foco na qualidade**:
   - A equipe está aderindo ao processo?
   - A equipe está executando as atividades propostas?
@@ -45,7 +38,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 * **Q1: A equipe está aderindo ao processo?**:
 
-<table align="center">
+<table>
   <tr>
     <th colspan="2">Percentual de aderência ao processo</th>
   </tr>
@@ -59,8 +52,8 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>**PAP = (QAR/QAP) * 100**, onde **QAP** é a quantidade de atividades planejadas para a sprint e 
-  **QAR** é a quantidade de atividades realizadas na sprint.</td>
+    <td>"PAP = (QAR/QAP) * 100", onde QAP é a quantidade de atividades planejadas para a sprint e 
+    QAR é a quantidade de atividades realizadas na sprint.</td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -94,60 +87,142 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
 </table>
 
-#### 1.1.1.2 Questão 2 - A equipe está executando as atividades propostas?
-##### 1.1.1.2.1 Percentual de artefatos planejados concluídos por sprint
-* **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
-* **Descrição**: Calcula a razão entre artefatos planejados e artefados concluídos. 
-* **Fórmula**: **PAPCS = (QAC/QAP) * 100**, onde **QAP** é a quantidade de artefatos planejados para a sprint e **QAC** é a quantidade de artefatos concluídos na sprint.
-* **Escala**: Racional
-* **Coleta**: Responsável: Equipe de medição
-* **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se averiguar os artefatos entregues.
-* **Análise**:
+* **A equipe está executando as atividades propostas?**
 
-|  INDICADOR   | PAPCS |
-|----------|:------:|
-| ÓTIMO    |   100%   |
-| BOM      |   70% ~ 99%   |
-| RAZOÁVEL |   50% ~ 69%   |
-| RUIM     |   0% ~ 49%  |
+<table>
+  <tr>
+    <th colspan="2">Percentual de artefatos planejados concluídos por sprint</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Garantir que o processo seja adequado ao contexto da equipe.</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Calcula a razão entre artefatos planejados e artefados concluídos. </td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>"PAPCS = (QAC/QAP) * 100", onde QAP é a quantidade de artefatos planejados para a sprint e QAC é a quantidade de artefatos concluídos na sprint.</td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Durante a reunião de Revisão de Sprint, deve-se averiguar os artefatos entregues.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Ótimo: 100%</li>
+        <li>Bom: 70% ~ 99%</li>
+        <li>Regular: 50% ~ 69%</li>
+        <li>Ruim: 0% ~ 49%</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Avaliar quais são os artefatos não foram concluídos e trata-los como dívida técnica para a próxima sprint</td>
+  </tr>
+</table>
 
-* **Providência**: Avaliar quais são os artefatos não foram concluídos e trata-los como dívida técnica para a próxima _sprint_.
+<table>
+  <tr>
+    <th colspan="2">Percentual de métricas coletadas</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Garantir que o processo seja adequado ao contexto da equipe.</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Calcula a razão entre métricas planejadas e métricas coletadas.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>"PMS = (QMC/QMP) * 100", onde QMP é a quantidade de métricas planejadas para a sprint e QMC é a quantidade de métricas coletadas na sprint.</td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de Medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas foram devidamente coletadas.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Ótimo: 100%</li>
+        <li>Bom: 70% ~ 99%</li>
+        <li>Regular: 50% ~ 69%</li>
+        <li>Ruim: 0% ~ 49%</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Avaliar quais métricas não foram coletadas e coletá-las assim que possível.</td>
+  </tr>
+</table>
 
-##### 1.1.1.2.2 Percentual de métricas coletadas
-* **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
-* **Descrição**: Calcula a razão entre métricas planejadas e métricas coletadas.
-* **Fórmula**: **PMS = (QMC/QMP) * 100**, onde **QMP** é a quantidade de métricas planejadas para a sprint e **QMC** é a quantidade de métricas coletadas na sprint.
-* **Escala**: Racional
-* **Coleta**: Responsável: Equipe de Medição
-* **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas foram devidamente coletadas.
-* **Análise**: 
-
-|  INDICADOR |      PMS     |
-|------------|:------------:|
-| ÓTIMO      |     100%     |
-| BOM        |   70% ~ 99%  |
-| RAZOÁVEL   |   50% ~ 69%  |
-| RUIM       |   0% ~ 49%   |
-
-* **Providência**: Avaliar quais métricas não foram coletadas e coletá-las assim que possível.
-
-##### 1.1.1.2.3 Percentual de melhoria de métricas
-* **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
-* **Descrição**: Calcula a razão entre métricas que evoluíram para um nível melhor (ou que se mantiveram em níveis aceitáveis) e as métricas totais. 
-* **Fórmula**: **PMM = (QME/QTM) * 100**, onde **QME** é a quantidade de métricas que evoluíram e **QTM** é a quantidade total de métricas.
-* **Escala**: Racional
-* **Coleta**: Responsável: Equipe de Medição
-* **Procedimento**: Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas evoluíram ou se mantiveram em niveis aceitaveis. 
-* **Análise**: 
-
-|  INDICADOR |      PMS     |
-|------------|:------------:|
-| ÓTIMO      |   90% ~ 100% |
-| BOM        |   70% ~ 89%  |
-| RAZOÁVEL   |   50% ~ 69%  |
-| RUIM       |   0% ~ 49%   |
-
-* **Providência**: Deve-se verificar quais métricas não evoluíram, e entender o porquê, para que se possa tomar providências que visem melhorar os indicadoes e, consequentemente, a qualidade do projeto.
+<table>
+  <tr>
+    <th colspan="2">Percentual de melhoria de métricas</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Garantir que o processo seja adequado ao contexto da equipe.</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Calcula a razão entre métricas que evoluíram para um nível melhor (ou que se mantiveram em níveis aceitáveis) e as métricas totais.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>"PMM = (QME/QTM) * 100", onde QME é a quantidade de métricas que evoluíram e QTM é a quantidade total de métricas.</td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de Medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas evoluíram ou se mantiveram em niveis aceitaveis.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Ótimo: 90% ~ 100%</li>
+        <li>Bom: 70% ~ 89%</li>
+        <li>Regular: 50% ~ 69%</li>
+        <li>Ruim: 0% ~ 49%</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Deve-se verificar quais métricas não evoluíram, e entender o porquê, para que se possa tomar providências que visem melhorar os indicadoes e, consequentemente, a qualidade do projeto.</td>
+  </tr>
+</table>
 
 ## 1.2 GQM do Produto
 
