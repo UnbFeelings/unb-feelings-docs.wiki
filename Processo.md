@@ -380,21 +380,69 @@ contrário, volta-se para a etapa de elicitação.
   * **Hipotése de Baseline** - O que se conhecer sobre as métricas identificadas? Quais as expectativas de resultados? 
   * **Impactos nas hipotéses de baseline** - Como os fatores de variancia influenciam nas medições atuais? Que tipo de dependência entre métricas e fatores são assumidos?
 
-### 3.1.6. Atividade Ação Referente à Valor de Métrica Insatisfatório
+### 3.1.6. Identificar métricas
 
-* **Descrição** Nessa fase são realizadas as ações que serão tomadas caso exista alguma métrica que esteja abaixo do valor satisfatório.
-* **Responsável** Equipe de qualidade
-* **Participantes** Equipe de processo e Equipe de qualidade
-* **Produto Gerado** Melhoria da qualidade do processo ou do produto
-* **Tarefas** Definir medidas de melhoria
+* **Descrição** Associar um conjunto de dados a cada questão de forma a respondê-la quantitativamente
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
+* **Produto Gerado** Métricas definidas
+* **Tarefas** Documentar as métricas no documento GQM
 
-### 3.1.7. Atividade Relatório Final de Medição
+### 3.1.7. Validar objetivos, questões e métricas
 
-* **Descrição** Nesta fase é realizado um documento final dizendo qual o estado atual do projeto em relação as suas métricas
+* **Descrição** Verificar a consistência e completude das métricas em relação ao objeto que desejamos medir
 * **Responsável** Equipe de processo
 * **Participantes** Equipe de processo e Equipe de qualidade
-* **Produto Gerado** Relatório final
-* **Tarefas** Escrever o relatório
+* **Produto Gerado** N/A
+* **Tarefas** Verificar a consistência e completude das métricas, questões e objetivos.
+
+### 3.1.8 Definir rastreabilidade
+
+* **Descrição** Após as métricas, questões e objetivos estiverem validados, definir a rastreabilidade das mesmas.
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
+* **Produto Gerado** Diagrama de rastreabilidade
+* **Tarefas** Inserir o diagrama no documento GQM
+
+### 3.1.8 Criar template de coleta
+
+* **Descrição** Criar um template para começar a coleta de métricas.
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
+* **Produto Gerado** Template de coleta
+* **Tarefas** Criar um template de coleta de dados
+
+### 3.1.9 Coleta de dados
+
+* **Descrição** Executar o plano de medição, realizando as medições definidas e armazenando os resultados
+* **Responsável** Equipe de processo e Equipe de Desenvolvimento
+* **Participantes** Equipe de processo e Equipe de Desenvolvimento
+* **Produto Gerado** Métricas de processo, produto e equipe coletados
+* **Tarefas** Documentar os dados coletados, utilizando um template de coleta para padronização.
+
+### 3.1.10 Análise de dados
+
+* **Descrição** Envolvidos analisam e interpretam as medições
+* **Responsável** Equipe de processo e Equipe de GQA
+* **Participantes** Equipe de processo e Equipe de GQA
+* **Produto Gerado** Relatório de Feedbacks
+* **Tarefas** Analisar e interpretar os dados e gerar o relatório de feedback.
+
+### 3.1.11 Comunicar resultados
+
+* **Descrição** Comunicar aos envolvidos os resultados da métricas coletadas no relatório para que se possa identificar melhorias e implementa-las
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo e Equipe de GQA e Equipe de Desenvolvimento
+* **Produto Gerado** N/A
+* **Tarefas** Mostrar relatório de feedbacks aos envolvidos
+
+### 3.1.12 Identificar melhorias
+
+* **Descrição** O relatório deve conter todas as medições coletadas, interpretações, conclusões e Ações a serem tomadas a partir dos resultados.
+* **Responsável** Equipe de processo
+* **Participantes** Equipe de processo
+* **Produto Gerado** Relatório de melhorias.
+* **Tarefas** Gerar o relatório de melhorias
 
 # 4 Inspirações para o processo
 
@@ -402,6 +450,7 @@ Apesar do processo ter sido criado para atender às necessidades da empresa, mui
 
 * Scrum;
 * SAFe;
+* XP
 
 ### 4.1. Scrum
 
@@ -410,3 +459,7 @@ Do Scrum retirou-se praticamente todos os conceitos utilizados na sprint, sendo 
 ### 4.2. SAFe
 
 Retiramos a característica cíclica do SAFe para o projeto. Utilizamos o conceito de ciclos, assim como no processo original se utiliza o conceito de interações. Dessa maneira, planejamos o Product Backlog ao começo de cada ciclo, de maneira que sabe-se o que deve ser entregue ao final.
+
+### 4.3 XP
+
+...
