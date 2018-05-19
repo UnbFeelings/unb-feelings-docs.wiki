@@ -1,5 +1,4 @@
-
-# 1. GQM
+# GQM
 
 A documentação abaixo segue o seguinte modelo de acordo com o processo.
 
@@ -10,9 +9,9 @@ A documentação abaixo segue o seguinte modelo de acordo com o processo.
 
 As coletas serão feitas utilizando o [template de coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint) realizada de acordo com o especificado no [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 
-## 1.1 GQM do Processo
+## 1. GQM do Processo
 
-### 1.1.1 Garantir que o processo seja adequado ao contexto da equipe
+### 1.1. Garantir que o processo seja adequado ao contexto da equipe
 
 ![](https://i.imgur.com/wln1mls.png)
 
@@ -20,7 +19,20 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 [GQM Processo](images/GQM_Processo.png)
 
-#### Questão 1 - A equipe está aderindo ao processo?
+#### 1.1.1 Abstraction sheet
+
+* **Foco na qualidade**: A equipe está aderindo ao processo?
+* **Fontes de variação**:
+  - Disposição da equipe
+  - Tempo para realizar as atividade
+* **Hipótese de Baseline**:
+  - No momento a equipe está seguindo o processo inicial.
+  - Muitas atividades definidas no processo não estão sendo realizadas.
+* **Impactos nas hipóteses de Baseline**:
+  - Caso a equipe esteja disposta a aderir ao novo processo melhorado, o projeto terá uma melhoria, caso contrario o projeto ficara estagnado.
+  - Caso a equipe tenha tempo ele conseguirar realizar todas as atividades definidas, caso contrario, tende a piorar
+
+#### 1.1.2 Métricas
 
 * **Percentual de aderência ao processo**:
 
