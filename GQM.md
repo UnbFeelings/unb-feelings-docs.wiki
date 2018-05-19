@@ -1,6 +1,15 @@
 
 # 1. GQM
 
+A documentação abaixo segue o seguinte modelo de acordo com o processo.
+
+* Nome da área de medição (processo ou equipe ou produto)
+* Nível conceitual (Goal - Objetivos e Rastreabilidade)
+* Nível operacional (Question - Perguntas - Abstraction Sheet)
+* Nível quantitativo (Metric - Métricas)
+
+As coletas serão feitas utilizando o [template de coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint) realizada de acordo com o especificado no [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
+
 ## 1.1 GQM do Processo
 
 ### 1.1.1 Garantir que o processo seja adequado ao contexto da equipe
@@ -11,24 +20,50 @@
 
 [GQM Processo](images/GQM_Processo.png)
 
-#### 1.1.1.1 Questão 1 - A equipe está aderindo ao processo?
-##### 1.1.1.1.1 Percentual de aderência ao processo
-* **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
-* **Descrição**: Razão entre a quantidade de atividades planejadas e atividades realizadas numa sprint.
-* **Fórmula**: **PAP = (QAR/QAP) * 100**, onde **QAP** é a quantidade de atividades planejadas para a sprint e **QAR** é a quantidade de atividades realizadas na sprint.
-* **Escala**: Racional.
-* **Coleta**: Responsável: Equipe de medição
-* **Procedimento**: Deve se observar quais são as atividades do processo que são realizadas a cada sprint e verificar quais delas foram de fato realizadas.
-* **Análise**: 
+#### Questão 1 - A equipe está aderindo ao processo?
 
-|  INDICADOR   | PAP |
-|----------|:------:|
-| ÓTIMO    |   100%   |
-| BOM      |   70% ~ 99%   |
-| RAZOÁVEL |   50% ~ 69%   |
-| RUIM     |   0% ~ 49%  |
+* **Percentual de aderência ao processo**:
 
-* **Providência**: Deve-se investigar a razão da não realização das atividades, e de acordo com o resultado auxilar a equipe de desenvolvimento encontrar os gargalos e/ou melhorar o processo para melhor se adequar ao contexto da equipe.
+  * **Objetivo de Medição**: Garantir que o processo seja adequado ao contexto da equipe.
+  * **Descrição**: Razão entre a quantidade de atividades planejadas e atividades realizadas numa sprint.
+  * **Fórmula**: **PAP = (QAR/QAP) * 100**, onde **QAP** é a quantidade de atividades planejadas para a sprint e 
+  **QAR** é a quantidade de atividades realizadas na sprint.
+  * **Escala**: Racional.
+  * **Coleta**: Responsável: Equipe de medição
+  * **Procedimento**: Deve se observar quais são as atividades do processo que são realizadas a cada sprint e 
+  verificar quais delas foram de fato realizadas.
+  * **Análise**: 
+
+<table align="center">
+  <thead>
+    <tr>
+      <th>Indicador</th>
+      <th>%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ótimo</td>
+      <td>100%</td>
+    </tr>
+    <tr>
+      <td>Bom</td>
+      <td>70% ~ 99%</td>
+    </tr>
+    <tr>
+      <td>Razoável</td>
+      <td>50% ~ 69%</td>
+    </tr>
+    <tr>
+      <td>Ruim</td>
+      <td>0% ~ 49%</td>
+    </tr>
+  </tbody>
+</table>
+
+  * **Providência**: Deve-se investigar a razão da não realização das atividades, e de acordo com o resultado 
+  auxilar a equipe de desenvolvimento encontrar os gargalos e/ou melhorar o processo para melhor se adequar ao 
+  contexto da equipe.
 
 #### 1.1.1.2 Questão 2 - A equipe está executando as atividades propostas?
 ##### 1.1.1.2.1 Percentual de artefatos planejados concluídos por sprint
