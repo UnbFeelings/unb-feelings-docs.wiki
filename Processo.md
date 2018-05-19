@@ -312,7 +312,7 @@ contrário, volta-se para a etapa de elicitação.
 
 # 3. Processo de Medição e Análise
 
-![gqm](https://user-images.githubusercontent.com/14116020/40273183-0e177970-5b92-11e8-8efd-4e5282aafc52.png)
+![gqm](https://user-images.githubusercontent.com/14116020/40273499-59d58f82-5b97-11e8-8efa-19b8c91ce0e5.png)
 
 ## 3.1. Atividades do subprocesso de medição e análise
 
