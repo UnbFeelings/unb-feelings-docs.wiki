@@ -2,14 +2,46 @@
 
 A documentação abaixo segue o seguinte modelo de acordo com o processo.
 
-* Nome da área de medição (processo ou equipe ou produto)
-* Nível conceitual (Goal - Objetivos e Rastreabilidade)
-* Nível operacional (Question - Perguntas - Abstraction Sheet)
-* Nível quantitativo (Metric - Métricas)
+* x. **Nome da área de medição** (processo ou equipe ou produto)
+* x.y. **Nível conceitual** (Goal - Objetivos)
+* x.y.z **Nível operacional** (Question - Perguntas - Abstraction Sheet)
+* x.y.z **Nível quantitativo** (Metric - Métricas e Rastreabilidade)
 
 As coletas serão feitas utilizando o [template de coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint) realizada de acordo com o especificado no [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 
 ## 1. GQM do Processo
+
+### 1.1 Nível conceitual: Objetivos estratégicos
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2">O1: Garantir que o processo seja adequado ao contexto da equipe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Objetivo</b></td>
+      <td>Processo</td>
+    </tr>
+    <tr>
+      <td><b>Propósito</b></td>
+      <td>Garantir adequação do processo</td>
+    </tr>
+    <tr>
+      <td><b>Foco de qualidade</b></td>
+      <td>Melhoria de processo</td>
+    </tr>
+    <tr>
+      <td><b>Ponto de vista</b></td>
+      <td>Da equipe de processo e desenvolvimento</td>
+    </tr>
+    <tr>
+      <td><b>Contexto</b></td>
+      <td><b>UnBFeelings</b></td>
+    </tr>
+  </tbody>
+</table>
 
 ### 1.1. Garantir que o processo seja adequado ao contexto da equipe
 
