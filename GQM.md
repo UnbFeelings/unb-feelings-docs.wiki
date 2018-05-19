@@ -32,35 +32,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   * **Coleta**: Responsável: Equipe de medição
   * **Procedimento**: Deve se observar quais são as atividades do processo que são realizadas a cada sprint e 
   verificar quais delas foram de fato realizadas.
-  * **Análise**: 
-
-<table align="center">
-  <thead>
-    <tr>
-      <th>Indicador</th>
-      <th>%</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Ótimo</td>
-      <td>100%</td>
-    </tr>
-    <tr>
-      <td>Bom</td>
-      <td>70% ~ 99%</td>
-    </tr>
-    <tr>
-      <td>Razoável</td>
-      <td>50% ~ 69%</td>
-    </tr>
-    <tr>
-      <td>Ruim</td>
-      <td>0% ~ 49%</td>
-    </tr>
-  </tbody>
-</table>
-
+  * **Análise**:
+    - Ótimo: 100%
+    - Bom: 70% ~ 99%
+    - Regular: 50% ~ 69%
+    - Ruim: 0% ~ 49%
   * **Providência**: Deve-se investigar a razão da não realização das atividades, e de acordo com o resultado 
   auxilar a equipe de desenvolvimento encontrar os gargalos e/ou melhorar o processo para melhor se adequar ao 
   contexto da equipe.
