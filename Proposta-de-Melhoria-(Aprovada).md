@@ -91,7 +91,7 @@ Outra prática recomendada pelo _XP_, é a programação em pares. Esta prática
 
 Durante a análise entre o processo ideal e o processo atual foi identificado que esta técnica não está descrita no processo mas está Implementada em grande parte. Para que fique claro que a técnica deve ser utilizada durante o desenvolvimento recomenda-se a criação de uma política de desenvolvimento contendo as diretrizes básicas para desenvolvimento, sendo uma delas possíveis técnicas a serem utilizadas, como o pareamento, e que esta política esteja associada com as atividade de **Desenvolver** e **Testar** que fazem parte do processo de desenvolvimento.
 
-Recomenda-se ainda que seja estipulado um mínimo de pareamentos a ser realizado durante a sprint para que se garanta a utilização da técnica, e quando possível realizar o planejamento dos pareamentos ao iniciar a sprint.
+Deve ainda ser estipulado um mínimo de pareamentos a ser realizado durante a sprint para que se garanta a utilização da técnica, e o planejamento dos pareamentos deve ser realizado durante o planejamento da sprint sprint. No decorrer da sprint os pareamentos podem ser remanejados ou replanejados para melhor atender a necessidade da equipe. Vale ressaltar também que é permitido realizar o pareamento com outras pessoas fora do pareamento planejado.
 
 Já para que seja evidenciado a utilização do pareamento os _commits_ que foram realizados em pares devem fazer o uso do recurso [Co-authored-by](https://help.github.com/articles/creating-a-commit-with-multiple-authors/) para registrar os desenvolvedores envolvidos.
 
