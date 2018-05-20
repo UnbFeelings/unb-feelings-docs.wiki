@@ -64,7 +64,7 @@ O planejamento das coletas define o momento dentro do [processo][processo] no qu
 | Conjunto de Métricas | Frequência | Ponto do processo onde a coleta é realizada |Quem irá coletar|Ferramenta|
 |:--:|:--:|:--:|:--:|:--:|
 |[Métricas Relacionadas ao Processo][GQM do Processo]| Uma vez a cada sprint | [Revisão][Revisão] |Equipe de medição|Planilha|
-|[Métricas Relacionadas ao Produto][GQM do Produto]| Uma vez a cada sprint, com exceção da métrica [Percentual de critérios de aceitação concluídos por feature][Percentual de critérios de aceitação concluídos por feature], que é coletada ao fim de uma release | [Revisão][Revisão] |Equipe de medição|Ferramenta de análise estática|
+|[Métricas Relacionadas ao Produto][GQM do Produto]| Uma vez a cada sprint, com exceção da métrica [Percentual de critérios de aceitação concluídos por feature][Percentual de critérios de aceitação concluídos por feature], que é coletada ao fim de uma release | [Revisão][Revisão] |Equipe de medição|Ferramenta de análise estática e planilha|
 |[Métricas Relacionadas à Equipe][GQM da Equipe]| Uma vez a cada sprint | [Revisão][Revisão] |Equipe de medição|Planilha|
 
 [GQM do Processo]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#11-gqm-do-processo
