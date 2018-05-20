@@ -58,7 +58,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Processo](images/GQM_Processo.png)
 
-**A equipe está aderindo ao processo?**
+**1.3.1 Questão 01: A equipe está aderindo ao processo?**
 
 <table>
   <tr>
@@ -109,7 +109,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
 </table>
 
-**A equipe está executando as atividades propostas?**
+**1.3.2 Questão 02: A equipe está executando as atividades propostas?**
 
 <table>
   <tr>
@@ -334,11 +334,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 2.3 Nível quantitativo: Métricas e Rastreabilidade
 
-**2.3.1 Garantir que o software atende as necessidades do cliente**
+**2.3.1 Objetivo 01: Garantir que o software atende as necessidades do cliente**
 
 ![GQM Produto](images/GQM_Produto_p1.png)
 
-* **O produto atende os requisitos do cliente?**
+**2.3.1.1 Questão 01: O produto atende os requisitos do cliente?**
 
 <table>
   <tr>
@@ -430,11 +430,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
 </table>
 
-**2.3.2 Garantir a manutenibilidade**
+**2.3.2 Objetivo 02: Garantir a manutenibilidade**
 
 ![GQM Produto](images/GQM_Produto_p2-2.png)
 
-* **A manutenabilidade do produto está aceitavel?**
+**Questão 01 A manutenabilidade do produto está aceitavel?**
 
 <table>
   <tr>
@@ -739,7 +739,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Equipe](images/GQM_Equipe.jpg)
 
-**O desempenho da equipe está satisfatório?**
+**3.3.1 Questão 01: O desempenho da equipe está satisfatório?**
 
 <table>
   <tr>
