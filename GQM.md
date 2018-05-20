@@ -58,8 +58,6 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Processo](images/GQM_Processo.png)
 
-[GQM Processo](images/GQM_Processo.png)
-
 **Q1: A equipe está aderindo ao processo?**
 
 <table>
@@ -340,8 +338,6 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Produto](images/GQM_Produto_p1.png)
 
-[GQM Produto](images/GQM_Produto_p1.png)
-
 * **Q1: O produto atende os requisitos do cliente?**
 
 <table>
@@ -437,8 +433,6 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 **2.3.2 Garantir a manutenibilidade**
 
 ![GQM Produto](images/GQM_Produto_p2-2.png)
-
-[GQM Produto](images/GQM_Produto_p2-2.png)
 
 * **Q1: A manutenabilidade do produto está aceitavel?**
 
