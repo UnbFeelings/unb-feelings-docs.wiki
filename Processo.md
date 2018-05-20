@@ -318,11 +318,13 @@ contrário, volta-se para a etapa de elicitação.
 
 ## 3.1. Atividades do subprocesso de medição e análise
 
+No contexto atual a equipe de processo tb atual como equipe de medição.
+
 ### 3.1.1. Elaboração do contexto
 
 * **Descrição** Identificar e elaborar o contexto na qual o GQM será aplicado.
-* **Responsável** Equipe de processo.
-* **Participantes** Equipe de processo.
+* **Responsável** Equipe de medição.
+* **Participantes** Equipe de medição.
 * **Produto Gerado** Plano de medição.
 * **Próxima Atividade** Definir áreas de melhoria
 * **Tarefas**
@@ -332,8 +334,8 @@ contrário, volta-se para a etapa de elicitação.
 ### 3.1.2. Definição da área de melhoria.
 
 *  **Descrição** Selecionar melhorias de produto ou processo ou equipe desejada
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Plano de medição refinado
 * **Próxima Atividade** Coletar métricas do processo
 * **Tarefas**
@@ -342,8 +344,8 @@ contrário, volta-se para a etapa de elicitação.
 ### 3.1.3. Estabelecer e treinar time GQM
 
 * **Descrição** De acordo com a melhoria selecionada estabelecer e treinar a equipe que irá executar o GQM.
-* **Responsável** Alta gerência
-* **Participantes** Alta gerência
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Plano de medição refinado
 * **Tarefas**
   * Selecionar equipe de processo
@@ -352,8 +354,8 @@ contrário, volta-se para a etapa de elicitação.
 ### 3.1.4. Criar ou Rever plano de medição
 
 * **Descrição** ​Nessa etapa é criado ou refinado o plano de medição.
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Plano de medição
 * **Tarefas**
   * Criar uma leve introdução do plano
@@ -365,16 +367,16 @@ contrário, volta-se para a etapa de elicitação.
 ### 3.1.5. Estabelecer objetivos de medição
 
 * **Descrição** Elaborar definições claras e estruturadas para os objetivos de medição
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Objetivos de medição
 * **Tarefas** Documentar os objetivos de medição no documento GQM
 
 ### 3.1.6. Especificar Questões
 
 * **Descrição** Identificar as questões relacionadas aos objetivos propostos
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Abstraction Sheets
 * **Tarefas**:
   * **Foco de qualidade** - São as questões focadas na qualidade
@@ -385,15 +387,15 @@ contrário, volta-se para a etapa de elicitação.
 ### 3.1.7. Identificar métricas
 
 * **Descrição** Associar um conjunto de dados a cada questão de forma a respondê-la quantitativamente
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Métricas definidas
 * **Tarefas** Documentar as métricas no documento GQM
 
 ### 3.1.8. Validar objetivos, questões e métricas
 
 * **Descrição** Verificar a consistência e completude das métricas em relação ao objeto que desejamos medir
-* **Responsável** Equipe de processo
+* **Responsável** Equipe de medição
 * **Participantes** Equipe de processo e Equipe de qualidade
 * **Produto Gerado** N/A
 * **Tarefas** Verificar a consistência e completude das métricas, questões e objetivos.
@@ -401,48 +403,48 @@ contrário, volta-se para a etapa de elicitação.
 ### 3.1.9. Definir rastreabilidade
 
 * **Descrição** Após as métricas, questões e objetivos estiverem validados, definir a rastreabilidade das mesmas.
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Diagrama de rastreabilidade
 * **Tarefas** Inserir o diagrama no documento GQM
 
 ### 3.1.10. Criar template de coleta
 
 * **Descrição** Criar um template para começar a coleta de métricas.
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Template de coleta
 * **Tarefas** Criar um template de coleta de dados
 
 ### 3.1.11. Coleta de dados
 
 * **Descrição** Executar o plano de medição, realizando as medições definidas e armazenando os resultados
-* **Responsável** Equipe de processo e Equipe de Desenvolvimento
-* **Participantes** Equipe de processo e Equipe de Desenvolvimento
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Métricas de processo, produto e equipe coletados
 * **Tarefas** Documentar os dados coletados, utilizando um template de coleta para padronização.
 
 ### 3.1.12 Análise de dados
 
 * **Descrição** Envolvidos analisam e interpretam as medições
-* **Responsável** Equipe de processo e Equipe de GQA
-* **Participantes** Equipe de processo e Equipe de GQA
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Relatório de Feedbacks
 * **Tarefas** Analisar e interpretar os dados e gerar o relatório de feedback.
 
 ### 3.1.13 Comunicar resultados
 
 * **Descrição** Comunicar aos envolvidos os resultados da métricas coletadas no relatório para que se possa identificar melhorias e implementa-las
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo e Equipe de GQA e Equipe de Desenvolvimento
+* **Responsável** Equipe de medição
+* **Participantes** Todas as equipes
 * **Produto Gerado** N/A
 * **Tarefas** Mostrar relatório de feedbacks aos envolvidos
 
 ### 3.1.14 Identificar melhorias
 
 * **Descrição** O relatório deve conter todas as medições coletadas, interpretações, conclusões e Ações a serem tomadas a partir dos resultados.
-* **Responsável** Equipe de processo
-* **Participantes** Equipe de processo
+* **Responsável** Equipe de medição
+* **Participantes** Equipe de medição
 * **Produto Gerado** Relatório de melhorias.
 * **Tarefas** Gerar o relatório de melhorias
 
