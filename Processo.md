@@ -247,7 +247,7 @@ Nesta etapa o time de desenvolvimento realiza as histórias contidas no backlog 
 sprint de acordo com o planejamento realizado na atividade de planejamento da sprint.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
-* **Produto Gerado** Não há.
+* **Produto Gerado** Incremento de software a ser integrado.
 * **Próxima Atividade** Revisar Sprint.
 * **Tarefas**
   * Analisar historia.
@@ -258,7 +258,7 @@ sprint de acordo com o planejamento realizado na atividade de planejamento da sp
 * **Descrição:** Realização de testes em paralelo, referentes ao código gerado no desenvolvimento.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
-* **Produto Gerado** Não há.
+* **Produto Gerado** Testes do código gerado.
 * **Próxima Atividade** Revisar Sprint.
 * **Tarefas**
   * Analisar critérios de aceitação.
