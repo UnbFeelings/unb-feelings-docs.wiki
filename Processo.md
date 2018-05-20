@@ -464,4 +464,4 @@ Retiramos a característica cíclica do SAFe para o projeto. Utilizamos o concei
 
 ### 4.3 XP
 
-...
+Do XP retirou-se algumas práticas como **pair programming**, **testes**, **integração continua**, entre outras.
