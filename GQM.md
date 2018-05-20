@@ -304,7 +304,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 2.2 Nível operacional: Abstraction Sheet
 
-**2.2.1 Garantir que o software atende as necessidades do cliente**
+**2.2.1 Objetivo 01: Garantir que o software atende as necessidades do cliente**
 
 * **Foco na qualidade**:
   - O produto atende os requisitos do cliente?
@@ -318,7 +318,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   - Caso a satisfação do cliente esteja alta, quer dizer que o produto está ficando de acordo com o que ele quer, caso contrário o produto está ruim.
   - Caso os requisitos estejam bem estabelecidos, o produto saída da maneira que o cliente quer, caso contrario o software não condiz com as necessidades do cliente.
 
-**2.2.2 Garantir a manutenibilidade**
+**2.2.2 Objetivo 02: Garantir a manutenibilidade**
 
 * **Foco na qualidade**:
   - A manutenabilidade do produto está aceitavel?
@@ -434,7 +434,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Produto](images/GQM_Produto_p2-2.png)
 
-**Questão 01 A manutenabilidade do produto está aceitavel?**
+**2.3.2.1 Questão 01 A manutenabilidade do produto está aceitavel?**
 
 <table>
   <tr>
