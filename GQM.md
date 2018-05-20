@@ -13,7 +13,31 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 1.1 Nível conceitual: Objetivos estratégicos
 
-![](https://i.imgur.com/wln1mls.png)
+<table>
+  <tr>
+    <td colspan="2"><b>O1: Garantir que o processo seja adequado ao contexto da equipe</b></td>
+  </tr>
+  <tr>
+    <td>Objeto</td>
+    <td>Processo</td>
+  </tr>
+  <tr>
+    <td>Propósito</td>
+    <td>Garantir adequação a equipe</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Melhoria de processo</td>
+  </tr>
+  <tr>
+    <td>Ponto de vista</td>
+    <td>Da equipe de processo e gerência.</td>
+  </tr>
+  <tr>
+    <td>Contexto</td>
+    <td>UnBFeelings</td>
+  </tr>
+</table>
 
 ### 1.2 Nível operacional: Abstraction Sheet
 
