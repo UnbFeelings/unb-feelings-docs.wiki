@@ -1,5 +1,3 @@
-# GQM
-
 A documentação abaixo segue o seguinte modelo de acordo com o processo.
 
 * **x. Nome da área de medição** (processo ou equipe ou produto)
