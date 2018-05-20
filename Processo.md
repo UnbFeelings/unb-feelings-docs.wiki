@@ -68,54 +68,6 @@ satisfazendo as necessidades do cliente.
 ![Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/MY3P5gI.png)
 [Imagem 2- Processo do ciclo de desenvolvimento](https://i.imgur.com/MY3P5gI.png)
 
-
-## 2.0.1. Papéis
-
-### 2.0.1.1. Product Owner
-
-É o membro do time que define as histórias e as Prioriza, tem a responsabilidade de manter a integridade conceitual das novas features e melhorias,
-ele também é responsável pela priorização das histórias a serem implementadas
-
-**Atividades do PO**:
-
-* Apresentar a visão do produto
-
-* Participar da fase de requisitos da release
-
-
-### 2.0.1.2. Scrum Master
-
-O Scrum Master procura assegurar que a equipe respeite e siga os valores e as práticas do Scrum, também atua como
-facilitador do Daily Meeting, e tenta assegurar o planejamento da Sprint nos limites de entrega da equipe de desenvolvimento.
-
-**Atividades do Scrum Master** :
-
-* Participar da fase de requisitos
-
-* Planejar release
-
-* Planejar Sprint
-
-### 2.0.1.3. Time de Desenvolvimento
-
-Equipe responsável pela implementação das features propostas para a construção do software.
-
-**Atividades do Time de Desenvolvimento** :
-
-* Participar da fase de Requisitos
-
-* Desenvolver
-
-* Testar
-
-* Realizar Stand Up
-
-* Integrar
-
-* Revisar
-
-* Realizar retrospectiva
-
 ## 2.0.1. Atividades do processo
 
 ### 2.0.1.1. Requisitos ​(da release)
@@ -204,6 +156,51 @@ papel na elaboração do projeto, reiniciando o ciclo.
 ![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/sCHBNiY.png)
 
 [Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/sCHBNiY.png)
+
+
+## 2.1.1. Papéis
+
+### 2.1.1.1. Product Owner
+
+É o membro do time que define as histórias e as Prioriza, tem a responsabilidade de manter a integridade conceitual das novas features e melhorias,
+ele também é responsável pela priorização das histórias a serem implementadas
+
+**Atividades do PO**:
+
+* Participar da fase de requisitos
+
+### 2.1.1.2. Scrum Master
+
+O Scrum Master procura assegurar que a equipe respeite e siga os valores e as práticas do Scrum, também atua como
+facilitador do Daily Meeting, e tenta assegurar o planejamento da Sprint nos limites de entrega da equipe de desenvolvimento.
+
+**Atividades do Scrum Master** :
+
+* Participar da fase de requisitos
+
+* Planejar Sprint
+
+### 2.1.1.3. Time de Desenvolvimento
+
+Equipe responsável pela implementação das features propostas para a construção do software.
+
+**Atividades do Time de Desenvolvimento** :
+
+* Participar da fase de Requisitos
+
+* Desenvolver
+
+* Testar
+
+* Realizar Stand Up
+
+* Integrar
+
+* Revisar
+
+* Realizar retrospectiva
+
+
 
 ### 2.1.1. Atividades do subprocesso de desenvolvimento
 
