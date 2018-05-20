@@ -277,7 +277,7 @@ sprint de acordo com o planejamento realizado na atividade de planejamento da sp
   * Informar o que será feito na próxima reunião
 
 
-  #### 2.1.2.6. Integrar
+#### 2.1.2.6. Integrar
 
   * **Descrição:** Realização do merge das funcionalidades implementadas de forma a caracterizar um incremento de software, derivado das histórias da sprint.
   * **Responsável** Time de desenvolvimento.
