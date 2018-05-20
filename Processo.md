@@ -158,9 +158,9 @@ papel na elaboração do projeto, reiniciando o ciclo.
 [Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/sCHBNiY.png)
 
 
-## 2.1.1. Papéis
+### 2.1.1. Papéis
 
-### 2.1.1.1. Product Owner
+#### 2.1.1.1. Product Owner
 
 É o membro do time que define as histórias e as Prioriza, tem a responsabilidade de manter a integridade conceitual das novas features e melhorias,
 ele também é responsável pela priorização das histórias a serem implementadas
@@ -169,7 +169,7 @@ ele também é responsável pela priorização das histórias a serem implementa
 
 * Participar da fase de requisitos
 
-### 2.1.1.2. Scrum Master
+#### 2.1.1.2. Scrum Master
 
 O Scrum Master procura assegurar que a equipe respeite e siga os valores e as práticas do Scrum, também atua como
 facilitador do Daily Meeting, e tenta assegurar o planejamento da Sprint nos limites de entrega da equipe de desenvolvimento.
@@ -180,7 +180,7 @@ facilitador do Daily Meeting, e tenta assegurar o planejamento da Sprint nos lim
 
 * Planejar Sprint
 
-### 2.1.1.3. Time de Desenvolvimento
+#### 2.1.1.3. Time de Desenvolvimento
 
 Equipe responsável pela implementação das features propostas para a construção do software.
 
@@ -202,20 +202,20 @@ Equipe responsável pela implementação das features propostas para a construç
 
 
 
-### 2.1.1. Atividades do subprocesso de desenvolvimento
+### 2.1.2. Atividades do subprocesso de desenvolvimento
 
-#### 2.1.1.1 Requisitos (da sprint)
+#### 2.1.2.1 Requisitos (da sprint)
 
 * **Descrição** Este subprocesso diz respeito a etapa de coleta de requisitos para a compreensão
 do problema, e é explicado mais detalhadamente na seção 2.2 deste documento. Ressalta-se
 que aqui são coletados requisitos a nível de sprint.
-* **Responsável** Time de desenvolvimento.
-* **Participantes** Time de desenvolvimento e ​ _stakeholders._
+* **Responsável** Scrum Master.
+* **Participantes** Scrum Master, Product Owner, time de desenvolvimento._
 * **Produto Gerado** Backlog da Realese Refinado.
 * **Próxima Atividade** Planejar Sprint.
 * **Tarefas** As atividades desse subprocesso estão descritas na seção 2.2 deste documento.
 
-#### 2.1.1.2 Planejar Sprint
+#### 2.1.2.2 Planejar Sprint
 
 * **Descrição** Nesta etapa é usado o backlog da release com épicos e features para elaborar as
 histórias de usuário que serão desenvolvidas naquela sprint a partir das features, formando
@@ -224,72 +224,83 @@ Após o desenvolvimento do backlog da sprint o time de desenvolvimento deve
 planejar a execução dele no decorrer da sprint, critérios como pareamento e pontuação das
 histórias devem ser descritos pelo gerente de projeto da equipe de desenvolvimento.
 
-* **Responsável** Time de desenvolvimento.
-* **Participantes** Time de desenvolvimento.
+* **Responsável** Scrum Master.
+* **Participantes** Scrum Master e time de desenvolvimento.
 * **Produto Gerado** Backlog da Sprint.
 * **Próxima Atividade**
-  * Desenvolvimento.
+  * Desenvolver.
   * Testes.
-  * Realizar daily meeting.
+    * Realizar Stand Up.
 * **Tarefas**
   * Priorizar itens do backlog do
 produto.
   * Dividir funcionalidades em história de usuários.
   * Definir backlog da sprint.
   * Definir critérios de aceitação.
-  * Definir pontuação para as histórias.
-  * Alocar histórias para desenvolvedores.
-#### 2.1.1.3. Desenvolver
+  * Definir pontuação para as histórias, utilizando-se do planning poker.
+  * Definir os pareamentos a serem realizados pela equipe de desenvolvimento.
+  * Alocar histórias para os pares de desenvolvedores.
+
+#### 2.1.2.3. Desenvolver
 * **Descrição:**
 Nesta etapa o time de desenvolvimento realiza as histórias contidas no backlog da
 sprint de acordo com o planejamento realizado na atividade de planejamento da sprint.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
-* **Produto Gerado** Incremento de software.
+* **Produto Gerado** Não há.
 * **Próxima Atividade** Revisar Sprint.
 * **Tarefas**
   * Analisar historia.
   * Desenvolver historia.
 
-#### 2.1.1.4. Testar
+#### 2.1.2.4. Testar
 
-* **Descrição:** Testar ​Em paralelo ao desenvolvimento são também desenvolvidos testes para a
-aplicação.
+* **Descrição:** Realização de testes em paralelo, referentes ao código gerado no desenvolvimento.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
-* **Produto Gerado** Testes de software.
+* **Produto Gerado** Não há.
 * **Próxima Atividade** Revisar Sprint.
 * **Tarefas**
   * Analisar critérios de aceitação.
   * Escrever testes baseado nos critérios de aceitação.
 
-#### 2.1.1.4. Realizar Reunião com a Equipe
+#### 2.1.2.5. Realizar Stand Up
 
-* **Descrição:** ​Também em paralelo ao desenvolvimento acontecem as reuniões de equipe, pelo menos duas vezes na semana, também conhecidas como ​ stand up’s, ​ como definidos na metodologia scrum, reuniões com duração de no máximo 20 minutos.
+* **Descrição:** ​Também em paralelo ao desenvolvimento acontecem as reuniões de equipe, pelo menos duas vezes na semana, também conhecidas como ​ stand up’s, ​ como definidos na metodologia scrum, reuniões com duração de no máximo 20 minutos. Essas reuniões devem ser realizadas no horário de aula, de forma a facilitar o encontro do time de desenvolvimento.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
 * **Produto Gerado** Não há.
-* **Próxima Atividade** Revisar Sprint.
+* **Próxima Atividade** Integrar.
 * **Tarefas**
   * Informar o que foi feito desde a última reunião
   * Informar impedimentos encontrados
   * Informar o que será feito na próxima reunião
 
 
-#### 2.1.1.4. Revisar
+  #### 2.1.2.6. Integrar
+
+  * **Descrição:** Realização do merge das funcionalidades implementadas de forma a caracterizar um incremento de software, derivado das histórias da sprint.
+  * **Responsável** Time de desenvolvimento.
+  * **Participantes** Scrum Master, Time de desenvolvimento.
+  * **Produto Gerado** Incremento de Software.
+  * **Próxima Atividade** Revisar retrospectiva.
+  * **Tarefas**
+    * Verificar se pull requests seguem as políticas de desenvolvimento.
+
+#### 2.1.2.7. Revisar
 
 * **Descrição:** Detalhar o que foi feito, o que não foi feito, e os motivos que levaram a esses
 resultados.
 * **Responsável** Time de desenvolvimento.
 * **Participantes** Time de desenvolvimento.
 * **Produto Gerado** Backlog da sprint refinado.
-* **Próxima Atividade** Revisar retrospectiva.
+* **Próxima Atividade** Realizar retrospectiva.
 * **Tarefas**
   * Verificar documentos de histórias de usuário concluídas
   * Verificar e documentar dívidas técnicas
 
 
-#### 2.1.1.5. Realizar Retrospectiva ​
+#### 2.1.2.8. Realizar Retrospectiva ​
 
 * **Descrição:** ​Apontar problemas e gargalos no desenvolvimento, bem como
 pontos positivos e ao fim apresentar propostas de melhoria para as próximas sprints.
