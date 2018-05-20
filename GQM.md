@@ -252,9 +252,57 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 2.1 Nível conceitual: Objetivos Estratégicos
 
-![obj1](https://i.imgur.com/yvNaZ0Z.png)
+<table>
+  <tr>
+    <td colspan="2"><b>O1: Garantir que o software atende as necessidades do cliente</b></td>
+  </tr>
+  <tr>
+    <td>Objeto</td>
+    <td>Software</td>
+  </tr>
+  <tr>
+    <td>Propósito</td>
+    <td>Atender as necessidades do cliente</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Melhoria</td>
+  </tr>
+  <tr>
+    <td>Ponto de vista</td>
+    <td>Da equipe de desenvolvimento e gerência.</td>
+  </tr>
+  <tr>
+    <td>Contexto</td>
+    <td>UnBFeelings</td>
+  </tr>
+</table>
 
-![obj2](https://i.imgur.com/Os5ujpP.png)
+<table>
+  <tr>
+    <td colspan="2"><b>O2: Garantir a manutenibilidade</b></td>
+  </tr>
+  <tr>
+    <td>Objeto</td>
+    <td>Software</td>
+  </tr>
+  <tr>
+    <td>Propósito</td>
+    <td>Garantir manutenibilidade</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Melhoria</td>
+  </tr>
+  <tr>
+    <td>Ponto de vista</td>
+    <td>Da equipe de desenvolvimento e gerência.</td>
+  </tr>
+  <tr>
+    <td>Contexto</td>
+    <td>UnBFeelings</td>
+  </tr>
+</table>
 
 ### 2.2 Nível operacional: Abstraction Sheet
 
