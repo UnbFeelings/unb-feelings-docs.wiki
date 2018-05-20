@@ -632,11 +632,42 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 3.1 Nível conceitual: Objetivos Estratégicos
 
-...
+<table>
+  <tr>
+    <td colspan="2"><b>O1: Desempenho da equipe</b></td>
+  </tr>
+  <tr>
+    <td>Objeto</td>
+    <td>Equipe</td>
+  </tr>
+  <tr>
+    <td>Propósito</td>
+    <td>Melhorar</td>
+  </tr>
+  <tr>
+    <td>Foco de qualidade</td>
+    <td>Desempenho</td>
+  </tr>
+  <tr>
+    <td>Ponto de vista</td>
+    <td>Da equipe de desenvolvimento e gerência.</td>
+  </tr>
+  <tr>
+    <td>Contexto</td>
+    <td>UnBFeelings</td>
+  </tr>
+</table>
 
 ### 3.2 Nível operacional: Abstraction Sheet
 
-
+* **Foco na qualidade**:
+  - O desempenho da equipe está satisfatório?
+* **Fontes de variação**:
+  - Desempenho
+* **Hipótese de Baseline**:
+  - No momento o desempenho da equipe está baixo.
+* **Impactos nas hipóteses de Baseline**:
+  - Caso o desempenho esteja alto o software ficará pronto mais rápido, caso contrário não.
 
 ### 3.3 Nível quantitativo: Métricas e Rastreabilidade
 
