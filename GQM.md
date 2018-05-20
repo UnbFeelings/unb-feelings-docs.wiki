@@ -434,7 +434,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Produto](images/GQM_Produto_p2-2.png)
 
-**2.3.2.1 Questão 01 A manutenabilidade do produto está aceitavel?**
+**2.3.2.1 Questão 01: A manutenabilidade do produto está aceitavel?**
 
 <table>
   <tr>
