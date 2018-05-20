@@ -36,7 +36,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 [GQM Processo](images/GQM_Processo.png)
 
-#### Q1: A equipe está aderindo ao processo?
+**Q1: A equipe está aderindo ao processo?**
 
 <table>
   <tr>
@@ -87,7 +87,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
 </table>
 
-#### Q2: A equipe está executando as atividades propostas?
+**Q2: A equipe está executando as atividades propostas?**
 
 <table>
   <tr>
@@ -228,13 +228,13 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 2.1 Nível conceitual: Objetivos Estratégicos
 
-![](https://i.imgur.com/yvNaZ0Z.png)
+![obj1](https://i.imgur.com/yvNaZ0Z.png)
 
-![](https://i.imgur.com/Os5ujpP.png)
+![obj2](https://i.imgur.com/Os5ujpP.png)
 
 ### 2.2 Nível operacional: Abstraction Sheet
 
-#### 2.2.1 Garantir que o software atende as necessidades do cliente
+**2.2.1 Garantir que o software atende as necessidades do cliente**
 
 * **Foco na qualidade**:
   - O produto atende os requisitos do cliente?
@@ -248,7 +248,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   - Caso a satisfação do cliente esteja alta, quer dizer que o produto está ficando de acordo com o que ele quer, caso contrário o produto está ruim.
   - Caso os requisitos estejam bem estabelecidos, o produto saída da maneira que o cliente quer, caso contrario o software não condiz com as necessidades do cliente.
 
-#### 2.2.2 Garantir a manutenibilidade
+**2.2.2 Garantir a manutenibilidade**
 
 * **Foco na qualidade**:
   - A manutenabilidade do produto está aceitavel?
@@ -264,7 +264,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 2.3 Nível quantitativo: Métricas e Rastreabilidade
 
-#### 2.3.1 Garantir que o software atende as necessidades do cliente
+**2.3.1 Garantir que o software atende as necessidades do cliente**
 
 ![GQM Produto](images/GQM_Produto_p1.png)
 
@@ -362,13 +362,13 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
 </table>
 
-#### 2.3.2 Garantir a manutenibilidade
+**2.3.2 Garantir a manutenibilidade**
 
 ![GQM Produto](images/GQM_Produto_p2-2.png)
 
 [GQM Produto](images/GQM_Produto_p2-2.png)
 
-* **A manutenabilidade do produto está aceitavel?**
+* **Q1: A manutenabilidade do produto está aceitavel?**
 
 <table>
   <tr>
@@ -628,24 +628,99 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
 </table>
 
-## 1.3 GQM da Equipe
+## 3. GQM da Equipe
+
+### 3.1 Nível conceitual: Objetivos Estratégicos
+
+...
+
+### 3.2 Nível operacional: Abstraction Sheet
+
+
+
+### 3.3 Nível quantitativo: Métricas e Rastreabilidade
 
 ![GQM Equipe](images/GQM_Equipe.jpg)
 
-### 1.3.1 Questão 1 - O desempenho da equipe está satisfatório?
+**Q1: O desempenho da equipe está satisfatório?**
 
-#### 1.3.1.1 Burndown
-* **Objetivo de Medição**: Verificar a quantidade de pontos finalizados em relação aos pontos planejados. 
-* **Descrição**: Gráfico que acompanha a diferença entre os pontos planejados e os finalizados em relação ao tempo. 
-* **Fórmula**: f(t) = PP(t) - PF(t)  
-* **Escala**: Racional
-* **Coleta**: * **Coleta**: Responsável: Equipe de medição
-* **Procedimento**: Produzir um gráfico em relação ao tempo dos pontos planejados e pontos finalizados.
+<table>
+  <tr>
+    <th colspan="2">Burndown</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Verificar a quantidade de pontos finalizados em relação aos pontos planejados.</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Gráfico que acompanha a diferença entre os pontos planejados e os finalizados em relação ao tempo.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>f(t) = PP(t) - PF(t)</td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Produzir um gráfico em relação ao tempo dos pontos planejados e pontos finalizados.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>A linha cinza indica os pontos planejados, é decrescente de forma constante e indica que idealmente os pontos devem diminuir gradativamente e constantemente ao passar da sprint.</li>
+        <li>A linha azul representa o progresso real da equipe, ou seja, a quantidade de pontos concluído e o período da conclusão.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Tentar queimar os pontos ao longo da sprint de maneira que a linha azul coincida com a linha cinza que é o ideal.</td>
+  </tr>
+</table>
 
-#### 1.3.1.1 Velocity
-* **Objetivo de Medição**: Avaliar a produtividade da equipe de desenvolvimento.
-* **Descrição**: Gráfico que acompanha a média de pontos finalizados por sprint.
-* **Fórmula**: PF / quantidade de sprints 
-* **Escala**: Racional
-* **Coleta**: * **Coleta**: Responsável: Equipe de medição
-* **Procedimento**: Produzir um gráfico através da média dos pontos finalizados pela quantidade de sprints, demonstrando a produtividade da equipe de desenvolvimento. 
+<table>
+  <tr>
+    <th colspan="2">Velocity</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>O velocity indica a quantidade de pontos que a equipe consegue concluir em uma sprint.</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>O gráfico possui uma coluna verde que indica a quantidade de pontos planejados para aquela sprint e a coluna cinza que indica a quantidade de pontos concluídos naquela sprint.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>número de pontos concluídos até aquela sprint  / número de semanas de desenvolvimento até aquela sprint</td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Produzir um gráfico através da média dos pontos finalizados pela quantidade de sprints, demonstrando a produtividade da equipe de desenvolvimento.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>A coluna cinza tem que está em constância com a coluna verde</td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Manter a constância das duas colunas.</td>
+  </tr>
+</table>
