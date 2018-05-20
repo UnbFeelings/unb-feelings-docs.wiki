@@ -5,7 +5,7 @@
 ### Processo da Empresa
 * [Processo Geral](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo)
 * [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)
-* [Políticas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Pol%C3%ADticas)
+* [[Políticas do processo]]
 * [Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 * [Critérios de Aceitação para Artefatos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o-para-artefatos)
 
