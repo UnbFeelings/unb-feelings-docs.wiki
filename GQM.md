@@ -58,7 +58,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Processo](images/GQM_Processo.png)
 
-**Q1: A equipe está aderindo ao processo?**
+**A equipe está aderindo ao processo?**
 
 <table>
   <tr>
@@ -109,7 +109,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
 </table>
 
-**Q2: A equipe está executando as atividades propostas?**
+**A equipe está executando as atividades propostas?**
 
 <table>
   <tr>
@@ -338,7 +338,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Produto](images/GQM_Produto_p1.png)
 
-* **Q1: O produto atende os requisitos do cliente?**
+* **O produto atende os requisitos do cliente?**
 
 <table>
   <tr>
@@ -434,7 +434,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Produto](images/GQM_Produto_p2-2.png)
 
-* **Q1: A manutenabilidade do produto está aceitavel?**
+* **A manutenabilidade do produto está aceitavel?**
 
 <table>
   <tr>
@@ -739,7 +739,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Equipe](images/GQM_Equipe.jpg)
 
-**Q1: O desempenho da equipe está satisfatório?**
+**O desempenho da equipe está satisfatório?**
 
 <table>
   <tr>
