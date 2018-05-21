@@ -153,9 +153,9 @@ papel na elaboração do projeto, reiniciando o ciclo.
 
 ## 2.1. Subprocesso Desenvolvimento
 
-![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/ADJbn5k.jpg)
+![Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/XPiEKX2.jpg)
 
-[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/ADJbn5k.jpg)
+[Imagem 3- Subprocesso Desenvolvimento](https://i.imgur.com/XPiEKX2.jpg)
 
 
 ### 2.1.1. Papéis
@@ -291,8 +291,8 @@ sprint de acordo com o planejamento realizado na atividade de planejamento da sp
 
 * **Descrição:** Detalhar o que foi feito, o que não foi feito, e os motivos que levaram a esses
 resultados.
-* **Responsável** Time de desenvolvimento.
-* **Participantes** Time de desenvolvimento.
+* **Responsável** Scrum Master.
+* **Participantes** Scrum Master e time de desenvolvimento.
 * **Produto Gerado** Backlog da sprint refinado.
 * **Próxima Atividade** Realizar retrospectiva.
 * **Tarefas**
@@ -304,8 +304,8 @@ resultados.
 
 * **Descrição:** ​Apontar problemas e gargalos no desenvolvimento, bem como
 pontos positivos e ao fim apresentar propostas de melhoria para as próximas sprints.
-* **Responsável** Time de desenvolvimento.
-* **Participantes** Time de desenvolvimento.
+* **Responsável** Scrum Master.
+* **Participantes** Time de desenvolvimento e Scrum Master.
 * **Produto Gerado** Relatório da retrospectiva.
 * **Próxima Atividade** Requisitos ou fim.
 * **Tarefas**
