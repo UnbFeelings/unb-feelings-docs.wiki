@@ -10,18 +10,18 @@ O nome é inspirado em hashtags utilizadas em redes sociais (como Twitter, Faceb
 
 |               Membro              |           E-mail           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
-|     Daniel Teles    |     | [@danielteles](https://github.com/danielteles) |
-|     Fábio Teixeira    |     | [@fabio1079](https://github.com/fabio1079) |
+|     Daniel Teles    | danieelteles@gmail.com | [@danielteles](https://github.com/danielteles) |
+|     Fábio Teixeira    | fabio1079@gmail.com | [@fabio1079](https://github.com/fabio1079) |
 |     Gustavo Moreira    |  gustavomn93@gmail.com   | [@gustavonascimento](https://github.com/gustavonascimento) |
-|     Matheus Joranhezon    |     | [@Joranhezon](https://github.com/Joranhezon) |
+|     Matheus Joranhezon    | mjoranhezon@gmail.com | [@Joranhezon](https://github.com/Joranhezon) |
 |     Marcelo Cristiano    | marceloabk@hotmail.com | [@marceloabk](https://github.com/marceloabk) |
-|     Marco Kuroiva    |     | [@MarcoRLK](https://github.com/MarcoRLK) |
+|     Marco Kuroiva    | marco.antoniorl10@gmail.com | [@MarcoRLK](https://github.com/MarcoRLK) |
 |     Marlon Mendes    | marlonciriatico@gmail.com | [@marlonbymendes](https://github.com/marlonbymendes) |
-|     Lucas Martins    |     | [@MartinsLucas](https://github.com/MartinsLucas) |
+|     Lucas Martins    | lucasamartins465@gmail.com | [@MartinsLucas](https://github.com/MartinsLucas) |
 |     Matheus Richard    | matheusrichardt@gmail.com | [@MatheusRich](https://github.com/MatheusRich) |
 |     Flavio Costa    |  flaviocosta12@gmail.com   | [@SkiNgK](https://github.com/SkiNgK) |
 |     ThalissonMelo    |  tallisonmelo@hotmail.com  | [@ThalissonMelo](https://github.com/ThalissonMelo) |
-|     Ulysses Lara    |     | [@ulyssesBML](https://github.com/ulyssesBML) |
+|     Ulysses Lara    | ulysses3353@gmail.com | [@ulyssesBML](https://github.com/ulyssesBML) |
 
 ## Athena
 
