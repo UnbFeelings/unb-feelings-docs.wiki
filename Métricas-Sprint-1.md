@@ -83,11 +83,13 @@ A **quantidade de histórias concluídas** foi retirada do [Repositório da API]
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|US 01||
-|US 02||
-|US 03||
-|US 04||
-|US 05||
+|US 01|✔|
+|US 02|✔|
+|US 03|❌|
+|US 04|❌|
+|US 05|✔|
+
+PHE = QHC / QHP * 100 => 3 / 5 * 100 = 60%
 
 ---
 
@@ -148,9 +150,9 @@ O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] 
 
 * **Velocity**
 
-O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Os pontos concluídos foram retirados do [Repositório do APP][Repositório do APP] e do [Repositório da API][Repositório da API]. O número de sprints foi retirado do número de planejamentos existentes.
+O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Ele foi obtido diretamente da [Revisão e Retrospectiva da Sprint].
 
-[Velocity]
+Velocity = PC / QP => 8 / 1 = 8.
 
 ---
 
@@ -160,6 +162,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 66% | RAZOÁVEL|
+|Percentual de histórias entregues por sprints|60%|RAZOÁVEL|
 ---
 
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
@@ -170,3 +173,4 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 [Planejamento da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01
 [Repositório da API]:https://github.com/UnbFeelings/unb-feelings-api
 [Repositório do APP]:https://github.com/UnbFeelings/unb-feelings-web-app
+[Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1
