@@ -52,9 +52,109 @@
 
 #### Métrica 1.2.2.1 - Notas das equipes dado pelo cliente
 
+<table>
+  <tr>
+    <th colspan="2">Notas das equipes dada pelo cliente</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Garantir aos alunos a disponibilidade do indicador de desempenho</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Relação sobre o desempenho da Equipe de Desenvolvimento na release</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>NEDPQ = (0.6*ERC + 0.4*ART),<BR><BR>
+    Onde:<br><br>
+    NEDPQ = Notas da Equipe dados pelo cliente<BR>
+    ERC = Entrega de Requisitos do Cliente<br>
+    ART = Adesão aos Requisitos Técnicos<br>
+    </td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Deve-se obter essa informação ao término de cada release, observando a avaliação dada pelo Cliente na apresentação</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Ótimo: 100</li>
+        <li>Bom: 70 ~ 99</li>
+        <li>Regular: 50 ~ 69</li>
+        <li>Ruim: 0 ~ 49</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Deve-se investigar a razão da não realização das atividades, e de acordo com o resultado 
+  auxilar a equipe de desenvolvimento encontrar os gargalos e/ou melhorar o processo para melhor se adequar ao 
+  contexto da equipe.</td>
+  </tr>
+</table>
+
 
 #### Métrica 1.2.2.2 - Percentual de issues entregues dentro do prazo
 
+<table>
+  <tr>
+    <th colspan="2">Percentual de issues entregues dentro do prazo</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Verificar pontos de atraso em entregas de funcionalidade</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Relação entre o número de issues planejadas numa sprint e o número de issues entregues até a deadline da sprint</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>PIEDP = (NIRNP/NIPNR) * 100,<BR><BR>
+    Onde:<br><br>
+    PIEDP = Porcentagem de Issues entregues no prazo<BR>
+    NIRNP = Número de issues realizadas na sprint<br>
+    NIPNR = Número de issues planejadas na release<br>
+    </td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Deve-se verificar no github dentro das issues a milestone (data de entrega da issue) e a data em que a issue foi marcada como realizada, anotar em tabela de excel e fazer os cálculos.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Bom: 85% ~ 100%</li>
+        <li>Regular: 70% ~ 85%</li>
+        <li>Ruim: 0% ~ 70%</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Investigar as dificuldades de realização das issues para melhor planejamento dos pareamentos, replanejamento das próprias issues para modularizá-las em atividades menores e garantir um incremento de software ao cliente.</td>
+  </tr>
+</table>
 
 ### Benefício 1.2.3 - Feedback da metodologia utilizada
 
