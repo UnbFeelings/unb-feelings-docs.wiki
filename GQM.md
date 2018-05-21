@@ -5,7 +5,7 @@ A documentação abaixo segue o seguinte modelo de acordo com o processo.
 * **x.y Nível operacional** (Perguntas - Abstraction Sheet)
 * **x.y Nível quantitativo** (Métricas e Rastreabilidade)
 
-As coletas serão feitas utilizando o [template de coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint) realizada de acordo com o especificado no [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
+As coletas serão feitas utilizando o [template de coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint) e realizadas de acordo com o especificado no [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)
 
 ## 1. GQM do Processo
 
@@ -49,8 +49,8 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   - No momento a equipe está seguindo o processo inicial.
   - Muitas atividades definidas no processo não estão sendo realizadas.
 * **Impactos nas hipóteses de Baseline**:
-  - Caso a equipe esteja disposta a aderir ao novo processo melhorado, o projeto terá uma melhoria, caso contrario o projeto ficara estagnado.
-  - Caso a equipe tenha tempo ele conseguirar realizar todas as atividades definidas, caso contrario, tende a piorar
+  - Caso a equipe esteja disposta a aderir ao novo processo melhorado, o projeto terá uma melhoria, caso contrário o projeto ficara estagnado.
+  - Caso a equipe tenha tempo ele conseguirar realizar todas as atividades definidas, caso contrário, tende a piorar
 
 ### 1.3 Nível quantitativo: Métricas e Rastreabilidade
 
@@ -72,8 +72,12 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>"PAP = (QAR/QAP) * 100", onde QAP é a quantidade de atividades planejadas para a sprint e 
-    QAR é a quantidade de atividades realizadas na sprint.</td>
+    <td>PAP = (QAR/QAP) * 100,<BR><BR>
+    Onde:<br><br>
+    PAP = Percentual de aderência ao processo<BR>
+    QAP = a quantidade de atividades planejadas para a sprint<br>
+    QAR = a quantidade de atividades realizadas na sprint.<Br>
+    </td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -85,7 +89,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Procedimento</th>
-    <td>Deve se observar quais são as atividades do processo que são realizadas a cada sprint e 
+    <td>Deve-se observar quais são as atividades do processo que são realizadas a cada sprint e 
   verificar quais delas foram de fato realizadas.</td>
   </tr>
   <tr>
@@ -115,7 +119,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Objetivo de Medição</th>
-    <td>Garantir que o processo seja adequado ao contexto da equipe.</td>
+    <td>Garantir que o processo seja adequado ao contexto da equipe de desenvolvimento.</td>
   </tr>
   <tr>
     <th>Descrição</th>
@@ -123,7 +127,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>"PAPCS = (QAC/QAP) * 100", onde QAP é a quantidade de artefatos planejados para a sprint e QAC é a quantidade de artefatos concluídos na sprint.</td>
+    <td>PAPCS = (QAC/QAP) * 100,<br><br>
+    Onde:<br><br>
+    PAPCS = Percentual de artefatos planejados concluídos na sprint. 
+    QAP = a quantidade de artefatos planejados para a sprint<br>
+    QAC = a quantidade de artefatos concluídos na sprint.</td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -150,7 +158,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Avaliar quais são os artefatos não foram concluídos e trata-los como dívida técnica para a próxima sprint</td>
+    <td>Avaliar quais são os artefatos que não foram concluídos e tratá-los como dívida técnica para a próxima sprint.</td>
   </tr>
 </table>
 
@@ -168,7 +176,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>"PMS = (QMC/QMP) * 100", onde QMP é a quantidade de métricas planejadas para a sprint e QMC é a quantidade de métricas coletadas na sprint.</td>
+    <td>PMS = (QMC/QMP) * 100,<br><br>
+    Onde:<br><br>
+    PMS = Percentual de métricas coletadas<Br>
+    QMP = a quantidade de métricas planejadas para a sprint<br>
+    QMC = a quantidade de métricas coletadas na sprint.</td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -213,7 +225,12 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>"PMM = (QME/QTM) * 100", onde QME é a quantidade de métricas que evoluíram e QTM é a quantidade total de métricas.</td>
+    <td>PMM = (QME/QTM) * 100,<br><Br>
+    Onde:<br><br>
+    PMM = percentual de melhoria de métricas<br>
+    QME = a quantidade de métricas que evoluíram<br>
+    QTM = a quantidade total de métricas.<br>
+    </td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -225,7 +242,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Procedimento</th>
-    <td>Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas evoluíram ou se mantiveram em niveis aceitaveis.</td>
+    <td>Durante a reunião de Revisão de Sprint, deve-se verificar quais métricas evoluíram ou se mantiveram em níveis aceitáveis.</td>
   </tr>
   <tr>
     <th>Análise</th>
@@ -240,7 +257,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Deve-se verificar quais métricas não evoluíram, e entender o porquê, para que se possa tomar providências que visem melhorar os indicadoes e, consequentemente, a qualidade do projeto.</td>
+    <td>Deve-se verificar quais métricas não evoluíram, e entender o porquê, para que se possa tomar providências que visem melhorar os indicadores e, consequentemente, a qualidade do projeto.</td>
   </tr>
 </table>
 
@@ -250,7 +267,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 <table>
   <tr>
-    <td colspan="2"><b>O1: Garantir que o software atende as necessidades do cliente</b></td>
+    <td colspan="2"><b>O1: Garantir que o software atenda as necessidades do cliente</b></td>
   </tr>
   <tr>
     <td>Objeto</td>
@@ -311,18 +328,18 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   - Requisitos
 * **Hipótese de Baseline**:
   - No momento o cliente não está satisfeito com o produto gerado.
-  - No momento os requisitos estão bem estabelecidos
+  - No momento os requisitos estão bem estabelecidos.
 * **Impactos nas hipóteses de Baseline**:
-  - Caso a satisfação do cliente esteja alta, quer dizer que o produto está ficando de acordo com o que ele quer, caso contrário o produto está ruim.
-  - Caso os requisitos estejam bem estabelecidos, o produto saída da maneira que o cliente quer, caso contrario o software não condiz com as necessidades do cliente.
+  - Caso a satisfação do cliente esteja alta, quer dizer que o produto está construido de acordo com o que ele quer, caso contrário o produto está ruim.
+  - Caso os requisitos estejam bem estabelecidos, o produto tende a ser incrementado da maneira que o cliente quer, caso contrário o software não condiz com as necessidades do cliente.
 
 **2.2.2 Objetivo 02: Garantir a manutenibilidade**
 
 * **Foco na qualidade**:
-  - A manutenabilidade do produto está aceitavel?
+  - A manutenabilidade do produto está aceitável?
 * **Fontes de variação**:
-  - testes
-  - número de erros referente a folha de estilo
+  - Testes
+  - Número de erros referente à folha de estilo
 * **Hipótese de Baseline**:
   - O software não apresenta testes no momento
   - O software está seguindo uma folha de estilo
@@ -332,7 +349,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ### 2.3 Nível quantitativo: Métricas e Rastreabilidade
 
-**2.3.1 Objetivo 01: Garantir que o software atende as necessidades do cliente**
+**2.3.1 Objetivo 01: Garantir que o software atenda as necessidades do cliente**
 
 ![GQM Produto](images/GQM_Produto_p1.png)
 
@@ -344,7 +361,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Objetivo de Medição</th>
-    <td>Garantir que o software atende as necessidades do cliente</td>
+    <td>Garantir que o software atenda as necessidades do cliente</td>
   </tr>
   <tr>
     <th>Descrição</th>
@@ -352,7 +369,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>"PCAC = (QC/QF) * 100" onde QC é a quantidade de critérios de aceitação completados e QF é a quantidade de critérios de aceitação por feature.</td>
+    <td>PCAC = (QC/QF) * 100,<br><br>
+    Onde:<br><br>
+    PCAC = Percentual de critérios de aceitação concluídos por feature<BR>
+    QC = quantidade de critérios de aceitação completados<br>
+    QF = a quantidade de critérios de aceitação por feature.</td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -379,7 +400,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Avaliar quais são os critérios não foram completados para cada história e caso necessário tratá-las como divida técnica para a próxima sprint</td>
+    <td>Avaliar quais são os critérios que não foram completados para cada história e, caso necessário, tratá-las como dívida técnica para a próxima sprint.</td>
   </tr>
 </table>
 
@@ -389,7 +410,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Objetivo de Medição</th>
-    <td>Garantir que o software atende as necessidades do cliente</td>
+    <td>Garantir que o software atenda as necessidades do cliente</td>
   </tr>
   <tr>
     <th>Descrição</th>
@@ -397,7 +418,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>"PHS = (QHC/QHP) * 100" onde QHC é a quantidade de histórias concluídas e QHP é a quantidade de histórias planejadas.</td>
+    <td>PHS = (QHC/QHP) * 100,<br><br>
+    Onde:<br><br>
+    PHS = percentual de histórias entregues por sprints<br>
+    QHC = a quantidade de histórias concluídas<br>     QHP = a quantidade de histórias planejadas<br></br>
+    </td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -424,7 +449,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Verificar a quantidade de histórias não concluídas por _sprint_ para melhor avaliar o planejamento das sprints afim de evitar o acumulo de dividas técnicas</td>
+    <td>Verificar a quantidade de histórias não concluídas por _sprint_ para melhor avaliar o planejamento das sprints a fim de evitar o acúmulo de dívidas técnicas.</td>
   </tr>
 </table>
 
@@ -432,7 +457,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 ![GQM Produto](images/GQM_Produto_p2-2.png)
 
-**2.3.2.1 Questão 01: A manutenabilidade do produto está aceitavel?**
+**2.3.2.1 Questão 01: A manutenabilidade do produto está aceitável?**
 
 <table>
   <tr>
@@ -448,7 +473,12 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>"C = L_ts/L_tt" onde "L_ts" representa as linhas de código testadas, e "L_tt" representa as linhas totais. Esta razão resulta em "C", que representa a cobertura total de testes.</td>
+    <td>"C = L_ts/L_tt"<Br><br>
+    Onde:<br><br>
+    L_ts = quantidade de linhas de código testadas<br>     
+    L_tt = quantidade de linhas totais.<br> 
+    C = cobertura total de testes.<br>
+    </td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -493,7 +523,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>CC = A - N + 2 Onde CC representa a Complexidade Ciclomática, e é calculado com base em um grafo de fluxo, onde A representa o número de arestas e N o número de nós.</td>
+    <td>CC = A - N + 2,<br><br>
+    Onde:<br><br>
+    CC = Complexidade Ciclomática, e é calculado com base em um grafo de fluxo<br>
+    A = Número de arestas<br>
+    N = Número de nós.</td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -524,7 +558,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
 
 <table>
   <tr>
-    <th colspan="2">Número de erros referentes a folha de estilo proposta</th>
+    <th colspan="2">Número de erros referentes à folha de estilo proposta</th>
   </tr>
   <tr>
     <th>Objetivo de Medição</th>
@@ -536,7 +570,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>Nº errors apontados pela ferramenta de guia de estilo. EX: flake8 error log</td>
+    <td>Número de erros apontados pela ferramenta de guia de estilo. EX: flake8 error log</td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -561,7 +595,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Deve se aplicar esforços de refatoração nos erros indicados</td>
+    <td>Deve-se aplicar esforços de refatoração nos erros indicados</td>
   </tr>
 </table>
 
@@ -617,7 +651,11 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>(PED = QED/QET) * 100, onde PED é a quantidade de endpoints documentados e QET é a quantidade total de endpoints.</td>
+    <td>(PED = QED/QET) * 100,<br>
+    Onde:<br><br>
+    PED = percentual de endpoints documentados
+    QED = a quantidade de endpoints documentados
+    QET = a quantidade total de endpoints.</td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -644,7 +682,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Avaliar quais endpoints não foram documentados, e tratá-los como divida técnica para a próxima sprint.</td>
+    <td>Avaliar quais endpoints não foram documentados, e tratá-los como dívida técnica para a próxima sprint.</td>
   </tr>
 </table>
 
@@ -662,7 +700,10 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>(PCC = QLC/QLT) * 100, onde QLC é a quantidade de linhas de comentários e QLT é a quantidade total de linhas de código.</td>
+    <td>(PCC = QLC/QLT) * 100,<br><br>
+    Onde:<br><br>
+    PCC = quantidade em percentual de comentários no código<br>
+    QLC = a quantidade de linhas de comentários<br>     QLT = a quantidade total de linhas de código.</td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -681,14 +722,14 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
     <td>
       <ul>
         <li>Ótimo: 9% ~ 11%</li>
-        <li>Razoavel: 7% ~ 8.9% ou 11.1% ~ 13%</li>
+        <li>Razoável: 7% ~ 8.9% ou 11.1% ~ 13%</li>
         <li>Ruim: < 7% ou > 13%</li>
       </ul>
     </td>
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Se o valor do PED não estive satisfatório, deve-se refatorar o codigo de forma a adequar o número de linhas de comentários.</td>
+    <td>Se o valor do PED não estiver satisfatório, deve-se refatorar o código de forma a adequar o número de linhas de comentários.</td>
   </tr>
 </table>
 
@@ -753,7 +794,12 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>f(t) = PP(t) - PF(t)</td>
+    <td>f(t) = PP(t) - PF(t) <br/><br/>
+        Onde:<br/><br/>
+        f(t): quantidade de pontos finalizados no tempo t.<br/>
+        PP(t): quantidade de pontos planejados no tempo t.<br/>
+        PF(t): quantidade de pontos finalizados no tempo t.<br/>
+    </td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -772,7 +818,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
     <td>
       <ul>
         <li>A linha cinza indica os pontos planejados, é decrescente de forma constante e indica que idealmente os pontos devem diminuir gradativamente e constantemente ao passar da sprint.</li>
-        <li>A linha azul representa o progresso real da equipe, ou seja, a quantidade de pontos concluído e o período da conclusão.</li>
+        <li>A linha azul representa o progresso real da equipe, ou seja, a quantidade de pontos concluídos e o período da conclusão.</li>
       </ul>
     </td>
   </tr>
@@ -796,7 +842,12 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>número de pontos concluídos até aquela sprint  / número de semanas de desenvolvimento até aquela sprint</td>
+    <td> V = PC/T<br><br>
+    Onde:<br><br>
+    V = Velocity<br>
+    PC = número de pontos concluídos até aquela sprint<br>
+    T = número de semanas de desenvolvimento até aquela sprint<br>
+    </td>
   </tr>
   <tr>
     <th>Escala</th>
@@ -812,7 +863,7 @@ As coletas serão feitas utilizando o [template de coletas](https://github.com/U
   </tr>
   <tr>
     <th>Análise</th>
-    <td>A coluna cinza tem que está em constância com a coluna verde</td>
+    <td>A coluna cinza tem que estar em constância com a coluna verde, ou seja, os pontos concluídos devem ser constantes conforme os pontos planejados.</td>
   </tr>
   <tr>
     <th>Providência</th>
