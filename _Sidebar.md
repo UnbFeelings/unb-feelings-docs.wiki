@@ -12,6 +12,7 @@
 ### Templates
 * [Template do Plano de Medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-do-Plano-de-Medi%C3%A7%C3%A3o)
 * [Template para Resultado de Métricas Coletadas por Sprint](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint)
+* [Diretrizes e template para Objetivos GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Diretrizes-e-template-para-Objetivos-GQM)
 
 ### Melhoria do processo
 * [Modelo de Melhoria de Processo de Software](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Modelo-de-Melhoria-de-Processo-de-Software)
