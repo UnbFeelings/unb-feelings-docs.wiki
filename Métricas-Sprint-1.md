@@ -107,7 +107,7 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 
 A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
 
-[Resultado da Análise da Complexidade Ciclomática]
+**A ferramenta reportou uma complexidade ciclomática de 159.**
 
 ---
 
@@ -123,9 +123,9 @@ O número de erros foi obtido através da análise realizada pela ferramenta [es
 
 * **Duplicação de código**
 
-A porcentagem de duplicação de código foi obtida através da análise realizada pela ferramenta X incluída na integração contínua.
+A porcentagem de duplicação de código foi obtida através da análise realizada pela ferramenta [sonar][sonar].
 
-[Resultado da Porcentagem de Duplicação de Código]
+**Não foram encontrados blocos de código duplicado segundo a análise da ferramenta [sonar][sonar]**.
 
 ---
 
@@ -140,9 +140,9 @@ A quantidade total de endpoints foi obtida de maneira X.
 
 * **Percentual de comentários no código**
 
-A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta X.
+A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta [sonar][Sonar].
 
-[Resultado do percentual de comentários no código]
+**No [Repositório do APP][Repositório do APP], há um total de 1283 linhas de código, sendo 85 a quantidade de linhas comentadas, o que caracteriza um percentual de 6.2% de comentários de código.**
 
 ---
 
