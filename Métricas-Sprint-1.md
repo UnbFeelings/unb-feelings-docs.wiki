@@ -99,11 +99,12 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 
 A cobertura de testes no [Repositório do APP][Repositório do APP] é de 31%.
 A cobertura de testes no [Repositório da API][Repositório da API] é de 86%.
+
 ---
 
 * **Complexidade Ciclomática**
 
-A complexidade ciclomática foi obtida através da análise na ferramenta X.
+A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
 
 [Resultado da Análise da Complexidade Ciclomática]
 
@@ -181,3 +182,4 @@ Velocity = PC / QP => 8 / 1 = 8.
 [Repositório do APP]:https://github.com/UnbFeelings/unb-feelings-web-app
 [Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1
 [coveralls]:https://coveralls.io/github/UnbFeelings/
+[sonar]:https://www.sonarqube.org/
