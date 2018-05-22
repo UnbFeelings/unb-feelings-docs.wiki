@@ -15,17 +15,19 @@ Roger Lenke
 |Percentual de aderência ao processo| ✔ | -- |
 |Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
 |Percentual de métricas coletadas| ✔ | -- |
-|Percentual de melhoria de métricas| ✔ | -- |
+|Percentual de melhoria de métricas| ❌ | Não existem métricas das releases anteriores, portanto, essa métrica não foi coletada. |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
 |Percentual de histórias entregues por sprints|✔| -- |
 |Percentual de código testado|✔| -- |
 |Complexidade Ciclomática|✔| -- |
 |Número de erros referentes a folha de estilo proposta|✔| -- |
 |Duplicação de código|✔| -- |
-|Percentual de endpoints documentados|✔| -- |
-|Percentual de comentários no código|✔| -- |
+|Percentual de endpoints documentados |✔| -- |
+|Percentual de comentários no código* |✔| -- |
 |Burndown|✔| -- |
 |Velocity|✔| -- |
+
+* = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 
 ## 2. Métricas Coletadas
 
@@ -73,7 +75,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 13 métricas, de maneira que todas foram realizadas. Logo, o percentual de métricas coletadas foi de 100%.**
+**No total, foi planejada a coleta de 13 métricas, de maneira que 12 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 12/13 * 100 = 92%.**
 
 ---
 
@@ -182,11 +184,23 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 90% | BOM |
-|Percentual de artefatos planejados concluídos por sprint| 66% | RAZOÁVEL|
+|Percentual de artefatos planejados concluídos por sprint| 66% | RAZOÁVEL |
+|Percentual de métricas coletadas | 92% | BOM |
 |Percentual de histórias entregues por sprints|60%|RAZOÁVEL|
 |Percentual de código testado (APP)| 34% |RUIM|
 |Percentual de código testado (API)| 0% | RUIM |
+|Complexidade ciclomática (APP) | 159 ||
+|Complexidade ciclomática (API) | 90 ||
+|Número de erros referentes a folha de estilo proposta (APP) | 0 ||
+|Número de erros referentes a folha de estilo proposta (API)* | -- |--
+|Duplicação de código (APP) | 0 |
+|Duplicação de código (API) | 0 |
+|Percentual de endpoints documentados| 84%| BOM |
+|Percentual de comentários no código (APP)** | 6.2% (TOTAL) | --|
+|Percentual de comentários no código (API)** | 34% (TOTAL) | -- |
 
+* = Não existe folha de etilo configurada na integração contínua da API.
+** = A coleta destas métricas foi feita de maneira diferente a qual exigida no [Plano GQM]. Por isto, sua análise não foi possível.
 
 ---
 
