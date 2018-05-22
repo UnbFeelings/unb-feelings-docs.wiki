@@ -95,8 +95,10 @@ PHE = QHC / QHP * 100 => 3 / 5 * 100 = 60%
 
 * **Percentual de código testado**
 
-O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua.
+O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua, o [coveralls][coveralls].
 
+A cobertura de testes no [Repositório do APP][Repositório do APP] é de 31%.
+A cobertura de testes no [Repositório da API][Repositório da API] é de 86%.
 ---
 
 * **Complexidade Ciclomática**
@@ -163,6 +165,10 @@ Velocity = PC / QP => 8 / 1 = 8.
 |Percentual de aderência ao processo| 90% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 66% | RAZOÁVEL|
 |Percentual de histórias entregues por sprints|60%|RAZOÁVEL|
+|Percentual de código testado (APP)| 31% |RUIM|
+|Percentual de código testado (API)| 86% |BOM|
+
+
 ---
 
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
@@ -174,3 +180,4 @@ Velocity = PC / QP => 8 / 1 = 8.
 [Repositório da API]:https://github.com/UnbFeelings/unb-feelings-api
 [Repositório do APP]:https://github.com/UnbFeelings/unb-feelings-web-app
 [Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1
+[coveralls]:https://coveralls.io/github/UnbFeelings/
