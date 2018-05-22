@@ -191,10 +191,10 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de código testado (API)| 0% | RUIM |
 |Complexidade ciclomática (APP) | 159 ||
 |Complexidade ciclomática (API) | 90 ||
-|Número de erros referentes a folha de estilo proposta (APP) | 0 ||
-|Número de erros referentes a folha de estilo proposta (API)* | -- |--
-|Duplicação de código (APP) | 0 |
-|Duplicação de código (API) | 0 |
+|Número de erros referentes a folha de estilo proposta (APP) | 0 | |
+|Número de erros referentes a folha de estilo proposta (API)* | -- |--|
+|Duplicação de código (APP) | 0 | Não há indicador |
+|Duplicação de código (API) | 0 | Não há indicador |
 |Percentual de endpoints documentados| 84%| BOM |
 |Percentual de comentários no código (APP)** | 6.2% (TOTAL) | --|
 |Percentual de comentários no código (API)** | 34% (TOTAL) | -- |
