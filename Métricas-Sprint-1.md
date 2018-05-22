@@ -138,9 +138,9 @@ A porcentagem de duplicação de código foi obtida através da análise realiza
 
 A quantidade de endpoints documentados foi obtida da documentação da [API][Repositório da API] no _Swagger_.
 
-A quantidade total de endpoints foi obtida de maneira X.
+A quantidade total de endpoints foi obtida também no _Swagger_.
 
-[Resultado do percentual de endpoints documentados]
+**PED = QED / QTD * 100 => 38 / 45 * 100 = 84%**
 
 ---
 
