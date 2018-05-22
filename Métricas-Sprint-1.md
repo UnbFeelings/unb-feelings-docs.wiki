@@ -107,7 +107,7 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 
 A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
 
-**A ferramenta reportou uma complexidade ciclomática de 159.**
+**No [Repositório do APP][Repositório do APP] ferramenta reportou uma complexidade ciclomática de 159.**
 
 ---
 
@@ -125,7 +125,7 @@ O número de erros foi obtido através da análise realizada pela ferramenta [es
 
 A porcentagem de duplicação de código foi obtida através da análise realizada pela ferramenta [sonar][sonar].
 
-**Não foram encontrados blocos de código duplicado segundo a análise da ferramenta [sonar][sonar]**.
+**No [Repositório do APP], não foram encontrados blocos de código duplicado segundo a análise da ferramenta [sonar][sonar]**.
 
 ---
 
