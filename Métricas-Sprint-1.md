@@ -99,7 +99,7 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 
 **A cobertura de testes no [Repositório do APP][Repositório do APP] é de 34% na branch master.**
 
-**A cobertura de testes no [Repositório da API][Repositório da API] é de 86% na branch develop, no commit [7cfd9cbc1a][7cfd9cbc1a]**.
+**A cobertura de testes no [Repositório da API][Repositório da API]  não pode ser realizada pois não há ferramenta configurada para relatar a cobertura de testes no commit de [7cfd9cbc1a][7cfd9cbc1a] da branch develop. No entanto, não foi encontrado nenhum teste nos arquivos do repositório, portanto será considerada cobertura 0%.**
 
 ---
 
