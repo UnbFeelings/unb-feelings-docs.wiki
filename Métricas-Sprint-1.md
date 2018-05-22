@@ -68,6 +68,7 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 ---
 
 * **Percentual de métricas coletadas**
+
 A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas][plano de medição] e do [Plano GQM][Plano GQM].
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
