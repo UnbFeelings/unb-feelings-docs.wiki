@@ -146,9 +146,15 @@ A métrica total de percentual de comentários no código foi obtida após a an�
 
 * **Burndown**
 
-O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] e do [Repostório do APP][Repostório do APP].
+O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP].
 
-[Gráfico Burndown]
+**Burndown Repositório APP**
+
+[[images/burndownapp-sprint1.PNG]]
+
+**Burndown Repositório API**
+
+[[images/burndown-sprint1.PNG]]
 
 ---
 
@@ -184,3 +190,4 @@ Velocity = PC / QP => 8 / 1 = 8.
 [Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1
 [coveralls]:https://coveralls.io/github/UnbFeelings/
 [sonar]:https://www.sonarqube.org/
+[eslint]:https://eslint.org/
