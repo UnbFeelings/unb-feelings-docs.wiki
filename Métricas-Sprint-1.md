@@ -200,6 +200,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de comentários no código (API)** | 34% (TOTAL) | -- |
 
 * = Não existe folha de etilo configurada na integração contínua da API.
+
 ** = A coleta destas métricas foi feita de maneira diferente a qual exigida no [Plano GQM]. Por isto, sua análise não foi possível.
 
 ---
