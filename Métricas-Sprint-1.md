@@ -79,6 +79,7 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 * **Percentual de histórias entregues por sprints**
 
 A **quantidade de histórias planejadas** foi retirada do [Planejamento da Sprint][Planejamento da Sprint].
+
 A **quantidade de histórias concluídas** foi retirada do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP].
 
 |Artefato|Concluído?|
@@ -108,6 +109,7 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
 
 **No [Repositório do APP][Repositório do APP] a ferramenta reportou uma complexidade ciclomática de 159.**
+
 **No [Repositório da API], a ferramenta reportou uma complexidade ciclomática de 90.**
 
 ---
@@ -127,6 +129,7 @@ O número de erros foi obtido através da análise realizada pela ferramenta [es
 A porcentagem de duplicação de código foi obtida através da análise realizada pela ferramenta [sonar][sonar].
 
 **No [Repositório do APP], não foram encontrados blocos de código duplicado segundo a análise da ferramenta [sonar]**.
+
 **No [Repositório da API], também não foram encontrados blocos de código duplicado.**
 
 ---
@@ -134,6 +137,7 @@ A porcentagem de duplicação de código foi obtida através da análise realiza
 * **Percentual de endpoints documentados**
 
 A quantidade de endpoints documentados foi obtida da documentação da [API][Repositório da API] no _Swagger_.
+
 A quantidade total de endpoints foi obtida de maneira X.
 
 [Resultado do percentual de endpoints documentados]
@@ -145,6 +149,8 @@ A quantidade total de endpoints foi obtida de maneira X.
 A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta [sonar][Sonar].
 
 **No [Repositório do APP][Repositório do APP], há um total de 1283 linhas de código, sendo 85 a quantidade de linhas comentadas, o que caracteriza um percentual de 6.2% de comentários de código.**
+
+**No [Repositório da API], há um total de 1401 linhas de código, sendo 738 a quantidade de linhas comentadas, o que caracteriza um percentual de 34.05% de comentários de código.**
 
 ---
 
