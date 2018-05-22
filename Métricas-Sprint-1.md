@@ -111,9 +111,9 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 
 A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
 
-**No [Repositório do APP][Repositório do APP] a ferramenta reportou uma complexidade ciclomática de 159.**
+**No [Repositório do APP][Repositório do APP] a ferramenta reportou uma complexidade ciclomática de 159, dividida em 123 métodos, caracterizando uma complexidade de 1.26 por método.**
 
-**No [Repositório da API], a ferramenta reportou uma complexidade ciclomática de 90.**
+**No [Repositório da API], a ferramenta reportou uma complexidade ciclomática de 90, dividida em 55 métodos, caracterizando uma complexidade de 1.63 por método.**
 
 ---
 
@@ -189,8 +189,8 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de histórias entregues por sprints|60%|RAZOÁVEL|
 |Percentual de código testado (APP)| 34% |RUIM|
 |Percentual de código testado (API)| 0% | RUIM |
-|Complexidade ciclomática (APP) | 159 ||
-|Complexidade ciclomática (API) | 90 ||
+|Complexidade ciclomática (APP) | 1.26 | ÓTIMO |
+|Complexidade ciclomática (API) | 1.63 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (APP) | 0 | |
 |Número de erros referentes a folha de estilo proposta (API)* | -- |--|
 |Duplicação de código (APP) | 0 | Não há indicador |
