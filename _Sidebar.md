@@ -41,5 +41,5 @@
 ### Sprint 1
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01)
 * [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1)
-* [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relatório-de-Desempenho-da-Sprint-1)
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-1)
+* [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relatório-de-Desempenho-da-Sprint-1)
