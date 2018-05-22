@@ -175,7 +175,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de aderência ao processo| 90% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 66% | RAZOÁVEL|
 |Percentual de histórias entregues por sprints|60%|RAZOÁVEL|
-|Percentual de código testado (APP)| 31% |RUIM|
+|Percentual de código testado (APP)| 34% |RUIM|
 |Percentual de código testado (API)| 86% |BOM|
 
 
