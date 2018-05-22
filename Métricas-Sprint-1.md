@@ -48,7 +48,7 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 |Revisar|✔|
 |Realizar Retrospectiva|✔|
 
-QPS = 11, QAR = 10; PAP = 10/11 * 100 => 90%
+**QPS = 11, QAR = 10; PAP = 10/11 * 100 => 90%**
 
 ---
 
@@ -63,7 +63,7 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 |Testes de Software|❌|
 |Incremento de Software|✔|
 
-QAP = 3, QAC = 2. PAP = 2/3 * 100 = 66%
+**QAP = 3, QAC = 2. PAP = 2/3 * 100 = 66%**
 
 ---
 
@@ -89,7 +89,7 @@ A **quantidade de histórias concluídas** foi retirada do [Repositório da API]
 |US 04|❌|
 |US 05|✔|
 
-PHE = QHC / QHP * 100 => 3 / 5 * 100 = 60%
+**PHE = QHC / QHP * 100 => 3 / 5 * 100 = 60%**
 
 ---
 
@@ -97,9 +97,9 @@ PHE = QHC / QHP * 100 => 3 / 5 * 100 = 60%
 
 O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua, o [coveralls][coveralls].
 
-A cobertura de testes no [Repositório do APP][Repositório do APP] é de **34%** na branch **master**.
+**A cobertura de testes no [Repositório do APP][Repositório do APP] é de 34% na branch master.**
 
-A cobertura de testes no [Repositório da API][Repositório da API] é de **86%** na branch **HEAD**.
+**A cobertura de testes no [Repositório da API][Repositório da API] é de 86% na branch develop, no commit [7cfd9cbc1a][7cfd9cbc1a]**.
 
 ---
 
@@ -115,9 +115,9 @@ A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar
 
 O número de erros foi obtido através da análise realizada pela ferramenta [eslint][eslint] incluída na integração contínua.
 
-O número de erros encontrados pelo [eslint][eslint] no [Repositório do APP][Repositório do APP] foi **0**.
+**O número de erros encontrados pelo [eslint][eslint] no [Repositório do APP][Repositório do APP] foi 0**.
 
-Não há folha de estilo configurada na integração contínua do [Repositório da API][Repositório da API].
+**Não há folha de estilo configurada na integração contínua do [Repositório da API][Repositório da API]**.
 
 ---
 
@@ -164,7 +164,7 @@ O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] 
 
 O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Ele foi obtido diretamente da [Revisão e Retrospectiva da Sprint].
 
-Velocity = PC / QP => 8 / 1 = 8.
+**Velocity = PC / QP => 8 / 1 = 8**
 
 ---
 
@@ -193,3 +193,4 @@ Velocity = PC / QP => 8 / 1 = 8.
 [coveralls]:https://coveralls.io/github/UnbFeelings/
 [sonar]:https://www.sonarqube.org/
 [eslint]:https://eslint.org/
+[7cfd9cbc1a]:https://github.com/UnbFeelings/unb-feelings-api/tree/7cfd9cbc1a16478e38080a0dc92f43711b5e0695
