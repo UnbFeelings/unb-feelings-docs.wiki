@@ -374,7 +374,7 @@ contrário, volta-se para a etapa de elicitação.
 
 ## 3.1. Atividades do subprocesso de medição e análise
 
-No contexto atual a equipe de processo tb atual como equipe de medição.
+No contexto atual a equipe de processo e equipe de desenvolvimento atual como equipe de medição.
 
 ### 3.1.1. Elaboração do contexto
 
