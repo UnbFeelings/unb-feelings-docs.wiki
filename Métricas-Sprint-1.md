@@ -97,8 +97,9 @@ PHE = QHC / QHP * 100 => 3 / 5 * 100 = 60%
 
 O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua, o [coveralls][coveralls].
 
-A cobertura de testes no [Repositório do APP][Repositório do APP] é de 31%.
-A cobertura de testes no [Repositório da API][Repositório da API] é de 86%.
+A cobertura de testes no [Repositório do APP][Repositório do APP] é de **34%** na branch **master**.
+
+A cobertura de testes no [Repositório da API][Repositório da API] é de **86%** na branch **HEAD**.
 
 ---
 
@@ -112,9 +113,9 @@ A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar
 
 * **Número de erros referentes a folha de estilo proposta**
 
-O número de erros foi obtido através da análise realizada pela ferramenta X incluída na integração contínua.
+O número de erros foi obtido através da análise realizada pela ferramenta [eslint][eslint] incluída na integração contínua.
 
-[Resultado do número de erros]
+O número de erros encontrados pelo [eslint][eslint] no [Repositório do APP][Repositório do APP] foi **0**.
 
 ---
 
