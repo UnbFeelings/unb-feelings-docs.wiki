@@ -117,6 +117,8 @@ O número de erros foi obtido através da análise realizada pela ferramenta [es
 
 O número de erros encontrados pelo [eslint][eslint] no [Repositório do APP][Repositório do APP] foi **0**.
 
+Não há folha de estilo configurada na integração contínua do [Repositório da API][Repositório da API].
+
 ---
 
 * **Duplicação de código**
