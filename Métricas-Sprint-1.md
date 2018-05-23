@@ -87,13 +87,18 @@ A **quantidade de histórias concluídas** foi retirada do [Repositório da API]
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|US 01|✔|
-|US 02|✔|
-|US 03|❌|
-|US 04|❌|
-|US 05|✔|
+|US 01 (backend)|❌|
+|US 01 (frontend)|✔|
+|US 02 (backend)|❌|
+|US 02 (frontend)|✔|
+|US 03 (backend)|❌|
+|US 03 (frontend)|❌|
+|US 04 (backend)|❌|
+|US 04 (frontend)|❌|
+|US 05 (backend)|✔|
+|US 05 (frontend)|❌|
 
-**PHE = QHC / QHP * 100 => 3 / 5 * 100 = 60%**
+**PHE = QHC / QHP * 100 => 3 / 10 * 100 = 30%**
 
 ---
 
@@ -186,7 +191,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de aderência ao processo| 90% | BOM |
 |Percentual de artefatos planejados concluídos por sprint| 66% | RAZOÁVEL |
 |Percentual de métricas coletadas | 92% | BOM |
-|Percentual de histórias entregues por sprints|60%|RAZOÁVEL|
+|Percentual de histórias entregues por sprints|30%|RUIM|
 |Percentual de código testado (APP)| 34% |RUIM|
 |Percentual de código testado (API)| 0% | RUIM |
 |Complexidade ciclomática (APP) | 1.26 | ÓTIMO |
