@@ -207,7 +207,58 @@
 
 ### Benefício 1.2.3 - Feedback da metodologia utilizada
 
-#### Métrica
+#### Métrica 1.2.3.1 - Quantidade de alterações realizadas na metodologia
+
+<table>
+  <tr>
+    <th colspan="2">Quantidade de alterações realizadas na metodologia</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Verificar se a metodologia está adequada a disciplina</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Relação entre o número de problemas apontados pelos alunos por número de alterações implementadas</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>NAI = AIGQA + AIDEV + AIPROC + AIMPS,<BR><BR>
+    Onde:<br><br>
+    NAI = Número de Alterações Implementadas<BR>
+    AIGQA = Alterações Implementadas em GQA<br>
+    AIDEV = Alterações Implementadas em Desenvolvimento<br>
+    AIPROC = Alterações Implementadas em Processo<br>
+    AIMPS = Alterações Implementadas em MPS (Disciplina de forma geral)<br>
+    </td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Após cada troca dos grupos, realizar um levantamento dos pontos negativos a serem melhorados, e após a troca do ciclo fazer o levantamento das mudanças implementadas para o novo ciclo</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Metodologia Adequada: 0-10</li>
+        <li>Metodologia Precisa de Ajustes: 11-20</li>
+        <li>Metodologia Incompatível: 21+</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td></td>
+  </tr>
+</table>
 
 ***
 
