@@ -1,14 +1,9 @@
 # Backlog da Sprint 03
 Data de Início: 22/05/18
+
 Data de Término: 29/05/18
 
 Devido à grande quantidade de dívidas técnicas, a equipe decidiu que não serão alocadas novas histórias de usuário para esta Sprint. Portanto as US’s que deverão ser desenvolvidas são:
-
-* FT02US06 (back e front)
-* FT02US07 (back e front)
-* FT02US08 (back e front)
-* FT02US09 (back e front)
-* FT02US10 (back e front)
 
 ### US 03 - Visualizar publicações de sentimentos de uma disciplina
 Eu, como aluno, desejo visualizar as publicações de sentimentos de uma determinada disciplina, com o objetivo de entender seu impacto nos sentimentos dos alunos.
