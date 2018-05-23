@@ -271,6 +271,6 @@
 #### Métrica 1.3.1.2 - Desempenho avaliado
 
 ### Benefício 1.3.2 - Gerenciamento do Tempo
-
+(Esse não consegui pensar como medir) Jonathan
 #### Métrica
 
