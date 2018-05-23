@@ -6,7 +6,7 @@ Exemplo:
 * _Número da Sprint: 1_
 * _Planejamento da Sprint: [Planejamento]_
 * _Data: 8/05/2018 até 15/05/2018_
-* _Resultados de Coleta de Métricas: [Resultados]_
+* _Resultados de Coleta de Métricas: [Resultados][Métricas]_
 
 #### 2.1.1 Responsáveis
 
@@ -29,10 +29,21 @@ O [Plano GQM] define que o objetivo da realização do GQM do projeto é garanti
 
 Em relação ao que foi entregue durante a semana, um total de 60% das histórias planejadas foram realizadas. Apesar do número não ser ideal, a equipe de desenvolvimento teve grandes avanções em outros requisitos técnicos e na organização do trabalho em geral, apesar destes avanços não estarem descritos no planejamento.
 
+Um grande problema que aconteceu nesta sprint foi a não realização dos testes no produto. Isso impacta diretamente na manutebilidade do código, que é um dos objetivos do GQM do produto. A cobertura de testes, tanto no repositório da API quanto no repositório do APP está abaixo de 40%, considerada **RUIM**. Por isso, deve ser seguida a recomendação descrita no [Plano GQM] que é a refatoração e elaboração dos testes unitários.
+
+Em relação a complexidade ciclomática,  folha de estilo, e duplicação de código, os resultado das métricas trás um resultado considerado **ÓTIMO**. No entanto, é relevante citar que não existe folha de estilo configurada para o repositório da API, de maneira que não foi possível avaliar a métrica de número de erros neste repositório.
+
+A documentação da API está num nível **BOM**. Porém, isto se deve ao fato de que a equipe de desenvolvimento do ciclo 1 realizou à documentação, já que o autor deste relatório foi informado que a atual equipe de desenvolvimento não realizou nenhuma documentação a mais. Portanto, é importante realizar a documentação dos endpoints restantes para a próxima sprint, assim como documentar possíveis novos endpoints.
+
+**Por conta da não realização de testes, mas os bons avanços em relação a requisitos técnicos, o autor deste documento considera **RAZOÁVEL** o desempenho da equipe de desenvolvimento em relação ao produto.**
 
 #### 2.1.2 GQM da Equipe
 
-Deve-se descrever, em texto corrido, as métricas relacionadas à equipe e seus resultados. Se possível, devem ser realizadas comparações com as medições da sprint passada, e o objetivo deve ser descobrir quais podem ter sido as causas da melhora/piora da métrica. Além disso, é importante que o autor sempre tenha em mente as  é importante que o autor sempre tenha em mente as questões do GQM para esta "área", e informe como as métricas respondem à aquela questão na sprint corrente.
+O GQM da equipe busca verificar qual o nível de desempenho da equipe de desenvolvimento na empresa. O gráfico _Burndown_ registra, para este GQM, que todas as entregas que foram realizadas foram feitas nos últimos dias da sprint. Isto pode significar que a equipe não está conseguindo entregar durante a semana, seja pelo fato das histórias serem muito grandes ou porque não é possível trabalhar de maneira periódica. É necessário verificar a fonte deste problema, e, caso sejam as histórias com pontuação elevada, dividí-las para melhor acompanhamento do trabalho.
+
+O velocity não será analisado, já que não existem fatores de comparação de sprints anteriores.
+
+**Como existem poucas métricas do GQM da equipe, e uma delas não foi analisada por falta de base história, o autor resolveu não indicar um parecer final em relação a este GQM**.
 
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM
 [Planejamento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01
