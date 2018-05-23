@@ -15,7 +15,7 @@ Roger Lenke
 |Percentual de aderência ao processo| ✔ | -- |
 |Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
 |Percentual de métricas coletadas| ✔ | -- |
-|Percentual de melhoria de métricas| ✔ | Não existem métricas das releases anteriores, portanto, essa métrica não foi coletada. |
+|Percentual de melhoria de métricas| ✔ | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
 |Percentual de histórias entregues por sprints|✔| -- |
 |Percentual de código testado|✔| -- |
@@ -79,6 +79,11 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 
 ---
 
+* **Percentual de melhoria de métricas**
+
+---
+
+
 * **Percentual de histórias entregues por sprints**
 
 A **quantidade de histórias planejadas** foi retirada do [Planejamento da Sprint][Planejamento da Sprint].
@@ -123,9 +128,9 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 
 A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
 
-**No [Repositório do APP][Repositório do APP] a ferramenta reportou uma complexidade ciclomática de 159, dividida em 123 métodos, caracterizando uma complexidade de 1.26 por método.**
+**No [Repositório do APP][Repositório do APP] a ferramenta reportou uma complexidade ciclomática de 180, dividida em 141 métodos, caracterizando uma complexidade de 1.27 por método.**
 
-**No [Repositório da API], a ferramenta reportou uma complexidade ciclomática de 90, dividida em 55 métodos, caracterizando uma complexidade de 1.63 por método.**
+**No [Repositório da API], a ferramenta reportou uma complexidade ciclomática de 149, dividida em 94 métodos, caracterizando uma complexidade de 1.58 por método.**
 
 ---
 
@@ -163,9 +168,9 @@ A quantidade total de endpoints foi obtida também no _Swagger_.
 
 A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta [sonar][Sonar].
 
-**No [Repositório do APP][Repositório do APP], há um total de 1283 linhas de código, sendo 85 a quantidade de linhas comentadas, o que caracteriza um percentual de 6.2% de comentários de código.**
+**No [Repositório do APP][Repositório do APP], há um total de 1442 linhas de código, sendo 86 a quantidade de linhas comentadas, o que caracteriza um percentual de 5.6% de comentários de código.**
 
-**No [Repositório da API], há um total de 1401 linhas de código, sendo 738 a quantidade de linhas comentadas, o que caracteriza um percentual de 34.05% de comentários de código.**
+**No [Repositório da API], há um total de 1935 linhas de código, sendo 775 a quantidade de linhas comentadas, o que caracteriza um percentual de 28.6% de comentários de código.**
 
 ---
 
