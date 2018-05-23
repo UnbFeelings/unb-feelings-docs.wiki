@@ -38,6 +38,8 @@
 * [Backlog da Release 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-1)
 * [Backlog da Release 2](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2)
 
+## Release 2
+
 ### Sprint 1
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01)
 * [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1)
