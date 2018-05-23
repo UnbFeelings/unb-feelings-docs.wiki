@@ -44,8 +44,57 @@
 
 ### Benefício 1.2.1 - Satisfação da Alta Gerência
 
-#### Métrica
+#### Métrica 1.2.1.1 - Avaliação das apresentações parciais
 
+<table>
+  <tr>
+    <th colspan="2">Avaliação das apresentações parciais</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Garantir que os alunos alcancem os objetivos esperados na realização das atividades solicitadas pela alta gerência</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Durante cada ciclo as esquipes possuem atividades específicas que são solicitadas pela alta gerência, tais atividades colaboram para a construção do conhecimento necessário para a disciplina. Dessa forma sua devida realização colabora para o aprendizado da equipe.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>
+    NAP = 1 - (0.15*TIA),<BR><BR>
+    Onde:<br><br>
+    NAP = Notas de Apresentação Parcial<BR>
+    TIA = Tópicos Insatisfatórios Apontados<br>
+    </td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Após a realização de cada apresentação, ou conversa com a alta gerência deve ser solicitado o parecer a respeito do resultado alcançado pela equipe.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Muito Satisfeito: 75% ~ 100%</li>
+        <li>Satisfeito: 60% ~ 75%</li>
+        <li>Insatisfeito: 40% ~ 60%</li>
+        <li>Muito Insatisfeito: 0% ~ 40%</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Avaliar os pontos indicados e priorizar os mais relevantes para a atividade de corrigi-los, caso seja possível realizar uma nova apresentação, se não apenas realizar as melhorias e/ou correções necessárias para que o produto final de trabalho tenha um resultado mais positivo.</td>
+  </tr>
+</table>
 
 ### Benefício 1.2.2 - Satisfação do Cliente
 
