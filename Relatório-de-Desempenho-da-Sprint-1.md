@@ -27,7 +27,7 @@ Em relação às métricas, foram coletadas 92% do que foi planejado. Este núme
 
 O [Plano GQM] define que o objetivo da realização do GQM do projeto é garantir que o software atenda as necessidades do cliente, além de garantir a manutenabilidade do código. Apesar deste objetivo só poder ser bem definido com o fim da release, ainda é possível analisar o sucesso da equipe em direção a ele.
 
-Em relação ao que foi entregue durante a semana, um total de 60% das histórias planejadas foram realizadas. Apesar do número não ser ideal, a equipe de desenvolvimento teve grandes avanções em outros requisitos técnicos e na organização do trabalho em geral, apesar destes avanços não estarem descritos no planejamento.
+Em relação ao que foi entregue durante a semana, um total de 30% das histórias planejadas foram realizadas. Apesar do número não ser ideal, a equipe de desenvolvimento teve grandes avanções em outros requisitos técnicos e na organização do trabalho em geral, apesar destes avanços não estarem descritos no planejamento.
 
 Um grande problema que aconteceu nesta sprint foi a não realização dos testes no produto. Isso impacta diretamente na manutebilidade do código, que é um dos objetivos do GQM do produto. A cobertura de testes, tanto no repositório da API quanto no repositório do APP está abaixo de 40%, considerada **RUIM**. Por isso, deve ser seguida a recomendação descrita no [Plano GQM] que é a refatoração e elaboração dos testes unitários.
 
