@@ -192,7 +192,7 @@ O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] 
 
 O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Ele foi obtido diretamente da [Revisão e Retrospectiva da Sprint].
 
-**Velocity = PC / QP => 8 / 1 = 8**
+**Velocity = PC / QP => 9**
 
 ---
 
