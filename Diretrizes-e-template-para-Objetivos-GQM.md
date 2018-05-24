@@ -2,7 +2,7 @@
 No GQM as métricas devem responder questões relacionadas aos objetivos estratégicos da organização.
 A resposta a essas questões deve auxiliar no processo de tomada de decisões e estabelecimento de estratégias da empresa.
 
-o processo de definição de objetivos é crítico para a aplicação bem-sucedida da abordagem GQM [1].
+"O processo de definição de objetivos é crítico para a aplicação bem-sucedida da abordagem GQM" [1].
 Segundo Basili, um objetivo têm três coordenadas:
 - __Problema__
 - __Objeto__
@@ -36,4 +36,4 @@ A linha seguinte trata de identificar o ponto de vista do objetivo, o interessad
 E a última, diz respeito ao ambiente da medição, e especifica o projeto, organização ou departamento.
 
 >## Referências
-[1] Basili V., Caldeira G., Rombach H. D, Goal Question Metric Paradigm, Encyclopedia of Software Engineering
+[1] BASILI, V. R.; CALDEIRA, G.; ROMBACH, H. D. Goal question metricparadigm. 1994.
