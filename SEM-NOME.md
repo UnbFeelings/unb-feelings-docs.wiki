@@ -34,7 +34,7 @@
 
 ### Benefício 1.1.1 - Cooperação entre os alunos
 
-#### Métrica
+#### Métrica 1.1.1.1 - Visão individual da equipe
 
 
 ***
@@ -266,11 +266,62 @@
 
 ### Benefício 1.3.1 - Satisfação dos alunos
 
-#### Métrica 1.3.1.1 - Número de _issues_ completadas
+#### Métrica 1.3.1.1 - Sentimento Estudantil
 
 #### Métrica 1.3.1.2 - Desempenho avaliado
 
-### Benefício 1.3.2 - Gerenciamento do Tempo
-(Esse não consegui pensar como medir) Jonathan
-#### Métrica
+<table>
+  <tr>
+    <th colspan="2">Desempenho Avaliado</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Verificar a satisfação dos alunos quanto ao desempenho avaliado pelos gestores.</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>É o preenchimento de formulário online para verificar qual a nota que a equipe recebeu, o quão correta foi essa nota, o quanto o aluno percebeu que contribuiu ao projeto e se a avaliação foi coerente.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>DA = NT,<BR><BR>
+    Onde: <br><br>
+     * <BR>
+     * <br>
+     * <br>
+    * <br>
+     * <br>
+    </td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Após coletar essa métrica e avaliar quão discrepante são os desempenhos avaliados e auto avaliação, realizar reuniões para entender formas de melhorar a nota, quais tarefas foram mais difíceis de serem realizadas, a origem das dificuldades, e priorizar mudanças de atitude das equipes.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td></td>
+  </tr>
+</table>
+
+### Benefício 1.3.2 - Visão Macro do Projeto
+
+#### Métrica 1.3.2.1 - Quantidade de Não-conformidades
 
