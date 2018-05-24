@@ -1,6 +1,6 @@
 # Métricas para visualização de melhoria de Processo
-![IMAGEM AQUI]()
--> draw.io
+
+![rastreabilidade](images/rastreabilidade.png)
 
 ## Estímulo
 
