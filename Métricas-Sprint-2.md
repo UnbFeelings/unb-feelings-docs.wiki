@@ -38,19 +38,21 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 | Atividade | Realizada? |
 |:--:|:--:|
-|Elicitar Requisitos||
-|Analisar Requisitos||
-|Refinar Requisitos||
-|Documentar Requisitos||
-|Validar Requisitos||
-|Planejar Sprint||
-|Desenvolver||
-|Testar||
-|Realizar reunião com a equipe||
-|Revisar||
-|Realizar Retrospectiva||
+|Elicitar Requisitos*|✔|
+|Analisar Requisitos|✔|
+|Refinar Requisitos|✔|
+|Documentar Requisitos|✔|
+|Validar Requisitos*|✔|
+|Planejar Sprint|✔|
+|Desenvolver|✔|
+|Testar|✔|
+|Realizar reunião com a equipe|✔|
+|Revisar|✔|
+|Realizar Retrospectiva|✔|
 
-**QPS = 11, QAR = 10; PAP = 10/11 * 100 => 90%**
+* A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade. 
+
+**QPS = 11, QAR = 11; PAP = 11/11 * 100 => 100%**
 
 ---
 
@@ -61,11 +63,11 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|Backlog da Sprint||
-|Testes de Software||
-|Incremento de Software||
+|Backlog da Sprint|✔|
+|Testes de Software|✔|
+|Incremento de Software|✔|
 
-**QAP = 3, QAC = 2. PAP = 2/3 * 100 = 66%**
+**QAP = 3, QAC = 3. PAP = 3/3 * 100 = 100%**
 
 ---
 
@@ -75,7 +77,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 13 métricas, de maneira que 12 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 12/13 * 100 = 92%.**
+**No total, foi planejada a coleta de 13 métricas, de maneira que 13 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 13/13 * 100 = 100%.**
 
 ---
 
@@ -92,25 +94,25 @@ A **quantidade de histórias concluídas** foi retirada do [Repositório da API]
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|US 01 (backend)||
-|US 02 (backend)||
-|US 03 (backend)||
-|US 03 (frontend)||
-|US 04 (backend)||
-|US 04 (frontend)||
-|US 05 (frontend)||
-|US 06 (backend)||
-|US 06 (frontend)||
-|US 07 (backend)||
-|US 07 (frontend)||
-|US 08 (backend)||
-|US 08 (frontend)||
-|US 09 (backend)||
-|US 09 (frontend)||
-|US 010 (backend)||
-|US 010 (frontend)||
+|US 01 (backend)|✔|
+|US 02 (backend)|✔|
+|US 03 (backend)|❌|
+|US 03 (frontend)|✔|
+|US 04 (backend)|✔|
+|US 04 (frontend)|❌|
+|US 05 (frontend)|❌|
+|US 06 (backend)|❌|
+|US 06 (frontend)|❌|
+|US 07 (backend)|❌|
+|US 07 (frontend)|❌|
+|US 08 (backend)|❌|
+|US 08 (frontend)|❌|
+|US 09 (backend)|❌|
+|US 09 (frontend)|❌|
+|US 010 (backend)|❌|
+|US 010 (frontend)|❌|
 
-**PHE = QHC / QHP * 100 => 3 / 5 * 100 = 60%**
+**PHE = QHC / QHP * 100 => 4 / 17 * 100 = 23.52%**
 
 ---
 
@@ -200,10 +202,11 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|  |  |
-|Percentual de artefatos planejados concluídos por sprint|  | |
-|Percentual de métricas coletadas |  | |
-|Percentual de histórias entregues por sprints|||
+|Percentual de aderência ao processo| 100% | ÓTIMO |
+|Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
+|Percentual de métricas coletadas | 100% | ÓTIMO |
+|Percentual de melhoria de métricas|||
+|Percentual de histórias entregues por sprints| 23.52%| RUIM |
 |Percentual de código testado (APP)| 38% | RUIM |
 |Percentual de código testado (API)| 86% | BOM |
 |Complexidade ciclomática (APP) | 1.27 | ÓTIMO |
