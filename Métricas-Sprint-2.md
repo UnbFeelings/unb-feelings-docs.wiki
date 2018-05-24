@@ -204,17 +204,17 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de artefatos planejados concluídos por sprint|  | |
 |Percentual de métricas coletadas |  | |
 |Percentual de histórias entregues por sprints|||
-|Percentual de código testado (APP)|  ||
-|Percentual de código testado (API)|  |  |
-|Complexidade ciclomática (APP) |  |  |
-|Complexidade ciclomática (API) |  | |
-|Número de erros referentes a folha de estilo proposta (APP) |  | |
+|Percentual de código testado (APP)| 38% | RUIM |
+|Percentual de código testado (API)| 86% | BOM |
+|Complexidade ciclomática (APP) | 1.27 | ÓTIMO |
+|Complexidade ciclomática (API) | 1.58 | ÓTIMO |
+|Número de erros referentes a folha de estilo proposta (APP) | 0 | |
 |Número de erros referentes a folha de estilo proposta (API)* | -- |--|
 |Duplicação de código (APP) | 0 | Não há indicador |
 |Duplicação de código (API) | 0 | Não há indicador |
 |Percentual de endpoints documentados| | |
-|Percentual de comentários no código (APP)** |  (TOTAL) | --|
-|Percentual de comentários no código (API)** | (TOTAL) | -- |
+|Percentual de comentários no código (APP)** | 5.6% (TOTAL) | --|
+|Percentual de comentários no código (API)** | 28.6% (TOTAL) | -- |
 
 * = Não existe folha de etilo configurada na integração contínua da API.
 
