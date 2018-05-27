@@ -83,6 +83,20 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 
 * **Percentual de melhoria de métricas**
 
+|Percentual de aderência ao processo|90%|100%|
+|Percentual de artefatos planejados concluídos por sprint|66%|100%|
+|Percentual de métricas coletadas|92%|100%|
+|Percentual de melhoria de métricas|--|X|
+|Percentual de código testado (API)|0%|86.832%|
+|Complexidade Ciclomática (APP)|1.26|1.27|
+|Complexidade Ciclomática (API)|1.63|1.58|
+|Número de erros referentes a folha de estilo proposta|0%|0%|
+|Duplicação de código (APP)|0%|0%|
+|Duplicação de código (API)|0%|0%|
+|Percentual de endpoints documentados|84%|87.5%|
+|Burndown|--|--|
+|Velocity|8|9|
+
 ---
 
 
