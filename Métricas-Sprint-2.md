@@ -162,7 +162,7 @@ A quantidade de endpoints documentados foi obtida da documentação da [API][Rep
 
 A quantidade total de endpoints foi obtida também no _Swagger_.
 
-**PED = QED / QTD * 100 => 38 / 45 * 100 = 84%**
+**PED = QED / QTD * 100 => 21 / 24* 100 = 87.5%**
 
 ---
 
