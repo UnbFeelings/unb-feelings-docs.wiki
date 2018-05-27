@@ -88,10 +88,14 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 
 * **Percentual de melhoria de métricas**
 
+As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na tabela abaixo. As métricas não citadas ou não melhoraram, ou se mantiveram ruins.
+
+|Métrica|Valor Sprint Anterior| Valor Atual|
+|:--:|:--:|:--:|
 |Percentual de aderência ao processo|90%|100%|
 |Percentual de artefatos planejados concluídos por sprint|66%|100%|
 |Percentual de métricas coletadas|92%|100%|
-|Percentual de melhoria de métricas|--|X|
+|Percentual de melhoria de métricas|--|72.2%|
 |Percentual de código testado (API)|0%|86.832%|
 |Complexidade Ciclomática (APP)|1.26|1.27|
 |Complexidade Ciclomática (API)|1.63|1.58|
@@ -102,7 +106,7 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 |Burndown|--| Entregas ao longo da semana|
 |Velocity|8|9|
 
-
+PMM = QMM / QTM * 100 => (13/18) * 100 = 72.2%
 
 ---
 
