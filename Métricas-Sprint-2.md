@@ -18,12 +18,17 @@ Roger Lenke
 |Percentual de melhoria de métricas| ✔ | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
 |Percentual de histórias entregues por sprints|✔| -- |
-|Percentual de código testado|✔| -- |
-|Complexidade Ciclomática|✔| -- |
-|Número de erros referentes a folha de estilo proposta|✔| -- |
-|Duplicação de código|✔| -- |
+|Percentual de código testado (APP)|✔| -- |
+|Percentual de código testado (API)|✔| -- |
+|Complexidade Ciclomática (APP) |✔| -- |
+|Complexidade Ciclomática (API)|✔| -- |
+|Número de erros referentes a folha de estilo proposta (APP)|✔| -- |
+|Número de erros referentes a folha de estilo proposta (API)|✔| -- |
+|Duplicação de código (APP)|✔| -- |
+|Duplicação de código (API)|✔| -- |
 |Percentual de endpoints documentados |✔| -- |
-|Percentual de comentários no código* |✔| -- |
+|Percentual de comentários no código* (APP)|✔| -- |
+|Percentual de comentários no código* (API)|✔| -- |
 |Burndown|✔| -- |
 |Velocity|✔| -- |
 
@@ -77,7 +82,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 13 métricas, de maneira que 13 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 13/13 * 100 = 100%.**
+**No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 18/18 * 100 = 100%.**
 
 ---
 
@@ -94,8 +99,10 @@ A **quantidade de métricas coletadas** foi retirada deste documento.
 |Duplicação de código (APP)|0%|0%|
 |Duplicação de código (API)|0%|0%|
 |Percentual de endpoints documentados|84%|87.5%|
-|Burndown|--|--|
+|Burndown|--| Entregas ao longo da semana|
 |Velocity|8|9|
+
+
 
 ---
 
