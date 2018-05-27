@@ -207,7 +207,7 @@ O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] 
 
 **Burndown Repositório APP**
 
-[[images/bapp-sprint2bapi-sprint2.PNG]]
+[[images/bapp-sprint2.PNG]]
 
 **Burndown Repositório API**
 
@@ -230,17 +230,17 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de aderência ao processo| 100% | ÓTIMO |
 |Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
 |Percentual de métricas coletadas | 100% | ÓTIMO |
-|Percentual de melhoria de métricas|||
+|Percentual de melhoria de métricas| 72.5% | BOM|
 |Percentual de histórias entregues por sprints| 23.52%| RUIM |
 |Percentual de código testado (APP)| 38% | RUIM |
 |Percentual de código testado (API)| 86% | BOM |
 |Complexidade ciclomática (APP) | 1.27 | ÓTIMO |
 |Complexidade ciclomática (API) | 1.58 | ÓTIMO |
-|Número de erros referentes a folha de estilo proposta (APP) | 0 | |
+|Número de erros referentes a folha de estilo proposta (APP) | 0 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (API)* | -- |--|
 |Duplicação de código (APP) | 0 | Não há indicador |
 |Duplicação de código (API) | 0 | Não há indicador |
-|Percentual de endpoints documentados| | |
+|Percentual de endpoints documentados| 87.5% | BOM |
 |Percentual de comentários no código (APP)** | 5.6% (TOTAL) | --|
 |Percentual de comentários no código (API)** | 28.6% (TOTAL) | -- |
 
