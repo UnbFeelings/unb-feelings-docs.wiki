@@ -187,7 +187,7 @@ A quantidade de endpoints documentados foi obtida da documentação da [API][Rep
 
 A quantidade total de endpoints foi obtida também no _Swagger_.
 
-**PED = QED / QTD * 100 => 21 / 24* 100 = 87.5%**
+<b>PED = QED / QTD * 100 => 21 / 24* 100 = 87.5%</b>
 
 ---
 
@@ -244,7 +244,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de comentários no código (APP)** | 5.6% (TOTAL) | --|
 |Percentual de comentários no código (API)** | 28.6% (TOTAL) | -- |
 
-* = Não existe folha de etilo configurada na integração contínua da API.
+\* = Não existe folha de etilo configurada na integração contínua da API.
 
 ** = A coleta destas métricas foi feita de maneira diferente a qual exigida no [Plano GQM]. Por isto, sua análise não foi possível.
 
