@@ -1,4 +1,4 @@
-## 1. Relatório de Desempenho da Sprint 1
+## 1. Relatório de Desempenho da Sprint 2
 
 ### 1.1 Identificadores da Sprint
 
@@ -33,7 +33,7 @@ Em relação ao que foi entregue durante a semana, um total de 23.52% das histó
 
 Nesta sprint, foram realizados vários testes unitários no repositório da [api], o que torna o objetivo relacionado a manutenabilidade mais próximo. No total, a cobertura passou de 0% para 86%, o que é um grande salto. A cobertura no repositório do [app] continua muito baixa, então, se recomenda que se faça um esforço maior neste lado do sistema em relação a refatoração e elaboração dos testes unitários.
 
-Em relação a complexidade ciclomática,  folha de estilo, e duplicação de código, os resultado das métricas trás um resultado considerado **ÓTIMO**. No entanto, é relevante citar que **ainda não existe **folha de estilo configurada para o repositório da API, de maneira que não foi possível avaliar a métrica de número de erros neste repositório.
+Em relação a complexidade ciclomática,  folha de estilo, e duplicação de código, os resultado das métricas trás um resultado considerado **ÓTIMO**. No entanto, é relevante citar que **ainda não existe** folha de estilo configurada para o repositório da API, de maneira que não foi possível avaliar a métrica de número de erros neste repositório.
 
 A documentação da API está num nível **BOM**, apresentando melhoria em relação a sprint anterior. Alguns endpoints foram removidos, de maneira que o percentual total de documentação aumentou. No entanto, ainda é necessário realizar a documentação de alguns endpoints, que não são documentados desde o ciclo 1.
 
