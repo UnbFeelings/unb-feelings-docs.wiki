@@ -492,6 +492,6 @@ Métrica relatada no seguinte < link > .
 
 Métrica relatada no seguinte < link > .
 
-#### Métrica 1.4.1.2 - Percentual de pontos concluidos
+#### Métrica 1.4.1.3 - Percentual de pontos concluidos
 
 Métrica relatada no seguinte < link > .
