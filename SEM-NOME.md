@@ -87,6 +87,7 @@
   </tr>
 </table>
 
+***
 
 ## Necessidade 1.2 - Garantia da entrega do Produto
 
@@ -310,6 +311,28 @@
 
 ***
 
+## Necessidade 1.3 - Qualidade do Produto
+
+### Benefício 1.3.1 - Manutenibilidade
+
+#### Métrica 1.3.1.1 - Número de erros referentes a folha de estilo 
+
+Métrica relatada no seguinte < link > .
+
+#### Métrica 1.3.1.2 - Complexidade ciclomática
+
+Métrica relatada no seguinte < link > .
+
+#### Métrica 1.3.1.3 - Percentual de métricas coletadas
+
+Métrica relatada no seguinte < link > .
+
+#### Métrica 1.3.1.4 - Duplicação decódigo
+
+Métrica relatada no seguinte < link > .
+
+***
+
 ## Necessidade 1.4 - Controle e Acompanhamento do Projeto
 
 ### Benefício 1.4.1 - Satisfação dos alunos
@@ -464,3 +487,11 @@
     <td>Avaliar o que está acontecendo caso a métrica não diminua ou aumente, tentando propor melhorias no processo para que seja sanada essas não-conformidades.</td>
   </tr>
 </table>
+
+#### Métrica 1.4.1.2 - Percentual de métricas coletadas
+
+Métrica relatada no seguinte < link > .
+
+#### Métrica 1.4.1.2 - Percentual de pontos concluidos
+
+Métrica relatada no seguinte < link > .
