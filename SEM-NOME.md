@@ -310,11 +310,11 @@
 
 ***
 
-## Necessidade 1.3 - Controle e Acompanhamento do Projeto
+## Necessidade 1.4 - Controle e Acompanhamento do Projeto
 
-### Benefício 1.3.1 - Satisfação dos alunos
+### Benefício 1.4.1 - Satisfação dos alunos
 
-#### Métrica 1.3.1.1 - Sentimento Estudantil
+#### Métrica 1.4.1.1 - Sentimento Estudantil
 
 <table>
   <tr>
@@ -366,7 +366,7 @@
   </tr>
 </table>
 
-#### Métrica 1.3.1.2 - Desempenho avaliado
+#### Métrica 1.4.1.2 - Desempenho avaliado
 
 <table>
   <tr>
@@ -419,9 +419,9 @@
   </tr>
 </table>
 
-### Benefício 1.3.2 - Visão Macro do Projeto
+### Benefício 1.4.2 - Visão Macro do Projeto
 
-#### Métrica 1.3.2.1 - Quantidade de Não-conformidades
+#### Métrica 1.4.2.1 - Quantidade de Não-conformidades
 
 <table>
   <tr>
