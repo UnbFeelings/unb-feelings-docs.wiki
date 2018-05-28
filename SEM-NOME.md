@@ -423,3 +423,44 @@
 
 #### Métrica 1.3.2.1 - Quantidade de Não-conformidades
 
+<table>
+  <tr>
+    <th colspan="2">Quantidade de Não-conformidades</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Avaliação e acompanhamento da situação de falhas encontradas no projeto</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>A equipe de GQA, é responsável por apontar as não-conformidades do projeto, e através desa coleta poderá ser possível verificar a quantidade de não-conformidades para saber como está o andamento do projeto e onde deve-se haver um esforço para melhora.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>
+        Será composto do somatório de todas as não-conformidades encontradas.
+    </td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Levantamento através da análise feito pela equipe de GQA de quantas não-conformidades foram encontradas</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+        Serão levadas em consideração a quantidade de não-conformidades que foram encontradas, tendo em vista que o ideal é está métrica sempre estar menor a cada coleta, mostrando um engajamento da equipe em resolver as não conformidades e seguir o que foi planejado.
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Avaliar o que está acontecendo caso a métrica não diminua ou aumente, tentando propor melhorias no processo para que seja sanada essas não-conformidades.</td>
+  </tr>
+</table>
