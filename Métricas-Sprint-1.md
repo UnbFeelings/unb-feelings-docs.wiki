@@ -178,9 +178,11 @@ O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] 
 
 * **Velocity**
 
-O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Ele foi obtido diretamente da [Revisão e Retrospectiva da Sprint].
+O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Ele foi obtido diretamente dos repositórios da [api][Repositório da API] e do [app][Repositório do APP]. **PC** representa a quantidade de pontos concluídos até aquela sprint, e **QP** representa o número de sprints.
 
 **Velocity = PC / QP => 8 / 1 = 8**
+
+[[images/velsprint1.PNG]]
 
 ---
 
