@@ -2,6 +2,20 @@
 
 ![rastreabilidade](images/rastreabilidade.png)
 
+## Análise das propostas de melhoria
+
+**Pareamento**:
+
+**Papéis**:
+
+**Reestruturação do GQM**:
+
+**Integração Contínua**:
+
+**Padronização de código**
+
+**Pareamento**:
+
 ## Estímulo
 
 <table>
