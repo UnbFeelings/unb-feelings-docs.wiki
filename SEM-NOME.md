@@ -37,7 +37,55 @@
 #### Métrica 1.1.1.1 - Visão individual da equipe
 
 
-***
+<table>
+  <tr>
+    <th colspan="2">Visão individual da equipe</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Avaliação e acompanhamento da participação dos alunos</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Cada equipe seja GQA, Processo e Desenvolvimento possui organização interna. Assim, essa métrica é responsável por resumir a visão individual de cada membro sobre sua própria equipe.</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>
+        Será computado a frequência de cada valor da escala na totalidade de perguntas de formulário a ser realizado por cada membro da equipe.
+    </td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>1 - Péssimo    2 - Ruim    3 - Regular    4 - Bom     5 - Excelente</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Criação e aplicação de um formulário de perguntas em escala de 1 a 5 que deve ser realizado por toda a turma, porém dividida em suas respectivas equipes.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+        Serão levadas em consideração a posição da equipe em um patamar caso obtenha mais de 20% de frequência nele. Exemplo:
+     <ul>
+        <li> 5 - Excelente: 30%</li>
+        <li>4 - Bom: 20%</li>
+        <li>3 - Regular: 15%</li>
+        <li>2 - Ruim: 15%</li>
+        <li>1 - Péssimo: 20%</li>
+     </ul>
+     Análise: a equipe se encontra em maioria em um patamar excelente, porém ressaltam-se aspectos em nível bom e péssimo que devem ser monitorados.
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Avaliar os pontos considerados de péssimo a regular pela equipe e documentar quais seriam as causas desses problemas.</td>
+  </tr>
+</table>
 
 
 ## Necessidade 1.2 - Garantia da entrega do Produto
