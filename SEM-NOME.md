@@ -317,19 +317,19 @@
 
 #### Métrica 1.3.1.1 - Número de erros referentes a folha de estilo 
 
-Métrica relatada no seguinte < link > .
+Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#23-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
 
 #### Métrica 1.3.1.2 - Complexidade ciclomática
 
-Métrica relatada no seguinte < link > .
+Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#23-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
 
 #### Métrica 1.3.1.3 - Percentual de métricas coletadas
 
-Métrica relatada no seguinte < link > .
+Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#13-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
 
-#### Métrica 1.3.1.4 - Duplicação decódigo
+#### Métrica 1.3.1.4 - Duplicação de código
 
-Métrica relatada no seguinte < link > .
+Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#23-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
 
 ***
 
@@ -490,8 +490,55 @@ Métrica relatada no seguinte < link > .
 
 #### Métrica 1.4.1.2 - Percentual de métricas coletadas
 
-Métrica relatada no seguinte < link > .
+Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#23-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
 
 #### Métrica 1.4.1.3 - Percentual de pontos concluidos
 
-Métrica relatada no seguinte < link > .
+<table>
+  <tr>
+    <th colspan="2">Percentual de pontos entregues por sprints</th>
+  </tr>
+  <tr>
+    <th>Objetivo de Medição</th>
+    <td>Avaliação e acompanhamento da situação de falhas encontradas no projeto</td>
+  </tr>
+  <tr>
+    <th>Descrição</th>
+    <td>Calcula a razão entre pontos concluídos e pontos planejados por sprint</td>
+  </tr>
+  <tr>
+    <th>Fórmula</th>
+    <td>PES = (QPC/QPP) * 100,<br><br>
+    Onde:<br><br>
+    PES = percentual de pontos entregues por sprints<br>
+    QPC = a quantidade de pontos concluídos<br>     QPP = a quantidade de pontos planejados<br></br>
+    </td>
+  </tr>
+  <tr>
+    <th>Escala</th>
+    <td>Racional</td>
+  </tr>
+  <tr>
+    <th>Coleta</th>
+    <td>Responsável: Equipe de medição</td>
+  </tr>
+  <tr>
+    <th>Procedimento</th>
+    <td>Reunião de planejamento de sprint, avaliar a quantidade de pontos não concluídos.</td>
+  </tr>
+  <tr>
+    <th>Análise</th>
+    <td>
+      <ul>
+        <li>Ótimo: 100%</li>
+        <li>Bom: 70% ~ 99%</li>
+        <li>Regular: 50% ~ 69%</li>
+        <li>Ruim: 0% ~ 49%</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th>Providência</th>
+    <td>Verificar a quantidade de pontos não concluídos por _sprint_ para melhor se adequar o planejamento de sprints futuras.</td>
+  </tr>
+</table>
