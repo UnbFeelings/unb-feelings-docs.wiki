@@ -249,7 +249,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Duplicação de código (APP) | 0 | Não há indicador |
 |Duplicação de código (API) | 0 | Não há indicador |
 |Percentual de endpoints documentados| 87.5% | BOM |
-|Percentual de comentários no código (APP)** | 50.36% (MÉDIA)| --*** |
+|Percentual de comentários no código (APP)** | 4.68% (MÉDIA)| RUIM |
 |Percentual de comentários no código (API)** | 50.36% (MÉDIA)| Não há indicador para essa porcentagem |
 
 \* = Não existe folha de etilo configurada na integração contínua da API.
