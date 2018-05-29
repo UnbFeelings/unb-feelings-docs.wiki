@@ -156,9 +156,9 @@ A quantidade total de endpoints foi obtida também no _Swagger_.
 
 A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta [sonar][Sonar].
 
-**No [Repositório do APP][Repositório do APP], há um total de 1283 linhas de código, sendo 85 a quantidade de linhas comentadas, o que caracteriza um percentual de 6.2% de comentários de código.**
-
-**No [Repositório da API], há um total de 1401 linhas de código, sendo 738 a quantidade de linhas comentadas, o que caracteriza um percentual de 34.05% de comentários de código.**
+|Projeto|Pull Request | Linhas de Código | Linhas de Comentário|Porcentagem |
+|:--:|:--:|:--:|:--:|:--:
+|API|7cfd9|1290|737|57.13%|
 
 ---
 
@@ -204,11 +204,9 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Duplicação de código (API) | 0 | Não há indicador |
 |Percentual de endpoints documentados| 84%| BOM |
 |Percentual de comentários no código (APP)** | 6.2% (TOTAL) | --|
-|Percentual de comentários no código (API)** | 34% (TOTAL) | -- |
+|Percentual de comentários no código (API)** | 57.13% | Não existe indicador para esta porcentagem |
 
 * = Não existe folha de etilo configurada na integração contínua da API.
-
-** = A coleta destas métricas foi feita de maneira diferente a qual exigida no [Plano GQM]. Por isto, sua análise não foi possível.
 
 ---
 
