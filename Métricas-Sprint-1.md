@@ -206,7 +206,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Percentual de comentários no código (APP) | 4.90%  | RUIM |
 |Percentual de comentários no código (API) | 57.13% | Não existe indicador para esta porcentagem |
 
-* = Não existe folha de etilo configurada na integração contínua da API.
+\* = Não existe folha de etilo configurada na integração contínua da API.
 
 ---
 
