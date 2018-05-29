@@ -159,7 +159,7 @@ A métrica total de percentual de comentários no código foi obtida após a an�
 |Projeto|Pull Request | Linhas de Código | Linhas de Comentário|Porcentagem |
 |:--:|:--:|:--:|:--:|:--:
 |API|7cfd9|1290|737|57.13%|
-
+|APP|61d07|1265|62|4.90%|
 ---
 
 * **Burndown**
@@ -203,7 +203,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 |Duplicação de código (APP) | 0 | Não há indicador |
 |Duplicação de código (API) | 0 | Não há indicador |
 |Percentual de endpoints documentados| 84%| BOM |
-|Percentual de comentários no código (APP)** | 6.2% (TOTAL) | --|
+|Percentual de comentários no código (APP)** | 4.90%  | RUIM |
 |Percentual de comentários no código (API)** | 57.13% | Não existe indicador para esta porcentagem |
 
 * = Não existe folha de etilo configurada na integração contínua da API.
