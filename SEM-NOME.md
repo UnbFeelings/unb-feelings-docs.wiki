@@ -2,19 +2,22 @@
 
 ![rastreabilidade](images/rastreabilidade.png)
 
-## Análise das propostas de melhoria
+## Evidências da proposta de melhoria
 
-**Pareamento**:
+**Reunião diária**: O principal objetivo a reunião diária é o acompanhamento de riscos do projeto, assim o foco é sobre o controle e acompanhamento do projeto. Uma das evidências produzidas é a entrega dos pontos planejados ao final da sprint, onde o scrum master deve agir sobre os riscos, além disso, há a possibilidade de difusão de conhecimento durante a reunião diária, uma vez que é provável que a solução de um problema enfrentado por algum dos membros possa ser do conhecimento de outro membro.
 
-**Papéis**:
+**Papéis**: A atribuição de responsabilidades é muito importante para que se possa realizar uma atividade. Dessa forma, a definição de papéis ajuda no controle e acompanhamento do projeto dando uma visão maior sobre o que está sendo feito. Uma das métricas que podem deixar mais transparente o projeto é a porcentagem de pontos concluídos por iteração. Por exemplo:
+* A responsabilidade do scrum master é tirar empecilhos para maximizar o valor entregue pelo time.
+* O time deve utilizar da sua experiência para que seja possível o desenvolvimento dos itens de backlog priorizados durante o planejamento da sprint. 
+Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante a sprint.
 
-**Reestruturação do GQM**:
+**Reestruturação do GQM**: A reestruturação do GQM contribui, assim como as mudanças anteriores, para o monitoramento e controle do projeto, além disso auxilia também na qualidade do projeto. Uma das métricas que estão relacionadas com a reestruturação do GQM é a porcentagem de métricas coletadas, que é a razão entre as métricas coletadas sobre as métricas planejadas. Isso colabora para que se possa ter visualização geral do projeto e identificação de pontos de melhoria.
 
-**Integração Contínua**:
+**Integração Contínua**: -
 
-**Padronização de código**
+**Padronização de código**: A padronização gera um melhor entendimento do código fonte. Assim a padronização do código está atrelada a qualidade do código em relação a manutenibilidade do códigoque pode ser medico através da métrica do número de erros referentes à folha de estilo. 
 
-**Pareamento**:
+**Pareamento**: Dentre os objetivos do pareamento destacam-se simplicidade de código, decrescimo da quantidade de bugs e disseminação do conhecimento. Dado isso o pareamento ajuda na qualidade do produto com maior manutenibilidade e pode ser inferido pelas métricas de duplicação de código e complexidade ciclomática. Portanto, o melhoramento dessas métricas indicam que o pareamento será, de certa forma, uma real melhoria.
 
 ## Estímulo
 
