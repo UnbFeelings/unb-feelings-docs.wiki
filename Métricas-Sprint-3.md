@@ -13,7 +13,7 @@ Roger Lenke
 | Métrica | Coletada? | Justificativa |
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo|  | -- |
-|Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
+|Percentual de artefatos planejados concluídos por sprint| | -- |
 |Percentual de métricas coletadas|  | -- |
 |Percentual de melhoria de métricas|  | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
@@ -28,7 +28,7 @@ Roger Lenke
 |Duplicação de código (API)|✔| -- |
 |Percentual de endpoints documentados || -- |
 |Percentual de comentários no código* (APP)|✔| -- |
-|Percentual de comentários no código* (API)|41.32%| -- |
+|Percentual de comentários no código* (API)|✔| -- |
 |Burndown|| -- |
 |Velocity|| -- |
 
@@ -83,7 +83,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 18/18 * 100 = 100%.**
+**No total, foi planejada a coleta de 18 métricas, de maneira que X foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => /18 * 100 = %.**
 
 ---
 
@@ -93,21 +93,14 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|90%|100%|
-|Percentual de artefatos planejados concluídos por sprint|66%|100%|
-|Percentual de métricas coletadas|92%|100%|
-|Percentual de melhoria de métricas|--|72.2%|
-|Percentual de código testado (API)|0%|86.832%|
-|Complexidade Ciclomática (APP)|1.26|1.27|
-|Complexidade Ciclomática (API)|1.63|1.58|
+|Percentual de código testado (API)|86.832%|87.405%|
+|Complexidade Ciclomática (APP)|1.27|1.31|
+|Complexidade Ciclomática (API)|1.58|1.61|
 |Número de erros referentes a folha de estilo proposta|0%|0%|
 |Duplicação de código (APP)|0%|0%|
 |Duplicação de código (API)|0%|0%|
-|Percentual de endpoints documentados|84%|87.5%|
-|Burndown|--| Entregas ao longo da semana|
-|Velocity|8|9|
 
-PMM = QMM / QTM * 100 => (13/18) * 100 = 72.2%
+PMM = QMM / QTM * 100 => (/18) * 100 = %
 
 ---
 
