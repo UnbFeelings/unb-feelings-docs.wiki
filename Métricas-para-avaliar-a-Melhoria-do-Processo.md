@@ -104,9 +104,9 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
   </tr>
 </table>
 
-### Benefício 1.2.1 - Satisfação dos alunos
+### Benefício 1.1.2 - Satisfação dos alunos
 
-#### Métrica 1.2.1.1 - Sentimento Estudantil
+#### Métrica 1.1.2.1 - Sentimento Estudantil
 
 <table>
   <tr>
@@ -158,7 +158,7 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
   </tr>
 </table>
 
-#### Métrica 1.2.1.2 - Desempenho avaliado
+#### Métrica 1.1.2.2 - Desempenho avaliado
 
 <table>
   <tr>
