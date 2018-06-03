@@ -340,11 +340,7 @@ Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings
 
 Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#23-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
 
-#### Métrica 1.3.1.3 - Percentual de métricas coletadas
-
-Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#13-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
-
-#### Métrica 1.3.1.4 - Duplicação de código
+#### Métrica 1.3.1.3 - Duplicação de código
 
 Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#23-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
 
@@ -505,11 +501,7 @@ Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings
   </tr>
 </table>
 
-#### Métrica 1.4.1.2 - Percentual de métricas coletadas
-
-Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#23-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
-
-#### Métrica 1.4.1.3 - Percentual de pontos concluidos
+#### Métrica 1.4.1.2 - Percentual de pontos concluidos
 
 <table>
   <tr>
