@@ -461,11 +461,11 @@ Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings
 
 ### Benefício 1.4.2 - Visão Macro do Projeto
 
-#### Métrica 1.4.2.1 - Quantidade de Não-conformidades
+#### Métrica 1.4.2.1 - Aderência ao Processo
 
 <table>
   <tr>
-    <th colspan="2">Quantidade de Não-conformidades</th>
+    <th colspan="2">Aderência ao Processo</th>
   </tr>
   <tr>
     <th>Objetivo de Medição</th>
@@ -473,7 +473,7 @@ Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings
   </tr>
   <tr>
     <th>Descrição</th>
-    <td>A equipe de GQA, é responsável por apontar as não-conformidades do projeto, e através desa coleta poderá ser possível verificar a quantidade de não-conformidades para saber como está o andamento do projeto e onde deve-se haver um esforço para melhora.</td>
+    <td>A equipe de GQA, é responsável por apontar as não-conformidades do projeto, e através desa coleta poderá ser possível verificar a aderência ao Processo para saber como está o andamento do projeto e onde deve-se haver um esforço para melhora.</td>
   </tr>
   <tr>
     <th>Fórmula</th>
