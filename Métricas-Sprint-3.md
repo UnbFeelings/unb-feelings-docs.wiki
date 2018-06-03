@@ -119,25 +119,9 @@ A **quantidade de histórias concluídas** foi retirada do [Repositório da API]
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|US 01 (backend)|✔|
-|US 02 (backend)|✔|
-|US 03 (backend)|❌|
-|US 03 (frontend)|✔|
-|US 04 (backend)|✔|
-|US 04 (frontend)|❌|
-|US 05 (frontend)|❌|
-|US 06 (backend)|❌|
-|US 06 (frontend)|❌|
-|US 07 (backend)|❌|
-|US 07 (frontend)|❌|
-|US 08 (backend)|❌|
-|US 08 (frontend)|❌|
-|US 09 (backend)|❌|
-|US 09 (frontend)|❌|
-|US 010 (backend)|❌|
-|US 010 (frontend)|❌|
 
-**PHE = QHC / QHP * 100 => 4 / 17 * 100 = 23.52%**
+
+**PHE = QHC / QHP * 100 =>  / * 100 = %**
 
 ---
 
@@ -145,7 +129,7 @@ A **quantidade de histórias concluídas** foi retirada do [Repositório da API]
 
 O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua, o [coveralls][coveralls].
 
-**A cobertura de testes no [Repositório do APP][Repositório do APP] é de 38% na branch develop.**
+**A cobertura de testes no [Repositório do APP][Repositório do APP] é de 23.96% na branch develop.**
 
 **A cobertura de testes no [Repositório da API][Repositório da API] é de 87.405% na branch develop.**
 
