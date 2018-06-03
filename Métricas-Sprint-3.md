@@ -28,7 +28,7 @@ Roger Lenke
 |Duplicação de código (API)|✔| -- |
 |Percentual de endpoints documentados || -- |
 |Percentual de comentários no código* (APP)|✔| -- |
-|Percentual de comentários no código* (API)|| -- |
+|Percentual de comentários no código* (API)|41.32%| -- |
 |Burndown|| -- |
 |Velocity|| -- |
 
@@ -43,21 +43,22 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 | Atividade | Realizada? |
 |:--:|:--:|
-|Elicitar Requisitos*|✔|
-|Analisar Requisitos|✔|
-|Refinar Requisitos|✔|
-|Documentar Requisitos|✔|
-|Validar Requisitos*|✔|
-|Planejar Sprint|✔|
-|Desenvolver|✔|
-|Testar|✔|
-|Realizar reunião com a equipe|✔|
-|Revisar|✔|
-|Realizar Retrospectiva|✔|
+|Elicitar Requisitos*||
+|Analisar Requisitos||
+|Refinar Requisitos||
+|Documentar Requisitos||
+|Validar Requisitos*||
+|Planejar Sprint||
+|Desenvolver||
+|Testar||
+|Realizar Stand Up||
+|Integrar||
+|Revisar||
+|Realizar Retrospectiva||
 
 * A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade. 
 
-**QPS = 11, QAR = 11; PAP = 11/11 * 100 => 100%**
+**QPS = , QAR = 11; PAP = /* 100 => %**
 
 ---
 
@@ -68,11 +69,11 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|Backlog da Sprint|✔|
-|Testes de Software|✔|
-|Incremento de Software|✔|
+|Backlog da Sprint||
+|Incremento de Software||
+|Relatório da Retrospectiva||
 
-**QAP = 3, QAC = 3. PAP = 3/3 * 100 = 100%**
+**QAP = , QAC = . PAP = / * 100 = %**
 
 ---
 
@@ -181,12 +182,19 @@ A métrica total de percentual de comentários no código foi obtida após a an�
 
 |Projeto|Pull Request | Linhas de Código | Linhas de Comentário|Porcentagem |
 |:--:|:--:|:--:|:--:|:--:|
-|API|||||
-|APP|c8976|2837|112|3.94%|
-|APP|b63af|2793|112|4.49%|
-|APP|b3a8e|2720|108|3.97%|
-|APP|12819|2577|106|4.11%|
+|API|3e19b|1916|775|40.44%|
+|API|0dde8|1927|775|40.21%|
+|API|04419|1935|775|40.05%|
+|API|f926f|1954|795|40.68%|
+|API|5b739|2122|848|39.96%|
+|API|c541e|2080|848|40.76%|
+|API|d3e05|2076|858|41.32%|
+|API|c4d03|2076|858|41.32%|
 |APP|9bcc2|2263|89|3.93%|
+|APP|12819|2577|106|4.11%|
+|APP|b3a8e|2720|108|3.97%|
+|APP|b63af|2793|112|4.49%|
+|APP|c8976|2837|112|3.94%|
 
 ---
 
