@@ -12,12 +12,12 @@ Roger Lenke
 
 | Métrica | Coletada? | Justificativa |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| ✔ | -- |
+|Percentual de aderência ao processo|  | -- |
 |Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
-|Percentual de métricas coletadas| ✔ | -- |
-|Percentual de melhoria de métricas| ✔ | -- |
+|Percentual de métricas coletadas|  | -- |
+|Percentual de melhoria de métricas|  | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
-|Percentual de histórias entregues por sprints|✔| -- |
+|Percentual de histórias entregues por sprints|| -- |
 |Percentual de código testado (APP)|✔| -- |
 |Percentual de código testado (API)|✔| -- |
 |Complexidade Ciclomática (APP) |✔| -- |
@@ -26,11 +26,11 @@ Roger Lenke
 |Número de erros referentes a folha de estilo proposta (API)|✔| -- |
 |Duplicação de código (APP)|✔| -- |
 |Duplicação de código (API)|✔| -- |
-|Percentual de endpoints documentados |✔| -- |
+|Percentual de endpoints documentados || -- |
 |Percentual de comentários no código* (APP)|✔| -- |
-|Percentual de comentários no código* (API)|✔| -- |
-|Burndown|✔| -- |
-|Velocity|✔| -- |
+|Percentual de comentários no código* (API)|| -- |
+|Burndown|| -- |
+|Velocity|| -- |
 
 * = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 
