@@ -165,7 +165,7 @@ A quantidade de endpoints documentados foi obtida da documentação da [API][Rep
 
 A quantidade total de endpoints foi obtida também no _Swagger_.
 
-<b>PED = QED / QTD * 100 => 21 / 24* 100 = 87.5%</b>
+<b>PED = QED / QTD * 100 => / * 100 = %</b>
 
 ---
 
@@ -209,7 +209,7 @@ O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] 
 
 O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Ele foi obtido diretamente dos repositórios da [api][Repositório da API] e do [app][Repositório do APP]. **PC** representa a quantidade de pontos concluídos até aquela sprint, e **QP** representa o número de sprints.
 
-[[images/velocitysp2.PNG]]
+[[images/velocitysp3.PNG]]
 
 **Velocity = PC / QP =>  / 3 = **
 
@@ -219,26 +219,24 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| 100% | ÓTIMO |
-|Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
-|Percentual de métricas coletadas | 100% | ÓTIMO |
-|Percentual de melhoria de métricas| 72.5% | BOM|
-|Percentual de histórias entregues por sprints| 23.52%| RUIM |
+|Percentual de aderência ao processo| -- | -- |
+|Percentual de artefatos planejados concluídos por sprint| -- | -- |
+|Percentual de métricas coletadas | -- | -- |
+|Percentual de melhoria de métricas| -- | --|
+|Percentual de histórias entregues por sprints| -- | -- |
 |Percentual de código testado (APP)| 38% | RUIM |
 |Percentual de código testado (API)| 86% | BOM |
-|Complexidade ciclomática (APP) | 1.27 | ÓTIMO |
-|Complexidade ciclomática (API) | 1.58 | ÓTIMO |
+|Complexidade ciclomática (APP) | 1.31 | ÓTIMO |
+|Complexidade ciclomática (API) | 1.61 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (APP) | 0 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (API)* | -- |--|
 |Duplicação de código (APP) | 0 | Não há indicador |
 |Duplicação de código (API) | 0 | Não há indicador |
-|Percentual de endpoints documentados| 87.5% | BOM |
-|Percentual de comentários no código (APP)** | 4.68% (MÉDIA)| RUIM |
-|Percentual de comentários no código (API)** | 50.36% (MÉDIA)| Não há indicador para essa porcentagem |
+|Percentual de endpoints documentados| -- | -- |
+|Percentual de comentários no código (APP)** | 4.12% (MÉDIA)| RUIM |
+|Percentual de comentários no código (API)** | 40.59% (MÉDIA)| Não há indicador para essa porcentagem |
 
 \* = Não existe folha de etilo configurada na integração contínua da API.
-
-\*** = Não há indicador para essa porcentagem. 
 
 ---
 
