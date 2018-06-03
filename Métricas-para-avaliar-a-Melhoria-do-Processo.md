@@ -167,7 +167,7 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
   </tr>
   <tr>
     <th>Objetivo de Medição</th>
-    <td>Verificar a satisfação dos alunos quanto ao desempenho avaliado pelos gestores.</td>
+    <td>Verificar a satisfação dos alunos quanto ao desempenho obtido na disciplina.</td>
   </tr>
   <tr>
     <th>Descrição</th>
@@ -175,14 +175,12 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>DA = NT,<BR><BR>
-    Onde: <br><br>
-     * <BR>
-     * <br>
-     * <br>
-    * <br>
-     * <br>
-    </td>
+    <td>DD = AA / AG
+
+    DD = Desempenho na Disciplina
+    AA = Nota de auto avaliação obtidas através do formulário online que a equipe respondeu.
+    AG = Nota de avaliação da Auto Gerência</td>
+
   </tr>
   <tr>
     <th>Escala</th>
@@ -194,21 +192,21 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
   </tr>
   <tr>
     <th>Procedimento</th>
-    <td>Após coletar essa métrica e avaliar quão discrepante são os desempenhos avaliados e auto avaliação, realizar reuniões para entender formas de melhorar a nota, quais tarefas foram mais difíceis de serem realizadas, a origem das dificuldades, e priorizar mudanças de atitude das equipes.</td>
+    <td>Após coletar essa métrica e avaliar quão discrepante são os desempenhos avaliados e auto avaliação. </td>
   </tr>
   <tr>
     <th>Análise</th>
     <td>
       <ul>
-        <li></li>
-        <li></li>
-        <li></li>
+        <li>Desempenho Adequado: 1</li>
+        <li>Desempenho Baixo: < 1</li>
+        <li>Desempenho Excessivo: > 1</li>
       </ul>
     </td>
   </tr>
   <tr>
     <th>Providência</th>
-    <td></td>
+    <td>Realizar reuniões para entender formas de melhorar a nota, quais tarefas foram mais difíceis de serem realizadas, a origem das dificuldades, e priorizar mudanças de atitude das equipes.</td>
   </tr>
 </table>
 
