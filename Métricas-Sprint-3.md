@@ -180,14 +180,14 @@ A quantidade total de endpoints foi obtida também no _Swagger_.
 A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta [sonar][Sonar].
 
 |Projeto|Pull Request | Linhas de Código | Linhas de Comentário|Porcentagem |
-|:--:|:--:|:--:|:--:|:--:
-|API|39705|1427|743|52.06%|
-|API|a86a1|1445|751|51.97%|
-|API|9c8cc|1445|751|51.97%|
-|API|d63e8|1836|835|45.47%|
-|APP|987ff|1424|101|4.42%|
-|APP|03ce1|1255|62|4.94%|
-|APP|d6d9d|1254|62|4.94%|
+|:--:|:--:|:--:|:--:|:--:|
+|API|||||
+|APP|c8976|2837|112|3.94%|
+|APP|702ff|2837|112|3.94%|
+|APP|b63af|2793|112|4.49%|
+|APP|b3a8e|2720|108|3.97%|
+|APP|12819|2577|106|4.11%|
+|APP|9bcc2|2263|89|3.93%|
 
 ---
 
