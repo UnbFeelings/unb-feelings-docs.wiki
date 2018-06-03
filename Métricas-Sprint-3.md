@@ -183,7 +183,6 @@ A métrica total de percentual de comentários no código foi obtida após a an�
 |:--:|:--:|:--:|:--:|:--:|
 |API|||||
 |APP|c8976|2837|112|3.94%|
-|APP|702ff|2837|112|3.94%|
 |APP|b63af|2793|112|4.49%|
 |APP|b3a8e|2720|108|3.97%|
 |APP|12819|2577|106|4.11%|
