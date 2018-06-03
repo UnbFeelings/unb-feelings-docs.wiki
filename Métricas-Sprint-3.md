@@ -147,7 +147,7 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 
 **A cobertura de testes no [Repositório do APP][Repositório do APP] é de 38% na branch develop.**
 
-**A cobertura de testes no [Repositório da API][Repositório da API] é de 86.832% na branch develop.**
+**A cobertura de testes no [Repositório da API][Repositório da API] é de 87.405% na branch develop.**
 
 ---
 
@@ -155,9 +155,9 @@ O percentual de código testado foi obtido da análise a partir da ferramenta in
 
 A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
 
-**No [Repositório do APP][Repositório do APP] a ferramenta reportou uma complexidade ciclomática de 180, dividida em 141 métodos, caracterizando uma complexidade de 1.27 por método.**
+**No [Repositório do APP][Repositório do APP] a ferramenta reportou uma complexidade ciclomática de 244, dividida em 186 métodos, caracterizando uma complexidade de 1.31 por método.**
 
-**No [Repositório da API], a ferramenta reportou uma complexidade ciclomática de 149, dividida em 94 métodos, caracterizando uma complexidade de 1.58 por método.**
+**No [Repositório da API], a ferramenta reportou uma complexidade ciclomática de 165, dividida em 102 métodos, caracterizando uma complexidade de 1.61 por método.**
 
 ---
 
