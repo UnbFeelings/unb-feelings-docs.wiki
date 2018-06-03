@@ -29,7 +29,7 @@ Roger Lenke
 |Percentual de endpoints documentados || -- |
 |Percentual de comentários no código* (APP)|✔| -- |
 |Percentual de comentários no código* (API)|✔| -- |
-|Burndown|| -- |
+|Burndown|✔| -- |
 |Velocity|| -- |
 
 * = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
@@ -197,11 +197,11 @@ O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] 
 
 **Burndown Repositório APP**
 
-[[images/bapp-sprint2.PNG]]
+[[images/burndown-sprint-3-app.PNG]]
 
 **Burndown Repositório API**
 
-[[images/bapi-sprint2.PNG]]
+[[images/burndown-sprint-3-api.PNG]]
 
 ---
 
@@ -211,7 +211,7 @@ O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido p
 
 [[images/velocitysp2.PNG]]
 
-**Velocity = PC / QP => 17 / 2 = 8.5**
+**Velocity = PC / QP =>  / 3 = **
 
 ---
 
