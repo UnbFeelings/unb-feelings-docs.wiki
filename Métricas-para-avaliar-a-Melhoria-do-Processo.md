@@ -106,29 +106,34 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
 
 ### Benefício 1.1.2 - Satisfação dos alunos
 
-#### Métrica 1.1.2.1 - Sentimento Estudantil
+#### Métrica 1.1.2.1 - Satisfação com a Metodologia
 
 <table>
   <tr>
-    <th colspan="2">Sentimento Estudantil</th>
+    <th colspan="2">Satisfação com a Metodologia</th>
   </tr>
   <tr>
     <th>Objetivo de Medição</th>
-    <td>Avaliação e acompanhamento de como estão os sentimento dos alunos com projeto e process</td>
+    <td>Verificar se a metodologia está adequada a disciplina</td>
   </tr>
   <tr>
     <th>Descrição</th>
-    <td>Cada equipe seja GQA, Processo e Desenvolvimento possui organização e atividades internas. Assim, essa métrica é responsável por resumir como os alunos estão se sentindo em relação ao projeto.</td>
+    <td>Relação entre o número de problemas apontados pelos alunos por número de alterações implementadas</td>
   </tr>
   <tr>
     <th>Fórmula</th>
-    <td>
-        Será computado a frequência de cada valor da escala na totalidade de perguntas de formulário a ser realizado por cada membro da equipe.
+    <td>NAI = AIGQA + AIDEV + AIPROC + AIMPS,<BR><BR>
+    Onde:<br><br>
+    NAI = Número de Alterações Implementadas<BR>
+    AIGQA = Alterações Implementadas em GQA<br>
+    AIDEV = Alterações Implementadas em Desenvolvimento<br>
+    AIPROC = Alterações Implementadas em Processo<br>
+    AIMPS = Alterações Implementadas em MPS (Disciplina de forma geral)<br>
     </td>
   </tr>
   <tr>
     <th>Escala</th>
-    <td>1 - Péssimo    2 - Ruim    3 - Regular    4 - Bom     5 - Excelente</td>
+    <td>Racional</td>
   </tr>
   <tr>
     <th>Coleta</th>
@@ -136,33 +141,29 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
   </tr>
   <tr>
     <th>Procedimento</th>
-    <td>Criação e aplicação de um formulário de perguntas em escala de 1 a 5 que deve ser realizado por toda a turma, porém dividida em suas respectivas equipes.</td>
+    <td>Após cada troca dos grupos, realizar um levantamento dos pontos negativos a serem melhorados, e após a troca do ciclo fazer o levantamento das mudanças implementadas para o novo ciclo</td>
   </tr>
   <tr>
     <th>Análise</th>
     <td>
-        Serão levadas em consideração a posição da equipe em um patamar caso obtenha mais de 20% de frequência nele. Exemplo:
-     <ul>
-        <li> 5 - Excelente: 30%</li>
-        <li>4 - Bom: 20%</li>
-        <li>3 - Regular: 15%</li>
-        <li>2 - Ruim: 15%</li>
-        <li>1 - Péssimo: 20%</li>
-     </ul>
-     Análise: a equipe se encontra em maioria em um patamar excelente, porém ressaltam-se aspectos em nível bom e péssimo que devem ser monitorados.
+      <ul>
+        <li>Metodologia Adequada: 0-10</li>
+        <li>Metodologia Precisa de Ajustes: 11-20</li>
+        <li>Metodologia Incompatível: 21+</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Avaliar os pontos considerados de péssimo a regular pela equipe e documentar quais seriam as causas desses problemas.</td>
+    <td></td>
   </tr>
 </table>
 
-#### Métrica 1.1.2.2 - Desempenho avaliado
+#### Métrica 1.1.2.2 - Desempenho na Disciplina
 
 <table>
   <tr>
-    <th colspan="2">Desempenho Avaliado</th>
+    <th colspan="2">Desempenho na Disciplina</th>
   </tr>
   <tr>
     <th>Objetivo de Medição</th>
@@ -210,7 +211,6 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
     <td></td>
   </tr>
 </table>
-
 
 ***
 
