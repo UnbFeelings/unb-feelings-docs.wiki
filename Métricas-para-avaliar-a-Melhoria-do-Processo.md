@@ -15,7 +15,7 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
 
 **Integração Contínua**: -
 
-**Padronização de código**: A padronização gera um melhor entendimento do código fonte. Assim a padronização do código está atrelada a qualidade do código em relação a manutenibilidade do códigoque pode ser medico através da métrica do número de erros referentes à folha de estilo. 
+**Padronização de código**: A padronização gera um melhor entendimento do código fonte. Assim a padronização do código está atrelada a qualidade do código em relação a manutenibilidade do códigoque pode ser medico através da métrica da Aderência aos Padrões de Código. 
 
 **Pareamento**: Dentre os objetivos do pareamento destacam-se simplicidade de código, decrescimo da quantidade de bugs e disseminação do conhecimento. Dado isso o pareamento ajuda na qualidade do produto com maior manutenibilidade e pode ser inferido pelas métricas de duplicação de código e complexidade ciclomática. Portanto, o melhoramento dessas métricas indicam que o pareamento será, de certa forma, uma real melhoria.
 
@@ -332,7 +332,7 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
 
 ### Benefício 1.3.1 - Manutenibilidade
 
-#### Métrica 1.3.1.1 - Número de erros referentes a folha de estilo 
+#### Métrica 1.3.1.1 - Aderência aos Padrões de Código 
 
 Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM#23-n%C3%ADvel-quantitativo-m%C3%A9tricas-e-rastreabilidade).
 
