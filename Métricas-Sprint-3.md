@@ -16,7 +16,7 @@ Roger Lenke
 |Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
 |Percentual de métricas coletadas| ✔ | -- |
 |Percentual de melhoria de métricas| ✔ | -- |
-|Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
+|Percentual de critérios de aceitação concluídos por feature| ❌ | Não foi possível encontrar uma lista de critérios de aceitação por features atualizada |
 |Percentual de histórias entregues por sprints|✔| -- |
 |Percentual de código testado (APP)|✔| -- |
 |Percentual de código testado (API)|✔| -- |
@@ -31,8 +31,6 @@ Roger Lenke
 |Percentual de comentários no código* (API)|✔| -- |
 |Burndown|✔| -- |
 |Velocity|✔| -- |
-
-* = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 
 ## 2. Métricas Coletadas
 
@@ -85,7 +83,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-<b>No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 18/18 * 100 = 100%.</b>
+<b>No total, foi planejada a coleta de 19 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 18/19 * 100 = 94.73%.</b>
 
 ---
 
@@ -243,7 +241,7 @@ Nesta sprint, o velocity está incompleto, porque existem histórias concluídas
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 33.33% | RUIM |
 |Percentual de artefatos planejados concluídos por sprint| 66.66% | REGULAR |
-|Percentual de métricas coletadas | 100% | ÓTIMO |
+|Percentual de métricas coletadas | 94.73% | BOM |
 |Percentual de melhoria de métricas| 55.55% | REGULAR |
 |Percentual de histórias entregues por sprints| 30.76% | RUIM |
 |Percentual de código testado (APP)| 38% | RUIM |
