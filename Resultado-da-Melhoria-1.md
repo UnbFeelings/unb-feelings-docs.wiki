@@ -6,10 +6,10 @@ Vale ressaltar que algumas das métricas de melhoria definidas não foram coleta
 
 ### 2.1. Sprint 2
 
-### 2.1.1. Métrica X
+#### 2.1.1. Métrica X
 
 ### 2.2. Sprint 3
 
-### 2.2.1. Métrica X
+#### 2.2.1. Métrica X
 
 ## 3. Análise da Mudança
