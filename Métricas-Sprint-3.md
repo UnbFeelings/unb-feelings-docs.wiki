@@ -43,22 +43,22 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 | Atividade | Realizada? |
 |:--:|:--:|
-|Elicitar Requisitos*||
-|Analisar Requisitos||
-|Refinar Requisitos||
-|Documentar Requisitos||
-|Validar Requisitos*||
-|Planejar Sprint||
-|Desenvolver||
-|Testar||
-|Realizar Stand Up||
-|Integrar||
-|Revisar||
-|Realizar Retrospectiva||
+|Elicitar Requisitos|?*|
+|Analisar Requisitos|?*|
+|Refinar Requisitos|?*|
+|Documentar Requisitos|?*|
+|Validar Requisitos|?*|
+|Planejar Sprint|✔|
+|Desenvolver|✔|
+|Testar|✔|
+|Realizar Stand Up|?*|
+|Integrar|✔|
+|Revisar|?*|
+|Realizar Retrospectiva|?*|
 
-* A atividade de elicitação e de validação de requisitos não foram, de fato, realizadas, porque não houve a necessidade. 
+\* = Não foi encontrada evidência da realização da atividade, e não foi possível obter resposta dos membros da equipe de desenvolvimento.
 
-**QPS = , QAR = 11; PAP = /* 100 => %**
+**QPS = , QAR = 12; PAP = 4/12 * 100 => 33.33%**
 
 ---
 
@@ -69,11 +69,13 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|Backlog da Sprint||
-|Incremento de Software||
-|Relatório da Retrospectiva||
+|Backlog da Sprint|✔|
+|Incremento de Software|✔|
+|Relatório da Retrospectiva|?*|
 
-**QAP = , QAC = . PAP = / * 100 = %**
+\* = Não foi encontrada evidência da realização do relatório.
+
+**QAP = 3 , QAC = 2 => PAP = 2/3 * 100 = 66.66%**
 
 ---
 
@@ -111,11 +113,25 @@ A **quantidade de histórias planejadas** foi retirada do [Planejamento da Sprin
 
 A **quantidade de histórias concluídas** foi retirada do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP].
 
+Nesta sprint em específico, não existe relatório ou retrospectiva. Portanto, as histórias concluídas foram retiradas diretamente das issues de cada repositório, onde issues **fechadas** foram consideradas **concluídas** e issues **abertas** foram consideradas **não concluídas**.
+
 |Artefato|Concluído?|
 |:--:|:--:|
+|US03 (API)|✔|
+|US03 (APP)|❌|
+|US05 (APP)|❌|
+|US06 (API)|✔|
+|US06 (APP)|❌|
+|US07 (API)|✔|
+|US07 (APP)|❌|
+|US08 (API)|✔|
+|US08 (APP)|❌|
+|US09 (API)|❌|
+|US09 (APP)|❌|
+|US10 (API)|❌|
+|US10 (APP)|❌|
 
-
-**PHE = QHC / QHP * 100 =>  / * 100 = %**
+**PHE = QHC / QHP * 100 =>  4/13 * 100 = 30.76%**
 
 ---
 
