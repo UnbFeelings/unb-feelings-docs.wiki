@@ -12,12 +12,12 @@ Roger Lenke
 
 | Métrica | Coletada? | Justificativa |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo|  | -- |
-|Percentual de artefatos planejados concluídos por sprint| | -- |
-|Percentual de métricas coletadas|  | -- |
-|Percentual de melhoria de métricas|  | -- |
+|Percentual de aderência ao processo| ✔ | -- |
+|Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
+|Percentual de métricas coletadas| ✔ | -- |
+|Percentual de melhoria de métricas| ✔ | -- |
 |Percentual de critérios de aceitação concluídos por feature| ❌ | A métrica só é coletada ao fim de uma release, como é definido no [plano de medição][Plano de Medição] |
-|Percentual de histórias entregues por sprints|| -- |
+|Percentual de histórias entregues por sprints|✔| -- |
 |Percentual de código testado (APP)|✔| -- |
 |Percentual de código testado (API)|✔| -- |
 |Complexidade Ciclomática (APP) |✔| -- |
@@ -30,7 +30,7 @@ Roger Lenke
 |Percentual de comentários no código* (APP)|✔| -- |
 |Percentual de comentários no código* (API)|✔| -- |
 |Burndown|✔| -- |
-|Velocity|| -- |
+|Velocity|✔| -- |
 
 * = Essa métrica foi coletada de maneira diferente a qual foi exigida no [Plano GQM].
 
@@ -85,7 +85,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-**No total, foi planejada a coleta de 18 métricas, de maneira que X foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => /18 * 100 = %.**
+<b>No total, foi planejada a coleta de 18 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 18/18 * 100 = 100%.</b>
 
 ---
 
@@ -95,14 +95,17 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 
 |Métrica|Valor Sprint Anterior| Valor Atual|
 |:--:|:--:|:--:|
+|Percentual de métricas coletadas| 100% | 100%|
 |Percentual de código testado (API)|86.832%|87.405%|
 |Complexidade Ciclomática (APP)|1.27|1.31|
 |Complexidade Ciclomática (API)|1.58|1.61|
 |Número de erros referentes a folha de estilo proposta|0%|0%|
 |Duplicação de código (APP)|0%|0%|
 |Duplicação de código (API)|0%|0%|
+|Burndown|Entregas ao longo da semana|Entregas ao longo da semana|
+|Percentual de comentários no código (API)| 50.36% | 40.59% |
 
-PMM = QMM / QTM * 100 => (/18) * 100 = %
+PMM = QMM / QTM * 100 => (9/18) * 100 = 50%
 
 ---
 
@@ -225,9 +228,11 @@ O gráfico burndown foi adquirido do [Repositório da API][Repositório da API] 
 
 O velocity foi calculado com a soma dos pontos concluídos por Sprint dividido pela quantidade de sprints. Ele foi obtido diretamente dos repositórios da [api][Repositório da API] e do [app][Repositório do APP]. **PC** representa a quantidade de pontos concluídos até aquela sprint, e **QP** representa o número de sprints.
 
-[[images/velocitysp3.PNG]]
+Nesta sprint, o velocity está incompleto, porque existem histórias concluídas pela equipe que não foram pontuadas.
 
-**Velocity = PC / QP =>  / 3 = **
+[[images/velocitysprint3.PNG]]
+
+**Velocity = PC / QP =>  23 / 3 = 7.66**
 
 ---
 
