@@ -104,8 +104,9 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Duplicação de código (API)|0%|0%|
 |Burndown|Entregas ao longo da semana|Entregas ao longo da semana|
 |Percentual de comentários no código (API)| 50.36% | 40.59% |
+|Percentual de endpoints documentados|87.5%|88.46%|
 
-PMM = QMM / QTM * 100 => (9/18) * 100 = 50%
+PMM = QMM / QTM * 100 => (10/18) * 100 = 55.55%
 
 ---
 
@@ -184,7 +185,7 @@ A quantidade de endpoints documentados foi obtida da documentação da [API][Rep
 
 A quantidade total de endpoints foi obtida também no _Swagger_.
 
-<b>PED = QED / QTD * 100 => / * 100 = %</b>
+<b>PED = QED / QTD * 100 => 23/26 * 100 = 88.46%</b>
 
 ---
 
@@ -240,11 +241,11 @@ Nesta sprint, o velocity está incompleto, porque existem histórias concluídas
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| -- | -- |
-|Percentual de artefatos planejados concluídos por sprint| -- | -- |
-|Percentual de métricas coletadas | -- | -- |
-|Percentual de melhoria de métricas| -- | --|
-|Percentual de histórias entregues por sprints| -- | -- |
+|Percentual de aderência ao processo| 33.33% | RUIM |
+|Percentual de artefatos planejados concluídos por sprint| 66.66% | REGULAR |
+|Percentual de métricas coletadas | 100% | ÓTIMO |
+|Percentual de melhoria de métricas| 55.55% | REGULAR |
+|Percentual de histórias entregues por sprints| 30.76% | RUIM |
 |Percentual de código testado (APP)| 38% | RUIM |
 |Percentual de código testado (API)| 86% | BOM |
 |Complexidade ciclomática (APP) | 1.31 | ÓTIMO |
@@ -253,7 +254,7 @@ Nesta sprint, o velocity está incompleto, porque existem histórias concluídas
 |Número de erros referentes a folha de estilo proposta (API)* | -- |--|
 |Duplicação de código (APP) | 0 | Não há indicador |
 |Duplicação de código (API) | 0 | Não há indicador |
-|Percentual de endpoints documentados| -- | -- |
+|Percentual de endpoints documentados| 88.46% | -- |
 |Percentual de comentários no código (APP)** | 4.12% (MÉDIA)| RUIM |
 |Percentual de comentários no código (API)** | 40.59% (MÉDIA)| Não há indicador para essa porcentagem |
 
