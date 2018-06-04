@@ -244,8 +244,8 @@ Nesta sprint, o velocity está incompleto, porque existem histórias concluídas
 |Percentual de métricas coletadas | 94.73% | BOM |
 |Percentual de melhoria de métricas| 55.55% | REGULAR |
 |Percentual de histórias entregues por sprints| 30.76% | RUIM |
-|Percentual de código testado (APP)| 38% | RUIM |
-|Percentual de código testado (API)| 86% | BOM |
+|Percentual de código testado (APP)| ~24% | RUIM |
+|Percentual de código testado (API)| 87% | BOM |
 |Complexidade ciclomática (APP) | 1.31 | ÓTIMO |
 |Complexidade ciclomática (API) | 1.61 | ÓTIMO |
 |Número de erros referentes a folha de estilo proposta (APP) | 0 | ÓTIMO |
