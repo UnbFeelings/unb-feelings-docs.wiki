@@ -473,7 +473,10 @@ Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings
   <tr>
     <th>Fórmula</th>
     <td>
-        Será composto do somatório de todas as não-conformidades encontradas.
+        Será composto do somatório de todas as auditorias com <b>AO MENOS UMA</b> não-conformidade encontrada pela razão de todas as auditorias feitas.
+ <br>AP = QTDANC/QTDA
+ <br>QTDANC = Quantidade de auditorias com ao menos uma não-conformidade encontrada
+ <br>QTDA = Quantidade de auditorias
     </td>
   </tr>
   <tr>
@@ -490,8 +493,7 @@ Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings
   </tr>
   <tr>
     <th>Análise</th>
-    <td>
-        Serão levadas em consideração a quantidade de não-conformidades que foram encontradas, tendo em vista que o ideal é está métrica sempre estar menor a cada coleta, mostrando um engajamento da equipe em resolver as não conformidades e seguir o que foi planejado.
+    <td> Será levado em consideração a razão entre a quantidade de auditorias feitas pela quantidade de auditorias com ao menos uma não-conformidade, tendo em vista que o ideal é está métrica sempre estar menor a cada coleta, mostrando um engajamento da equipe em resolver as não conformidades e seguir o que foi planejado.
     </td>
   </tr>
   <tr>
