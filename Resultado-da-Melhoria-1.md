@@ -52,7 +52,7 @@ No [Repositório da API], também não foram encontrados blocos de código dupli
 
 ### 2.2. Sprint 3
 
-#### 2.2.1. Métrica de Manutenibilidade
+#### 2.2.1. Métricas de Manutenibilidade
 
 #### 2.2.1.1 Aderência aos Padrões de Código
 
