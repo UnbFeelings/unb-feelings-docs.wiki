@@ -474,7 +474,7 @@ Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings
     <th>Fórmula</th>
     <td>
         Será composto do somatório de todas as auditorias com <b>AO MENOS UMA</b> não-conformidade encontrada pela razão de todas as auditorias feitas.
- <br>AP = QTDANC/QTDA
+ <br>AP = (1 - QTDANC/QTDA) * 100
  <br>QTDANC = Quantidade de auditorias com ao menos uma não-conformidade encontrada
  <br>QTDA = Quantidade de auditorias
     </td>
