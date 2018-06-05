@@ -191,6 +191,8 @@ De acordo com os dados acima, o percentual de pontos de histórias completas na 
 
 Após a mudança no processo, o percentual de pontos de histórias completas aumentou para 19,35% (6 pontos completos de 31 planejados) entretanto pode-se perceber que por mais que a porcentagem tenha aumentado o número de pontos completos diminuiu, e por mais que esse número não tivesse diminuído a essa porcentagem ainda está na faixa **RUIM** de acordo com a métrica definida.
 
+Com base nos dados coletados até agora, não é possível dar um parecer se as mudanças auxiliaram ou pioraram o desenvolvimento das histórias pois desde a primeira _sprint_ o time de desenvolvimento não consegue concluir boa parte das histórias da _sprint_ e está com uma porcentagem muito baixa na métrica.
+
 ## 2.3. Métricas de Cooperação Entre os Alunos
 
 ### 2.3.1. Visão Individual da Equipe
