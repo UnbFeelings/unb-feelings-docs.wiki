@@ -95,7 +95,11 @@ No [Repositório da API], também não foram encontrados blocos de código dupli
 
 ---
 
-#### 2.2.2. Métrica X
+
+### 2.2. Cooperação entre os alunos
+### 2.2.1. Visão individual da equipe
+
+Não foi possível realizar a coleta da métrica pois não foram disponibilizados pela Alta Gerência, nem pelos alunos o formulário com os tópicos que seriam avaliados pelos integrantes da equipe. Assim, essa métrica tem sua análise e providência também impedidas.
 
 ### 2.3. Satisfação da Alta Gerência
 #### 2.3.1. Avaliação das apresentações parciais
