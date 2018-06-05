@@ -195,7 +195,7 @@ Não é possível realizar no momento o cálculo do valor dessa métrica, pois a
 
 ##### 2.2.4.1.1. Aderência ao Processo
 
-Não foi possível coletar a métrica de aderência do processo, o fato é que a métrica é baseada nas auditorias feitas pela equipe de  Garantia de Qualidade e estas não foram feitas para a sprint em questão. Dado isso não é possível nem fazer análise e nem agir sobre a possível não adesão ao processo. 
+Não foi possível coletar a métrica de aderência do processo, o fato é que a métrica é baseada nas auditorias feitas pela equipe de  Garantia de Qualidade e estas não foram feitas para a sprint em questão. Dado isso não é possível nem fazer análise e nem agir sobre a possível não aderência ao processo. 
 
 ## 3. Análise da Mudança
 
