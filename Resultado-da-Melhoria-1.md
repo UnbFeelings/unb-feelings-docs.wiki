@@ -266,7 +266,7 @@ Não é possível realizar no momento o cálculo do valor dessa métrica, pois a
 
 # 3. Análise da Mudança
 
-## 3.1 Métricas de Manutenibilidade
+## 3.1. Manutenibilidade
 
 Em relação às métricas para medir a mudança na qualidade do produto após a aplicação de um novo processo, não foi possível observar mudança alguma, ou seja, as métricas de manutenibilidade se mantiveram em estado igual ou muito similar tanto antes quanto depois da execução do novo processo.
 
@@ -276,23 +276,23 @@ Outra possível interpretação é a de que as mudanças propostas não foram de
 
 A recomendação a ser feita para melhorias futuras é que os focos de melhoria sejam identificados em relação ao que está ou não implementado de fato na execução do processo. Isto pode causar mudanças mais visíveis na organização, que poderão ser medidas, e, desta forma, a melhoria poderá ser de fato constatada.
 
-## 3.2 Visão Macro do Projeto
+## 3.2. Visão Macro do Projeto
 
 [FAZER]
 
-## 3.3 Cooperação Entre Alunos
+## 3.3. Cooperação Entre Alunos
 
 [FAZER]
 
-## 3.4 Satisfação da Alta Gerência
+## 3.4. Satisfação da Alta Gerência
 
 [FAZER]
 
-## 3.5 Satisfação dos Alunos
+## 3.5. Satisfação dos Alunos
 
 [FAZER]
 
-## 3.6 Satisfação do Cliente
+## 3.6. Satisfação do Cliente
 
 [FAZER]
 
