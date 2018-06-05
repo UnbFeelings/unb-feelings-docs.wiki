@@ -167,9 +167,11 @@ Para se ter os valores de pontos concluídos nas _sprints_ será utilizado a ima
 
 Com base no _velocity_ da equipe de desenvolvimento tem-se que o percentual de pontos concluídos nas _sprints_ são:
 
-Sprint 1: 8/25 = 32%
-Sprint 2: 9/50 = 18%
-Sprint 3: 6/31 = 19,35%
+**_Sprint 1:_** 8/25 = 32%
+
+**_Sprint 2:_** 9/50 = 18%
+
+**_Sprint 3:_** 6/31 = 19,35%
 
 #### 2.2.2.1 Antes da Mudança no Processo
 
