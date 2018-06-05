@@ -3,7 +3,7 @@
 
 * _Número da Sprint: 3_
 * _Planejamento da Sprint: [Planejamento]_
-* _Data: 29/05/2018 até 29/05/2018_
+* _Data: 22/05/2018 até 29/05/2018_
 * _Resultados de Coleta de Métricas: [Resultados][Métricas]_
 
 #### 1.1.1 Responsáveis
