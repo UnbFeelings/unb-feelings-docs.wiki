@@ -161,6 +161,16 @@ Não foi possível coletar a métrica de aderência do processo, o fato é que a
 
 ### 2.2.2. Percentual de Pontos Concluídos
 
+Para se ter os valores de pontos concluídos nas _sprints_ será utilizado a imagem do _velocity_ até então.
+
+[[images/velocitysprint3.PNG]]
+
+Com base no _velocity_ da equipe de desenvolvimento tem-se que o percentual de pontos concluídos nas _sprints_ são:
+
+Sprint 1: 8/25 = 32%
+Sprint 2: 9/50 = 18%
+Sprint 3: 6/31 = 19,35%
+
 #### 2.2.2.1 Antes da Mudança no Processo
 
 [FAZER]
