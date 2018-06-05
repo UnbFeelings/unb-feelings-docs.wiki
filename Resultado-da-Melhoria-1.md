@@ -178,7 +178,9 @@ PES = (QPC/QPP) * 100,
 Onde:
 
 PES = percentual de pontos entregues por sprints
+
 QPC = a quantidade de pontos concluídos
+
 QPP = a quantidade de pontos planejados
 
 #### 2.2.2.1 Antes da Mudança no Processo
