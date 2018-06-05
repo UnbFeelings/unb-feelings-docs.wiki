@@ -47,6 +47,103 @@ No [Repositório do APP], não foram encontrados blocos de código duplicado seg
 No [Repositório da API], também não foram encontrados blocos de código duplicado.
 
 ---
+### 2.1.4. Controle e Acompanhamento do Projeto
+
+#### 2.1.4.1. Visão Macro do Projeto
+
+##### 2.1.4.1.1. Aderência ao Processo
+
+|Data | Auditoria | Resultado| Não conformidade |
+|:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
+|23/05/2018|[Teste de Software][Teste de Software]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-de-Testes-de-Software--Ciclo-2---Segunda-Itera%C3%A7%C3%A3o)|Não|
+|21/05/2018|[Backlog da Release 2 Refinado][Backlog da Release 2 Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Refinado-Ciclo-2-(Itera%C3%A7%C3%A3o-2))|Sim|
+|22/05/2018|[Plano de medição ciclo 02][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-3)|Não|
+|24/05/2018|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento----Ciclo-2---Itera%C3%A7%C3%A3o-3)|Não|
+|23/05/2018|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-3)|Não|
+|23/05/2018|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva-Ciclo-2---Itera%C3%A7%C3%A3o-2)|Sim|
+|23/05/2018|[Backlog Validado sprint 2][Backlog Validado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado-Sprint-2-Ciclo-2)|Não|
+|21/05/2018|[Backlog ][Backlog]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-2)|Não|
+|23/05/2018|[Documentação da análise das Métricas ][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas-2)|Não|
+|26/05/2018|[Relatório de Desempenho sprint 2][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relatório-de-Desempenho-Sprint-2-Ciclo-2)|Sim|
+|28/05/2018|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2-Sprint2)|Não|
+|28/05/2018|[Métricas de código][Métricas de código]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Métricas-de-Código---Ciclo2-Sprint2)|Não|
+
+[#112]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/112
+[#125]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/125
+[#124]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/124
+[#115]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/115
+[#118]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/118
+[#116]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/116
+[#114]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/114
+[#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
+[#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
+[#72]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/72
+[#73]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/73
+[#74]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/74
+[#76]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/76
+[#80]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/80
+[#86]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/86
+[#87]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/87
+[#75]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/75
+[#85]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/85
+[#65]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/65
+[#81]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/81
+[#79]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/79
+[#67]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/67
+[#105]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/105
+[#120]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/120
+[#111]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/111
+[#110]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/110
+
+[marimendes]:https://github.com/marimendes
+[victorhad]:https://github.com/VictorArnaud
+[peddrro]:https://github.com/peddrro
+[mateusdemorais]:https://github.com/mateusdemorais
+[gag2502]:https://github.com/gag2502
+[Renatafsouza]:https://github.com/Renatafsouza
+[lopes05]:https://github.com/lopes05
+[felipe72]:https://github.com/felipe72
+[GDSRS]:https://github.com/GDSRS
+[wparaujo]:https://github.com/wparaujo
+
+[Backlog da Release 2]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
+[Backlog da Release 2 Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release-refinado
+[Plano de medição]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o
+[Backlog]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
+
+
+[Plano de medição Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o-refinado
+
+[Incremento de Software]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#incremento-de-software
+
+[Métricas de Processo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-de-processo
+
+[Medição e Análise]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#medi%C3%A7%C3%A3o-e-an%C3%A1lise
+
+[Métricas de Código]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-de-c%C3%B3digo
+
+[Documentação da análise das Métricas]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-m%C3%A9tricas
+[Backlog Validado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-m%C3%A9tricas
+
+[Relatório de Desempenho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-de-desempenho
+
+[Relatório Final]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-final
+
+[Teste de software]:https://github.com/UnbFeelings/unb-feelings-web-app/tree/master/src/__tests__
+
+[Subprocesso de Desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo
+
+[Relatório de Retrospectiva]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2
+
+[Subprocesso de Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#11-subprocesso-requisitos
+
+[Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#requisitos# 
+
+[Relatório de Desempenho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-de-desempenho
+
+[Métricas de código]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-de-c%C3%B3digo
+
+[Backlog Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-refinado
 
 #### 2.1.2. Métrica X
 
