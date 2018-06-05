@@ -8,8 +8,6 @@ Vale ressaltar que algumas das métricas de melhoria definidas não foram coleta
 
 #### 2.1.1. Métricas de Manutenibilidade
 
----
-
 #### 2.1.1.1 Aderência aos Padrões de Código
 
 ##### 2.1.1.1.1 Percentual de código testado
@@ -55,8 +53,6 @@ No [Repositório da API], também não foram encontrados blocos de código dupli
 ### 2.2. Sprint 3
 
 #### 2.2.1. Métrica de Manutenibilidade
-
----
 
 #### 2.2.1.1 Aderência aos Padrões de Código
 
@@ -124,6 +120,13 @@ Não é possível realizar no momento o cálculo do valor dessa métrica, pois a
 
 ## 3. Análise da Mudança
 
+Em relação às métricas para medir a mudança na qualidade do produto após a aplicação de um novo processo, não foi possível observar mudança alguma, ou seja, as métricas de manutenabilidade se mantiveram em estado igual ou muito similar tanto antes quanto depois da execução do novo processo.
+
+Existem algumas interpretações possíveis para este fato. Uma delas é a de que não existiu nenhum impacto causado pelas novas mudanças. De fato, é possível que algumas métricas não tenham observado alteração porque, de certa maneira, apesar do aspecto não ter sido definido no processo, estava sendo implementado na execução. Isto é uma possibilidade real, já que a equipe de melhoria priorizou os GAPs do processo em relação a sua definição, e não a sua implementação.
+
+Outra possível interpretação é a de que as mudanças propostas não foram de fato implementadas. De fato, algumas das mudanças propostas não foram implementadas na sua totalidade, como por exemplo a padronização do código, que não foi aplicada (por meio de folha de estilo) no repositório da [API].
+
+A recomendação a ser feita para melhorias futuras é que os focos de melhoria sejam identificados em relação ao que está ou não implementado de fato na execução do processo. Isto pode causar mudanças mais visíveis na organização, que poderão ser medidas, e, desta forma, a melhoria poderá ser de fato constatada.
 
 ---
 
