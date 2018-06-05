@@ -167,11 +167,19 @@ Para se ter os valores de pontos concluídos nas _sprints_ será utilizado a ima
 
 Com base no _velocity_ da equipe de desenvolvimento tem-se que o percentual de pontos concluídos nas _sprints_ são:
 
-**_Sprint 1:_** 8/25 = 32%
+**_Sprint 1:_** PES = 8/25 = 32%
 
-**_Sprint 2:_** 9/50 = 18%
+**_Sprint 2:_** PES = 9/50 = 18%
 
-**_Sprint 3:_** 6/31 = 19,35%
+**_Sprint 3:_** PES = 6/31 = 19,35%
+
+PES = (QPC/QPP) * 100,
+
+Onde:
+
+PES = percentual de pontos entregues por sprints
+QPC = a quantidade de pontos concluídos
+QPP = a quantidade de pontos planejados
 
 #### 2.2.2.1 Antes da Mudança no Processo
 
