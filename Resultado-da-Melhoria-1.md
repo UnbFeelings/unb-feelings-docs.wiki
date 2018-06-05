@@ -68,43 +68,13 @@ No [Repositório da API], também não foram encontrados blocos de código dupli
 |28/05/2018|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2-Sprint2)|Não|
 |28/05/2018|[Métricas de código][Métricas de código]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Métricas-de-Código---Ciclo2-Sprint2)|Não|
 
-[#112]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/112
-[#125]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/125
-[#124]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/124
-[#115]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/115
-[#118]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/118
-[#116]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/116
-[#114]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/114
-[#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
-[#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
-[#72]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/72
-[#73]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/73
-[#74]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/74
-[#76]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/76
-[#80]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/80
-[#86]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/86
-[#87]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/87
-[#75]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/75
-[#85]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/85
-[#65]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/65
-[#81]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/81
-[#79]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/79
-[#67]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/67
-[#105]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/105
-[#120]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/120
-[#111]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/111
-[#110]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/110
+<p align="justify">Com os dados na tabela acima é possível inferir que exitiram 12 auditorias referentes a sprint 2, sendo assim a quantidade de auditorias(QTA) igual a 12. E que dessas 12, 3 apresentam ao menos uma não conformidade. Desta forma a aderência ao processo é:
+ <br>QTA = 12;
+ <br>QTDANC = 3;
+ <br><b>AP = (1 - 3/12) * 100 = 75%</b>
 
-[marimendes]:https://github.com/marimendes
-[victorhad]:https://github.com/VictorArnaud
-[peddrro]:https://github.com/peddrro
-[mateusdemorais]:https://github.com/mateusdemorais
-[gag2502]:https://github.com/gag2502
-[Renatafsouza]:https://github.com/Renatafsouza
-[lopes05]:https://github.com/lopes05
-[felipe72]:https://github.com/felipe72
-[GDSRS]:https://github.com/GDSRS
-[wparaujo]:https://github.com/wparaujo
+Por isso, com base no resultado de <b>75%</b> se encontra na baixa de <b>Regular</b>, apresentando uma aderência ao processo, segundo as auditorias feitas. No entanto é importante que a aderência ao processo seja maior nas próximas coletas, com a diminuição de não-conformidades com a contribuição de mudanças feitas utilizando o modelo IDEAL para melhoria do processo.
+</p>
 
 [Backlog da Release 2]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
 [Backlog da Release 2 Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release-refinado
