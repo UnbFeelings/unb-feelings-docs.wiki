@@ -311,8 +311,8 @@ Ambos os exemplos tendem a  maximizar a porcentagem de pontos entregues durante 
     <td>
       <ul>
         <li>Ótimo: 100</li>
-        <li>Bom: 70 ~ 99</li>
-        <li>Regular: 50 ~ 69</li>
+        <li>Bom: 80 ~ 99</li>
+        <li>Regular: 50 ~ 79</li>
         <li>Ruim: 0 ~ 49</li>
       </ul>
     </td>
