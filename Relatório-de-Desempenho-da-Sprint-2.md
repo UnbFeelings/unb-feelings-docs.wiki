@@ -2,18 +2,17 @@
 
 ### 1.1 Identificadores da Sprint
 
-Exemplo:
 * _Número da Sprint: 2_
 * _Planejamento da Sprint: [Planejamento]_
 * _Data: 15/05/2018 até 22/05/2018_
 * _Resultados de Coleta de Métricas: [Resultados][Métricas]_
 
-#### 2.1.1 Responsáveis
+#### 1.1.1 Responsáveis
 
 Roger Lenke
 
-### 2.2 Desempenho na Sprint
-#### 2.1.1 GQM do Processo
+### 1.2 Desempenho na Sprint
+#### 1.2.1 GQM do Processo
 
 O [Plano GQM] define, que o objetivo da realização do GQM do Processo é manter o controle e fazer melhorias no processo. Desta vez, este objetivo pode ser melhor analizado, já que a maioria das métricas foi colhida na sprint passada.
 
@@ -25,7 +24,7 @@ O percentual de melhoria de métricas, que foi coletado pela primeira vez nesta 
 
 **Por estes motivos, o autor deste relatório considera **BOM** o desempenho da equipe de desenvolvimento no âmbito do processo, e também considera que a equipe está conseguindo conseguindo executar as atividades propostas, apesar da produtividade ainda estar baixa**.
 
-#### 2.1.2 GQM do Produto
+#### 1.2.2 GQM do Produto
 
 O [Plano GQM] define que o objetivo da realização do GQM do projeto é garantir que o software atenda as necessidades do cliente, além de garantir a manutenabilidade do código. Apesar deste objetivo só poder ser bem definido com o fim da release, ainda é possível analisar o sucesso da equipe em direção a ele.
 
@@ -39,7 +38,7 @@ A documentação da API está num nível **BOM**, apresentando melhoria em rela�
 
 **Apesar da falta de produtividade, e considerando o grande avanço na realização de testes, o autor considera RAZOÁVEL o desempenho da equipe de desenvolvimento em relação ao produto.**
 
-#### 2.1.2 GQM da Equipe
+#### 1.2.3 GQM da Equipe
 
 O GQM da equipe busca verificar qual o nível de desempenho da equipe de desenvolvimento na empresa. O gráfico _Burndown_ registra, para este GQM, que as entregas foram feitas durante o decorrer da sprint, o que é uma melhoria em relação à sprint anterior. O velocity da equipe também aumentou em um ponto, porém com a quantidade de histórias não produzidas, essa melhoria se torna pouco relevante.
 
