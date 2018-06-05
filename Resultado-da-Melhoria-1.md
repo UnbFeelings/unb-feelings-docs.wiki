@@ -47,7 +47,7 @@ No [Repositório do APP], não foram encontrados blocos de código duplicado seg
 No [Repositório da API], também não foram encontrados blocos de código duplicado.
 
 ---
-### 2.1.4. Controle e Acompanhamento do Projeto
+#### 2.1.4. Controle e Acompanhamento do Projeto
 
 #### 2.1.4.1. Visão Macro do Projeto
 
@@ -188,6 +188,14 @@ Essa métrica busca verificar a satisfação dos alunos quanto ao desempenho obt
 
 Não é possível realizar no momento o cálculo do valor dessa métrica, pois a mesma tem como um de seus coeficientes de cálculo a Nota de avaliação da Auto Gerência, que é divulgada somente após o término do ciclo.Isso ocorreu porque esta métrica foi definida ao decorrer do ciclo, demandando assim que ocorra uma mudança no planejamento do formato de divulgação de notas da disciplina, o que não foi possível ocorrer até o momento.
 
+---
+#### 2.2.4. Controle e Acompanhamento do Projeto
+
+#### 2.2.4.1. Visão Macro do Projeto
+
+##### 2.2.4.1.1. Aderência ao Processo
+
+Não foi possível coletar a métrica de aderência do processo, o fato é que a métrica é baseada nas auditorias feitas pela equipe de  Garantia de Qualidade e estas não foram feitas para a sprint em questão.
 
 ## 3. Análise da Mudança
 
