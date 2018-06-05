@@ -43,6 +43,25 @@ O velocity da equipe caiu dois pontos, o que indicaria um retrocesso na produtiv
 
 ### 1.3 Melhorias Propostas
 
+|Métrica|Melhoria Proposta|
+|:--:|:--:|
+|Percentual de aderência ao processo|Documentar de maneira correta a finalização das sprints. Se possível documentar também as atividades realizadas, de maneira a facilitar o trabalho de medição. Caso uma atividade não seja feita, documentar a razão.|
+|Percentual de artefatos planejados concluídos por sprint|Documentar de maneira correta a finalização das sprints. Se possível documentar também os artefatos produzidos, de maneira a facilitar o trabalho de medição. Caso um artefato não seja feito, documentar a razão.|
+|Percentual de métricas coletadas|Tentar contornar quaisquer problemas na coleta das métricas mais difíceis e não automáticas, se possível entrevistando os membros da equipe de desenvolvimento e os stakeholders. Realizar a coleta no dia correto para que a métrica seja mais próxima da realidade.|
+|Percentual de melhoria de métricas|Relacionado a todas as outras métricas.|
+|Percentual de critérios de aceitação concluídos por feature| Produzir uma lista dos critérios de aceitação de todas as features, para que seja possível observar quais são os critérios planejados por sprint e realizar a coleta desta métrica.|
+|Percentual de histórias entregues por sprints|Identificar qual é o real problema da produtividade na equipe. Negociar com os stakeholders a realização de spikes e diminuição do escopo para trabalhar melhor no produto. Alocar mais pessoas no *front-end* que parece ser a maior dificuldade da equipe.|
+|Percentual de código testado|Focar os testes no [app], que é o repositório menos testado.|
+|Complexidade Ciclomática|Manter o trabalho que está sendo feito.|
+|Número de erros referentes a folha de estilo proposta|Continuar o trabalho feito no repositório do [app]. No repositório da [api], recomenda-se realizar a configuração de uma folha de estilo na integração contínua.|
+|Duplicação de código|Manter o trabalho que está sendo feito.|
+|Percentual de endpoints documentados|Documentar os endpoints que estão faltando.|
+|Percentual de comentários no código*|--|
+|Burndown|Continuar o trabalho que está sendo feito, se possível diminuindo as histórias em histórias e tasks para que seja possível visualizar as entregas durante a semana e a continuidade do trabalho.|
+
+\* = Como a realização de comentários no código é muito situacional, não foi feita sugestão para esta métrica.
+
+
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM
 [Planejamento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-03
 [Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-3
