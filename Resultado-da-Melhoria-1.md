@@ -301,7 +301,7 @@ A recomendação a ser feita para melhorias futuras é que os focos de melhoria 
 
 ## 3.2. Visão Macro do Projeto
 
-[FAZER]
+As métricas relacionadas a visão macro do projeto não é possível inferir se as mudanças propostas contribuiram para a melhoria ou piora do processo. Uma pelo fato de não existir insumo de para comparação entre antes e depois da adoção das mudanças e a outra pelo fato de estar estagnada no mesmo valor desde o início do ciclo.
 
 ## 3.3. Cooperação Entre Alunos
 
