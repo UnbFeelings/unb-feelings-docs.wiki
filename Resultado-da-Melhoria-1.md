@@ -89,6 +89,12 @@ No [Repositório do APP], não foram encontrados blocos de código duplicado seg
 
 No [Repositório da API], também não foram encontrados blocos de código duplicado.
 
+## 2.4. Satisfação da Alta Gerência
+### 2.4.1. Avaliação das apresentações parciais
+
+Não foi possível realizar a coleta da métrica pois não foram disponibilizados pela Alta Gerência as notas de apresentação parcial e os tópicos insatisfatórios. Assim, essa métrica tem sua análise e providência também impedidas.
+
+
 ## 3. Análise da Mudança
 
 
