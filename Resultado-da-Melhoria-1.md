@@ -97,12 +97,12 @@ No [Repositório da API], também não foram encontrados blocos de código dupli
 
 #### 2.2.2. Métrica X
 
-### 2.4. Satisfação da Alta Gerência
-#### 2.4.1. Avaliação das apresentações parciais
+### 2.3. Satisfação da Alta Gerência
+#### 2.3.1. Avaliação das apresentações parciais
 
 Não foi possível realizar a coleta da métrica pois não foram disponibilizados pela Alta Gerência as notas de apresentação parcial e os tópicos insatisfatórios. Assim, essa métrica tem sua análise e providência também impedidas.
 
-### 2.5. Satisfação dos alunos
+### 2.4. Satisfação dos alunos
 #### 2.4.1. Satisfação com a Metodologia
 
 O objetivo dessa métrica é verificar se a metodologia está adequada a disciplina. Seu cálculo é baseado no número de alterações realizadas, onde essas alterações são elencadas com todas as equipes e depois verificado o que destes pontos levantados foram realmente implementadas soluções de melhoria. Para esse ciclo considerou-se que as mudanças propostas foram as encontradas como GAP's do processo considerado IDEAL.Sendo assim a métrica possuiu o valor 6, fazendo com que a metodologia seja considerada adequada.
