@@ -494,11 +494,17 @@ Métrica relatada no seguinte [link](https://github.com/UnbFeelings/unb-feelings
   <tr>
     <th>Análise</th>
     <td> Será levado em consideração a razão entre a quantidade de auditorias feitas pela quantidade de auditorias com ao menos uma não-conformidade, tendo em vista que o ideal é está métrica sempre estar menor a cada coleta, mostrando um engajamento da equipe em resolver as não conformidades e seguir o que foi planejado.
+<ul>
+        <li>Ótimo: 100%</li>
+        <li>Bom: 70% ~ 99%</li>
+        <li>Regular: 50% ~ 69%</li>
+        <li>Ruim: 0% ~ 49%</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <th>Providência</th>
-    <td>Avaliar o que está acontecendo caso a métrica não diminua ou aumente, tentando propor melhorias no processo para que seja sanada essas não-conformidades.</td>
+    <td>Avaliar o que está acontecendo caso a métrica não esteja entre os valores entre Bom e Ótimo, tentando propor melhorias no processo para que seja sanada essas não-conformidades.</td>
   </tr>
 </table>
 
