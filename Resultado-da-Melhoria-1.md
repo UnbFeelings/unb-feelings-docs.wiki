@@ -185,12 +185,11 @@ QPP = a quantidade de pontos planejados
 
 #### 2.2.2.1 Antes da Mudança no Processo
 
-[FAZER]
+De acordo com os dados acima, o percentual de pontos de histórias completas na _sprint_ anterior a implantação das melhorias era de 18% (9 pontos concluídos de 50 planejados). Que está na faixa **RUIM** (Entre 0% e 49%) de acordo com o métrica definida.
 
 #### 2.2.2.2 Após a Mudança no Processo
 
-[FAZER]
-
+Após a mudança no processo, o percentual de pontos de histórias completas aumentou para 19,35% (6 pontos completos de 31 planejados) entretanto pode-se perceber que por mais que a porcentagem tenha aumentado o número de pontos completos diminuiu, e por mais que esse número não tivesse diminuído a essa porcentagem ainda está na faixa **RUIM** de acordo com a métrica definida.
 
 ## 2.3. Métricas de Cooperação Entre os Alunos
 
