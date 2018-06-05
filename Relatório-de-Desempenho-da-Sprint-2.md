@@ -50,3 +50,4 @@ O GQM da equipe busca verificar qual o nível de desempenho da equipe de desenvo
 [Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-2
 [api]:https://github.com/UnbFeelings/unb-feelings-api
 [app]:https://github.com/UnbFeelings/unb-feelings-web-app
+[revisão]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-2
