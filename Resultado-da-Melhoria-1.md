@@ -321,7 +321,7 @@ As métricas relacionadas a visão macro do projeto não é possível inferir se
 
 ## 3.6. Satisfação do Cliente
 
-[FAZER]
+Para a análise da satisfação do cliente é preciso as notas de avaliação que ainda serão entregues.
 
 
 
