@@ -272,11 +272,12 @@ Não é possível realizar no momento o cálculo do valor dessa métrica, pois a
 
 #### 2.6.1.1 Antes da Mudança no Processo
 
-[FAZER]
+Até o dia 7 de Junho de 2018 às 01:34 as notas não foram disponibilizadas pelo cliente. 
 
 #### 2.6.1.2 Após a Mudança no Processo
 
-[FAZER]
+Até o dia 7 de Junho de 2018 às 01:34 as notas não foram disponibilizadas pelo cliente. 
+
 
 ---
 
