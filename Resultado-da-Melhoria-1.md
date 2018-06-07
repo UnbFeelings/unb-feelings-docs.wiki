@@ -226,8 +226,6 @@ Na equipe de Desenvolvimento houve:
 
 [[images/var_dev.png]]
 
-
-
 Na equipe de Qualidade houve:
 
 [[images/var_gqa.png]]
@@ -236,6 +234,7 @@ E na equipe de Processo houve:
 
 [[images/var_processo.png]]
 
+Com isso pode-se observar que, quanto **menor** o resultado do índice, menor é a divergência da opinião da equipe em relação ao integrante; caso o índice seja **alto** é um pouco inconclusivo chegar em algum resultado já que há muita divergência dos integrantes em relação ao indivíduo.
 
 ## 2.4. Métricas de Satisfação da Alta Gerência
 
