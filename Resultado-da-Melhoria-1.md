@@ -284,14 +284,16 @@ Não é possível realizar no momento o cálculo do valor dessa métrica, pois a
 
 #### 2.6.2.1 Antes da Mudança no Processo
 
-Antes da mudança do processo, no **ciclo 1**, o time de desenvolvimento é dividido em duas equipes menores, uma para o _front_ e outra para o _back_, assim como as _issues_ de cada time é aberta nos respectivos repositórios. No ciclo 01 não se teve a documentação do backlog, e tampouco o próprio ZenHub foi usado corretamente. 
-De tal forma que as issues não estavam com as labels corretas, algumas não tinham estimativa e nem milestones. Do time de back foi possível contabilizar as histórias entregues: 5 histórias e 2 histórias que não foram consideradas por ter as labels _deprecated_ e _invalid_. 
-No time de front não está claro quantas histórias foram planejadas, quais foram as histórias e nem quais foram entregues. 
+Antes da mudança do processo, no **ciclo 1**, o time de desenvolvimento foi dividido em duas equipes menores, uma para o _front_ e outra para o _back_, assim como as _issues_ de cada time é aberta nos respectivos repositórios. No **ciclo 01** não se teve a documentação do _[backlog](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-1)_, e tampouco o próprio ZenHub foi usado corretamente. 
+De tal forma que as issues não estavam com as _labels_ corretas, algumas não tinham estimativa e nem _milestones_. 
+
+* Do time de _back_ foi possível contabilizar as histórias entregues: 5 histórias e 2 histórias que não foram consideradas por ter as labels _deprecated_ e _invalid_. 
+* No time de _front_ não está claro quantas histórias foram planejadas, quais foram as histórias e nem quais foram entregues. 
 
 #### 2.6.2.2 Após a Mudança no Processo
 
-[FAZER]
-
+Após a mudança do processo, que aconteceu após o início do **ciclo 02**, a [release 02](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2) foi documentado assim como era previsto no [processo](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2012-planejar-release) por meio de **épicos**, _**features**_ e histórias. Também foi documento, seguindo o processo, a retrospectiva e quais histórias foram planejadas e entregues.
+Foram entregues 16 histórias do total de 20 na **release 02** até o dia 07 de Junho de 2018 às 01:27. O que representa 80% de histórias entregues durante todo o ciclo.
 
 # 3. Análise da Mudança
 
