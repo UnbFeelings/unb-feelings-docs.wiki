@@ -199,7 +199,7 @@ Com base nos dados coletados até agora, não é possível dar um parecer se as 
 
 #### 2.3.1.1 Antes da Mudança no Processo
 
-[FAZER]
+A aplicação do questionário não contemplou perguntas que diferenciassem o processo anterior e após a mudança.
 
 #### 2.3.1.2 Após a Mudança no Processo
 
@@ -345,7 +345,7 @@ As métricas relacionadas a visão macro do projeto não é possível inferir se
 
 ## 3.3. Cooperação Entre Alunos
 
-[FAZER]
+Alguns membros das equipes de desenvolvimento e qualidade não responderam ao formulário, o que compromete a amostra, já que a população limitada já é pequena. Assim como a falta de algumas perguntas comprometeu a análise de antes da mudança do processo. 
 
 ## 3.4. Satisfação da Alta Gerência
 
@@ -357,7 +357,7 @@ As métricas relacionadas a visão macro do projeto não é possível inferir se
 
 ## 3.6. Satisfação do Cliente
 
-Para a análise da satisfação do cliente é preciso as notas de avaliação que ainda serão entregues.
+Para a análise da satisfação do cliente é preciso as notas de avaliação que ainda serão entregues. E para as histórias entregues foi observado a importância do uso correto da ferramenta utilizada (ZenHub) como colocar as informações mínimas necessárias como _labels_, _milestones_, _sprints_ e estimativa. 
 
 
 
