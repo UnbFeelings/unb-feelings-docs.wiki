@@ -284,7 +284,9 @@ Não é possível realizar no momento o cálculo do valor dessa métrica, pois a
 
 #### 2.6.2.1 Antes da Mudança no Processo
 
-[FAZER]
+Antes da mudança do processo, no **ciclo 1**, o time de desenvolvimento é dividido em duas equipes menores, uma para o _front_ e outra para o _back_, assim como as _issues_ de cada time é aberta nos respectivos repositórios. No ciclo 01 não se teve a documentação do backlog, e tampouco o próprio ZenHub foi usado corretamente. 
+De tal forma que as issues não estavam com as labels corretas, algumas não tinham estimativa e nem milestones. Do time de back foi possível contabilizar as histórias entregues: 5 histórias e 2 histórias que não foram consideradas por ter as labels _deprecated_ e _invalid_. 
+No time de front não está claro quantas histórias foram planejadas, quais foram as histórias e nem quais foram entregues. 
 
 #### 2.6.2.2 Após a Mudança no Processo
 
