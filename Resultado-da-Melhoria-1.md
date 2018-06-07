@@ -285,7 +285,7 @@ Até o dia 7 de Junho de 2018 às 01:34 as notas não foram disponibilizadas pel
 
 #### 2.6.2.1 Antes da Mudança no Processo
 
-Antes da mudança do processo, na _sprint 02_ foram entregues 3 histórias (como débito da _sprint 01_) que representa 30% da _sprint_ e 20% da _release 02_. 
+Antes da mudança do processo, na _sprint 02_ foram entregues 3 histórias (como débito da _sprint 01_) que representa 30% da _sprint_ e 20% da _release 02_ e se está na faixa **ruim**, seguindo as [métricas de avaliação](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-para-avaliar-a-Melhoria-do-Processo#m%C3%A9trica-1222---percentual-de-issues-entregues-dentro-do-prazo)
 
 |Sprint|Porcentagem|Análise|
 |---|---|---|
@@ -295,7 +295,7 @@ Antes da mudança do processo, na _sprint 02_ foram entregues 3 histórias (como
 #### 2.6.2.2 Após a Mudança no Processo
 
 
-Após a mudança no processo, Foram entregues 16 histórias do total de 20 na **release 02** até o dia 07 de Junho de 2018 às 01:27. O que representa 80% de histórias entregues durante todo o ciclo.
+Após a mudança no processo, na _sprint 03_ até o dia 07 de Junho de 2018 às 01:27 foram entregues 9 histórias, representando 45% da _release_. Significa que está na faixa **ruim** ainda, mesmo que tenha aumentado o número de histórias entregues.
 
 # 3. Análise da Mudança
 
