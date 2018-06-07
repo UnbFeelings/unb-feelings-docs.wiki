@@ -203,7 +203,38 @@ Com base nos dados coletados até agora, não é possível dar um parecer se as 
 
 #### 2.3.1.2 Após a Mudança no Processo
 
-Não foi possível realizar a coleta da métrica pois não foram disponibilizados pela Alta Gerência, nem pelos alunos o formulário com os tópicos que seriam avaliados pelos integrantes da equipe. Assim, essa métrica tem sua análise e providência também impedidas.
+Sobre a aplicação e participação dos integrantes das equipes podemos, primeiramente, observar a aderência dos times perante a documento aplicado:
+
+* Da equipe de Desenvolvimento:
+
+[[images/dev.png]]
+
+* Da equipe de Qualidade:
+
+[[images/GQA.png]]
+
+* Da equipe de Processo:
+
+[[images/Processo.png]]
+
+Pode-se observar que a maior aderência foi da equipe de *processos (12/12)* e a menor aderência foi da equipe de *desenvolvimento (5/14)*. Com isso os dados apresentados a seguir podem não refletir a total opinião das equipes, já que nem todos participaram do *forms*.
+
+Fora disponibilizado formulários em que era solicitado a votação, de **1 a 10**, onde *1* era nenhuma participação e *10* participação plena do projeto, para todos os integrantes da sua equipe.
+Utilizando de recursos estatísticos, foi obtido a **variância** das notas de cada integrante, pois dessa forma era possível analisar a participação de cada aluno perante a visão de toda a equipe no qual ele pertence.
+
+Na equipe de Desenvolvimento houve:
+
+[[images/var_dev.png]]
+
+
+
+Na equipe de Qualidade houve:
+
+[[images/var_gqa.png]]
+
+E na equipe de Processo houve:
+
+[[images/var_processo.png]]
 
 
 ## 2.4. Métricas de Satisfação da Alta Gerência
