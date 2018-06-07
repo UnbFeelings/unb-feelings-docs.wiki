@@ -225,7 +225,9 @@ Não foi possível realizar a coleta da métrica pois não foram disponibilizado
 
 #### 2.5.1.1 Antes da Mudança no Processo
 
-[FAZER]
+Antes da mudança do processo, a definição dessa métrica ainda não estava feita.Logo, não foram realizadas as atividades necessárias para que os insumos utilizados no cálculo do seu valor fossem coletadas.
+
+Essa comparação será realizada no próximo ciclo,utilizando como insumo o valor desse ciclo.
 
 #### 2.5.1.2 Após a Mudança no Processo
 
@@ -241,7 +243,9 @@ No próximo ciclo deve-se realizar no início do mesmo o levantamento para que a
 
 #### 2.5.2.1 Antes da Mudança no Processo
 
-[FAZER]
+Antes da mudança do processo, a definição dessa métrica ainda não estava feita.Logo, não foram realizadas as atividades necessárias para que os insumos utilizados no cálculo do seu valor fossem coletadas.
+
+Essa comparação será realizada no próximo ciclo,utilizando como insumo o valor desse ciclo.
 
 #### 2.5.2.2 Após a Mudança no Processo
 
