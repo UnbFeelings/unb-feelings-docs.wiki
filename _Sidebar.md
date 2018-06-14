@@ -58,5 +58,6 @@
 
 ### Sprint 3
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-03)
+* [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-3)
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-3)
 * [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relat%C3%B3rio-de-Desempenho-da-Sprint-3)
