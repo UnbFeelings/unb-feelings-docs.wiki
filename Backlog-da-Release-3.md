@@ -19,7 +19,7 @@
 
 ### Feature 01 (E01FE01) - Publicar Apoio
 
-Essa feature tem como objetivo permitir a publicação de um apoio de um membro à. Portanto, permite que um membro do UnBFeelings preste apoio a outro membro do UnBFeelings.
+Essa feature tem como objetivo permitir a publicação de um apoio de um membro à outro membro. Portanto, permite que um membro do UnBFeelings preste apoio a outro membro do UnBFeelings.
 
 ### Feature 02 (E01FE02) - Gerenciar Apoio
 
