@@ -41,6 +41,7 @@
 * [Backlog do Produto](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-do-Produto)
 * [Backlog da Release 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-1)
 * [Backlog da Release 2](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2)
+* [Backlog da Release 3](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3)
 
 ## Release 2
 
