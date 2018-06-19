@@ -24,7 +24,7 @@
 - O usuário apoiado deve ser capaz de visualizar os apoios que ele prestou.
 - Outros usuários não devem ser capazes de visualizar os apoios que um usuário específico prestou.
 
-#### 1.2.3. (E01F02US03) - Eu, como usuário, desejo excluir apoio prestado à mim por outro perfil para 
+#### 1.2.3. (E01F02US03) - Eu, como usuário, desejo excluir apoio prestado à mim por outro perfil para apagar um feedback que não foi do meu agrado.
 
 **Critérios de Aceitação**
 - Com base na visualização dos apoios, o usuário deve ser capaz de excluir um apoio do seu perfil.
