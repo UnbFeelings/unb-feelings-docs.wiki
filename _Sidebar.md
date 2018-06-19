@@ -43,21 +43,21 @@
 * [Backlog da Release 2](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2)
 * [Backlog da Release 3](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3)
 
-## Release 2
+### Release 2
 
-### Sprint 1
+#### Sprint 1
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-01)
 * [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1)
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-1)
 * [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relatório-de-Desempenho-da-Sprint-1)
 
-### Sprint 2
+#### Sprint 2
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-02)
 * [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-2)
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-2)
 * [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relat%C3%B3rio-de-Desempenho-da-Sprint-2)
 
-### Sprint 3
+#### Sprint 3
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-03)
 * [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-3)
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-3)
