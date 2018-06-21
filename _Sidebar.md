@@ -67,9 +67,9 @@
 ### Release 3
 
 #### Sprint 1
-* [Planejamento]()
-* [Revisão/Retrospectiva]()
+* [Planejamento](https://)
+* [Revisão/Retrospectiva](https://)
 
 #### Sprint 2
-* [Planejamento]()
-* [Revisão/Retrospectiva]()
+* [Planejamento](https://)
+* [Revisão/Retrospectiva](htttps://)
