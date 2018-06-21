@@ -19,10 +19,10 @@ As issues foram planjeadas utilizando tamanhos de camiseta. Os desenvolvedores d
 
 ### Issues Planejadas
 
-[#62] FT01 US01 - Publicar no perfil de um usuário
-[#65] FT01 US01 - Bloquear o perfil de outro usuário
-[#68] REQT 10 - Implementar Entrega Contínua
-[#69] BUG - Posts por um mesmo usuário aparecem como usuário diferente
+[#62] FT01 US01 - Publicar no perfil de um usuário  
+[#65] FT01 US01 - Bloquear o perfil de outro usuário  
+[#68] REQT 10 - Implementar Entrega Contínua  
+[#69] BUG - Posts por um mesmo usuário aparecem como usuário diferente  
 
 
 A pontuação escolhida para cada issue está em seu card, assim como os desenvolvedores atribuídos a elas.
