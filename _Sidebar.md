@@ -67,7 +67,7 @@
 ### Release 3
 
 #### Sprint 1
-* [Planejamento](https://)
+* [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-Sprint-1-Release-3)
 * [Revisão/Retrospectiva](https://)
 
 #### Sprint 2
