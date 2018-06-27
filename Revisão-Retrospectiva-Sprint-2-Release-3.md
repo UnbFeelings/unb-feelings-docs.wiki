@@ -3,10 +3,10 @@
 **Nenhuma história foi concluída por completo**.
 
 ### O que não foi feito:
-* [#62] FT01 US01 - Publicar no perfil de um usuário  
-* [#65] FT01 US01 - Bloquear o perfil de outro usuário  
-* [#68] REQT 10 - Implementar Entrega Contínua
-* [#69] BUG - Posts por um mesmo usuário aparecem como usuário diferente  
+* [#62 - FT01 US01 - Publicar no perfil de um usuário][#62] 
+* [#65 - FT01 US01 - Bloquear o perfil de outro usuário][#65]
+* [#68 - REQT 10 - Implementar Entrega Contínua][#68]
+* [#69 - BUG - Posts por um mesmo usuário aparecem como usuário diferente][#69]
 
 # Retrospectiva
 ### A equipe cumpriu a previsão da sprint ? 
@@ -24,7 +24,7 @@ Velocity: 0
 
 [#62]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/62
 [#63]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/63
-[#68]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/64
+[#64]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/64
 [#71]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/71
 [#65]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/65
 [#68]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/68
