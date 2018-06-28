@@ -7,7 +7,7 @@
 
 ### 1.1 Responsáveis
 
-Mariana de Souza Mendes
+Mariana de Souza Mendes e Gustavo Lopes
 
 ### 1.2. Índice de Métricas
 
