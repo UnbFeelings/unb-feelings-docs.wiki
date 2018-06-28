@@ -9,6 +9,8 @@ Product Owner: Jonathan Moraes.
 
 ## Planejamento
 
+**Duração da Sprint**: 19/06~26/06.
+
 Como a equipe possui um tempo curto para desenvolver as histórias, e existem poucas histórias para serem realizadas em relação ao número de membros na equipe, foi decidido que seriam alocadas, para este sprint, **duas histórias de usuário**, um **bug** a ser resolvido, e **um requisito técnico**.
 
 As histórias foram escolhidas pelo fato de que elas bloqueiam o resto do trabalho. Por conta disso, elas devem ser resolvidas o mais rápido possível, preferencialmente antes do final da sprint. O requisito técnico foi escolhido porque é um requisito exigido pelo PO, que foi comentado na reunião de elicitação de requisitos. O bug foi escolhido porque é algo de fundamental importância no funcionamento do Unbfeelings e precisa ser corrigido, porém tem menor urgência.
