@@ -241,7 +241,14 @@ Também não foi encontrado o Velocity da Sprint.
 |Percentual de comentários no código (API)** | 32,2% (MÉDIA)| Não há indicador para essa porcentagem |
 
 \* = Não existe folha de estilo configurada na integração contínua da API.
-
+3.1 Processo
+| Objetivo | Questão | Métrica | Justificativa |
+|:--:|:--:|:--:||:--:|
+3.2 Produto
+| Objetivo | Questão | Métrica | Justificativa |
+|:--:|:--:|:--:||:--:|
+3.3 Equipe
+| Objetivo | Questão | Métrica | Justificativa |
 ---
 
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
