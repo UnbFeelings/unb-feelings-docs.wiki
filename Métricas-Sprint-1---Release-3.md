@@ -84,7 +84,7 @@ A **quantidade de métricas planejadas** foi retirada do [Planejamento das Colet
 
 A **quantidade de métricas coletadas** foi retirada deste documento.
 
-<b>No total, foi planejada a coleta de 19 métricas, de maneira que 18 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 19/19 * 100 = 100%.</b>
+<b>No total, foi planejada a coleta de 19 métricas, de maneira que as 19 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 19/19 * 100 = 100%.</b>
 
 ---
 
