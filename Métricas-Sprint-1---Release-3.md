@@ -240,7 +240,7 @@ Também não foi encontrado o Velocity da Sprint.
 |Percentual de comentários no código (APP)** | 4.6% (MÉDIA)| RUIM |
 |Percentual de comentários no código (API)** | 32,2% (MÉDIA)| Não há indicador para essa porcentagem |
 
-\* = Não existe folha de etilo configurada na integração contínua da API.
+\* = Não existe folha de estilo configurada na integração contínua da API.
 
 ---
 
