@@ -215,7 +215,7 @@ Não foi possível encontrar do [Repositório da API][Repositório da API] e do 
 
 * **Velocity**
 
-Também não foi encontrado o Velocity da Sprint.
+O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [documento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-Sprint-2-Release-3).
 
 ---
 
