@@ -3,7 +3,7 @@
 * Número da Sprint: 1
 * Release: 3 
 * Planejamento da Sprint: [Planejamento][Planejamento da Sprint]
-* Data: 21/06/2018 até 27/06/2018
+* Data: 19/06/2018 até 26/06/2018
 
 ### 1.1 Responsáveis
 
