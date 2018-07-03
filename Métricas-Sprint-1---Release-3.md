@@ -242,11 +242,125 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 
 \* = Não existe folha de estilo configurada na integração contínua da API.
 
-3.1 Processo
+### 3.1 Processo
 
-| Objetivo | Questão | Métrica | Justificativa |
-|--|:--:|:--:|--:|
-| Algo | Algo | Algo| Algo|
+### 3.1.1
+
+<table>
+    <tr>
+        <th colspan="2">O1: Garantir que o processo seja adequado ao contexto da equipe
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: A equipe está aderindo ao processo?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>Percentual de aderência ao processo</td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>50% - Regular</td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> O resultado indica uma aderência parcial ao processo, o que pode implicar 
+      que o processo está relativamente adequado à realidade da equipe. 
+      De acordo com o GQM, é necessário investigar os 2 pontos de varição, são eles:
+      Disposição da equipe e tempo para realizar as atividades. 
+      Nesse sentido, o objetivo de garantir que o processo seja adequado não está sendo cumprido.</td>
+  </tr>
+</table>  
+
+### 3.1.2
+<table>
+    <tr>
+        <th colspan="2">O1: Garantir que o processo seja             adequado ao contexto da equipe
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: A equipe está executando as atividades propostas?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>Percentual de artefatos planejados concluídos por sprint</td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>66.66% - Regular</td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> O resultado demonstra que a equipe está deixando de executar algumas 
+      atividades propostas para o processo. De acordo com o GQM, a adequação do processo ao contexto da equipe não está garantido em sua totalidade.</td>
+  </tr>
+</table>
+
+
+### 3.1.3
+<table>
+    <tr>
+        <th colspan="2">O1: Garantir que o processo seja adequado ao contexto da equipe
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: A equipe está executando as atividades propostas?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>Percentual de melhoria de métricas</td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>66.66% - Regular</td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td>
+      <li>Todas as métricas foram coletadas, ou seja, houve insumo para a coleta e a atividade foi realizada por completo.</li>
+      <li>Percentual de código testado (API) subiu de 87.405% para 88%.</li>
+      <li>Percentual de código testado (APP) melhorou, de 27% foi para 35%.</li>
+      <li>Complexidade Ciclomática, do App e API, manteve a estabilidade no nível ótimo.</li>
+      <li>Quantidade de erros, duplicação de código mantiveram nível ótimo </li>
+      <li>Burndown estável, com entrega semanal</li>
+      <li>Taxa de documentação de endpoints apresentou uma pequena queda, de 88.46%	para 85,19%</li>
+      <br> Dessa forma, o resultado se mostra associado principalmente à qualidade com que o processo de desenvolvimento e medição foram executados. No geral, as métricas estão boas, sendo que cabe atenção à metrica de documentaçao de endpoints. O objetivo de garantir que o processo seja adequado está sendo atingido aos poucos.
+      </td>
+  </tr>
+</table>
+
+### 3.1.4
+<table>
+    <tr>
+        <th colspan="2">O1: Garantir que o processo seja             adequado ao contexto da equipe
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: A equipe está executando as atividades propostas?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>Percentual de métricas coletadas</td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>100% - Ótimo</td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td>O resultado de 100% indica cumprimento total das atividades de coleta de métricas. Executar as atividades propostas, acerca do processo de medição, nesse caso, garante adequação desse processo ao contexto da equipe.</td>
+  </tr>
+</table>
+
+
 
 3.2 Produto
 
