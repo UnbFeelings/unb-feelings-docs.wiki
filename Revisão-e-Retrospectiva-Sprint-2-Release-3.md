@@ -14,7 +14,7 @@
 
 # Retrospectiva
 ### A equipe cumpriu a previsão da sprint ? 
-Não. Algumas histórias não foram realizadas. Além disso, a história de [#68 Implementar Entrega Contínua] não foi implementada por completo, porque a parte da continuidade da entrega não foi feita.
+Não. Algumas histórias não foram realizadas. Além disso, a história de [#68 Implementar Entrega Contínua][#68] não foi implementada por completo, porque a parte da continuidade da entrega não foi feita.
 
 ### Houve trabalho adicionado ou removido durante a sprint ? 
 Não.
