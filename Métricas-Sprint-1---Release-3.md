@@ -215,7 +215,7 @@ Não foi possível encontrar do [Repositório da API][Repositório da API] e do 
 
 * **Velocity**
 
-O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [documento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-Sprint-2-Release-3).
+O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [documento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-Sprint-1-Release-3).
 
 ---
 
@@ -548,7 +548,7 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 [Planejamento da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-Sprint-1-Release-3
 [Repositório da API]:https://github.com/UnbFeelings/unb-feelings-api
 [Repositório do APP]:https://github.com/UnbFeelings/unb-feelings-web-app
-[Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-Sprint-2-Release-3
+[Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-Sprint-1-Release-3
 [coveralls]:https://coveralls.io/github/UnbFeelings/
 [sonar]:https://www.sonarqube.org/
 [eslint]:https://eslint.org/
