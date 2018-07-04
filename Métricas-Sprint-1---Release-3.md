@@ -436,6 +436,30 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   </tr>
 </table>
 
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenabilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: O código está seguindo boas práticas de programação?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Número de erros referentes à folha de estilo proposta <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 0 do App - Ótimo <br>2. - da API </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> O App segue a folha de estilo proposta, fazendo com que seja escrito de uma maneira comum, entretanto, não há nenhuma folha de estilo para a API, por isso não há como mensurar.</td>
+  </tr>
+</table>
+
 3.3 Equipe
 
 | Objetivo | Questão | Métrica | Justificativa |
