@@ -26,9 +26,11 @@ O [BUG][#69] não foi corrigido. Não se sabe o motivo.
 Velocity: 24
 
 [#62]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/62
-[#63]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/63
-[#64]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/64
-[#71]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/71
 [#65]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/65
 [#68]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/68
 [#69]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/69
+[#71]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/71
+[#67]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/67
+[#66]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/66
+[#64]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/64
+[#63]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/63
