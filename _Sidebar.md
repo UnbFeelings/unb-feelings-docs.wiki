@@ -72,5 +72,5 @@
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-1---Release-3)
 
 #### Sprint 2
-* [Planejamento](https://)
+* [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-da-Sprint-2-Release-3)
 * [Revisão/Retrospectiva](htttps://)
