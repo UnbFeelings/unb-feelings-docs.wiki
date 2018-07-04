@@ -390,7 +390,7 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 
 <table>
     <tr>
-        <th colspan="2">O1: Garantir a manutenabilidade do código
+        <th colspan="2">O2: Garantir a manutenabilidade do código
         </th>
     </tr>
     <tr>
@@ -409,6 +409,30 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   <tr>
       <th>Comentários</th>
       <td> Houve aumento da cobertura de testes tanto no App quanto na API. No App aumentou-se em 8% de cobertura, entretanto continua com um nível ruim e na API houve um aumento de 0,595%, mantendo-se no nível bom. Isso demonstra que a cobertura de teste continua deficitária no APP, sendo necessário aumentar os esforços para que os testes no App alcancem um nível satisfatório para a manutenabilidade.</td>
+  </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenabilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: O código está seguindo boas práticas de programação?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Complexidade Ciclomática <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 1,30 do App - Ótimo <br>2. 1,63 da API - Ótimo </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> A complexidade ciclomática praticamente se manteve. Isto significa que a complexidade baseada nos caminhos de execução permanece baixa.</td>
   </tr>
 </table>
 
