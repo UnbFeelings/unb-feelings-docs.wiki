@@ -73,4 +73,4 @@
 
 #### Sprint 2
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-da-Sprint-2-Release-3)
-* [Revisão/Retrospectiva](htttps://)
+* [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-e-Retrospectiva-Sprint-2-Release-3)
