@@ -362,8 +362,8 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 
 
 
-3.2 Produto
-
+### 3.2 Produto
+## 3.2.1
 <table>
     <tr>
         <th colspan="2">O1: Garantir que o Software atenda as necessidades do cliente
@@ -388,6 +388,7 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   </tr>
 </table>
 
+## 3.2.2
 <table>
     <tr>
         <th colspan="2">O2: Garantir a manutenabilidade do código
@@ -414,7 +415,7 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 
 <table>
     <tr>
-        <th colspan="2">O2: Garantir a manutenabilidade do código
+        <th colspan="2">O2: Garantir a manutenibilidade do código
         </th>
     </tr>
     <tr>
@@ -457,6 +458,78 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   <tr>
       <th>Comentários</th>
       <td> O App segue a folha de estilo proposta, fazendo com que seja escrito de uma maneira comum, entretanto, não há nenhuma folha de estilo para a API, por isso não há como mensurar.</td>
+  </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenibilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: O código está seguindo boas práticas de programação?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Duplicação de código <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 0 duplicações no App <br>2. 0 duplicações na API </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Sem duplicações no código, persistência em fazer com que a manutenibilidade continue melhor. *Observar que há 4 duplicações no código do App, porém anotado na tabela que há 0.</td>
+  </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenibilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 03: Quanto do software está documentado?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Percentual de endpoints testados <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>85,19% - Bom </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Houve um decréscimo na medida de 3,27%, entretanto continua num bom nível, significando que os endpoints foram testados em quase sua totalidade.</td>
+  </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenibilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 03: Quanto do software está documentado?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Percentual de comentários no código <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 4,6% no App - Ruim <br> 2. 85,19% na API  - Ruim</td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> No App consta menos comentários que o recomendável na definição da métrica, podendo ter o risco de deixar obscuro algumas lógicas, na API, entretanto, há um volume de comentários em excesso, podendo ficar extramente verboso.</td>
   </tr>
 </table>
 
