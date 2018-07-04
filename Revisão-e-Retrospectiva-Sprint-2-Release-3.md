@@ -1,0 +1,34 @@
+# Revisão
+### O que foi feito:
+* [#62] FT01 US01 - Publicar no perfil de um usuário  (Testes)  
+* [#65] FT01 US01 - Bloquear o perfil de outro usuário  (Testes)  
+* [#68] REQT 10 - Implementar Entrega Contínua  
+* [#71] FT02 US01 - Visualizar apoios recebidos  
+* [#67] FT02 US02 - Desbloquear um usuário anteriormente bloqueado  
+* [#66] FT02 US01 - Visualizar lista de usuários bloqueados  
+* [#64] FT02 US03 - Excluir apoio prestado  
+* [#63] FT02 US02 - Visualizar apoios dados  
+
+### O que não foi feito:
+* [#69 - BUG - Posts por um mesmo usuário aparecem como usuário diferente][#69]
+
+# Retrospectiva
+### A equipe cumpriu a previsão da sprint ? 
+Não. Algumas histórias não foram realizadas. Além disso, a história de [#68 Implementar Entrega Contínua] não foi implementada por completo, porque a parte da continuidade da entrega não foi feita.
+
+### Houve trabalho adicionado ou removido durante a sprint ? 
+Não.
+
+### Algum trabalho não foi concluído dentro do sprint? Se sim, por quê? 
+O [BUG][#69] não foi corrigido. Não se sabe o motivo.
+
+### Qual foi a velocidade do time durante este sprint ? 
+Velocity: 24
+
+[#62]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/62
+[#63]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/63
+[#64]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/64
+[#71]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/71
+[#65]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/65
+[#68]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/68
+[#69]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/69
