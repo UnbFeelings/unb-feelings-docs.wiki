@@ -1,0 +1,266 @@
+## 1. Identificadores da Sprint
+
+* Número da Sprint: 2
+* Release: 3 
+* Planejamento da Sprint: [Planejamento][Planejamento da Sprint]
+* Data: 27/06/2018 até 03/07/2018
+
+### 1.1 Responsáveis
+
+Mariana de Souza Mendes e Gustavo Lopes
+
+### 1.2. Índice de Métricas
+
+É importante ressaltar que a coleta das métricas foi feita no dia 04/07, ou seja, a sprint já havia acabado. Entretanto a branch develop ainda estava desatualizada, logo tivemos que coletar das branchs em que a Equipe de Desenvolvimento estava trabalhando. 
+
+| Métrica | Coletada? | Justificativa |
+|:--:|:--:|:--:|
+|Percentual de aderência ao processo| ✔ | -- |
+|Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
+|Percentual de métricas coletadas| ✔ | -- |
+|Percentual de melhoria de métricas| ✔ | -- |
+|Percentual de critérios de aceitação concluídos por feature| ✔ |  |
+|Percentual de histórias entregues por sprints|✔| -- |
+|Percentual de código testado (APP)|✔| -- |
+|Percentual de código testado (API)|✔| -- |
+|Complexidade Ciclomática (APP) |✔| -- |
+|Complexidade Ciclomática (API)|✔| -- |
+|Número de erros referentes a folha de estilo proposta (APP)|✔| -- |
+|Número de erros referentes a folha de estilo proposta (API)|✔| -- |
+|Duplicação de código (APP)|✔| -- |
+|Duplicação de código (API)|✔| -- |
+|Percentual de endpoints documentados |✔| -- |
+|Percentual de comentários no código* (APP)|✔| -- |
+|Percentual de comentários no código* (API)|✔| -- |
+|Burndown|✔| -- |
+|Velocity|✔| -- |
+
+## 2. Métricas Coletadas
+
+* **Percentual de aderência ao processo**
+
+A **quantidade de atividades planejadas para a sprint** foi coletada do conjunto de atividades definidas no [processo de desenvolvimento][processo de desenvolvimento].
+A **quantidade de atividades realizadas** foi coletada com uma entrevista com um dos membros da equipe de desenvolvimento.
+
+| Atividade | Realizada? |
+|:--:|:--:|
+|Elicitar Requisitos|?*|
+|Analisar Requisitos|?*|
+|Refinar Requisitos|?*|
+|Documentar Requisitos|?*|
+|Validar Requisitos|?*|
+|Planejar Sprint|✔|
+|Desenvolver|✔|
+|Testar|✔|
+|Realizar Stand Up|?*|
+|Integrar|✔|
+|Revisar|✔|
+|Realizar Retrospectiva|✔|
+
+\* = Não foi encontrada evidência da realização da atividade, e não foi possível obter resposta dos membros da equipe de desenvolvimento.
+
+**QPS = , QAR = 12; PAP = 6/12 * 100 => 50%**
+
+---
+
+* **Percentual de artefatos planejados concluídos por sprint**
+
+A **quantidade de artefatos planejados** foi coletada do [Processo de Desenvolvimento][processo de desenvolvimento].
+A **quantidade de artefatos concluídos** foi coletada deste repositório.
+
+|Artefato|Concluído?|
+|:--:|:--:|
+|Backlog da Sprint|✔|
+|Incremento de Software|✔|
+|Relatório da Retrospectiva|✔|
+
+\* = Não foi encontrada evidência da realização do relatório.
+
+**QAP = 3 , QAC = 3 => PAP = 3/3 * 100 = 100%**
+
+---
+
+* **Percentual de métricas coletadas**
+
+A **quantidade de métricas planejadas** foi retirada do [Planejamento das Coletas][plano de medição] e do [Plano GQM][Plano GQM].
+
+A **quantidade de métricas coletadas** foi retirada deste documento.
+
+<b>No total, foi planejada a coleta de 19 métricas, de maneira que as 19 foram realizadas. Logo, o percentual de métricas coletadas foi de QMC / QMP *100 => 19/19 * 100 = 100%.</b>
+
+---
+
+* **Percentual de melhoria de métricas**
+
+As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na tabela abaixo. As métricas não citadas ou não melhoraram, ou se mantiveram ruins.
+
+|Métrica|Valor Sprint Anterior| Valor Atual|
+|:--:|:--:|:--:|
+|Percentual de métricas coletadas| 100% | 100%|
+|Percentual de código testado (API)|88%|89%|
+|Percentual de código testado (APP)|35%|35%|
+|Complexidade Ciclomática (APP)|1.30|1.39|
+|Complexidade Ciclomática (API)|1.63|1.62|
+|Número de erros referentes a folha de estilo proposta|0%|0%|
+|Duplicação de código (APP)|0%|0%|
+|Duplicação de código (API)|0%|0%|
+|Burndown|Entregas ao longo da semana|Entregas ao longo da semana|
+|Percentual de comentários no código (API)| 32,2% | 32% |
+|Percentual de comentários no código (APP)| 4,6% | 4,47% |
+|Percentual de endpoints documentados|85,19%|84,37%|
+
+PMM = QMM / QTM * 100 => (12/18) * 100 = 66.66%
+
+---
+
+
+* **Percentual de histórias entregues por sprints**
+
+A **quantidade de histórias planejadas** foi retirada do [Planejamento da Sprint][Planejamento da Sprint].
+
+A **quantidade de histórias concluídas** foi retirada do [Repositório da API][Repositório da API] e do [Repositório do APP][Repositório do APP] e também do documento de [Retrospectiva da Sprint][Revisão e Retrospectiva da Sprint]
+
+
+|Artefato|Concluído?|
+|:--:|:--:|
+|#62 FT01 US01 - Publicar no perfil de um usuário (Testes)|✔|
+|#65 FT01 US01 - Bloquear o perfil de outro usuário (Testes)|✔|
+|#68 REQT 10 - Implementar Entrega Contínua|✔|
+|#71 FT02 US01 - Visualizar apoios recebidos|✔|
+|#67 FT02 US02 - Desbloquear um usuário anteriormente bloqueado|✔|
+|#66 FT02 US01 - Visualizar lista de usuários bloqueados|✔|
+|#64 FT02 US03 - Excluir apoio prestado|✔|
+|#63 FT02 US02 - Visualizar apoios dados|✔|
+|#69 - BUG - Posts por um mesmo usuário aparecem como usuário diferente|X|
+
+**PHE = QHC / QHP * 100 =>  8/9 * 100 = 88,88%**
+
+---
+
+* **Percentual de código testado**
+
+O percentual de código testado foi obtido da análise a partir da ferramenta incluída na integração contínua, o [coveralls][coveralls].
+
+**A cobertura de testes no [Repositório do APP][Repositório do APP] é de 35% na branch develop.**
+
+**A cobertura de testes no [Repositório da API][Repositório da API] é de 89% na branch develop.**
+
+---
+
+* **Complexidade Ciclomática**
+
+A complexidade ciclomática foi obtida através da análise na ferramenta [Sonar][Sonar].
+
+**No [Repositório do APP][Repositório do APP] a ferramenta reportou uma Complexidade Ciclomática: 1,39921 (valor da complexidade/número de métodos: 324/253)
+
+**No [Repositório da API], a ferramenta reportou uma Complexidade Ciclomática: 1,626984 (205 valor da complexidade / 126 funções)
+
+---
+
+* **Número de erros referentes a folha de estilo proposta**
+
+O número de erros foi obtido através da análise realizada pela ferramenta [eslint][eslint] incluída na integração contínua.
+
+**O número de erros encontrados pelo [eslint][eslint] no [Repositório do APP][Repositório do APP] foi 0**.
+
+**Não há folha de estilo configurada na integração contínua do [Repositório da API][Repositório da API]**.
+
+---
+
+* **Duplicação de código**
+
+A porcentagem de duplicação de código foi obtida através da análise realizada pela ferramenta [sonar][sonar].
+
+**No [Repositório do APP], foram encontradas 7 duplicações de código.**
+
+**No [Repositório da API], também não foram encontrados blocos de código duplicado.**
+
+---
+
+* **Percentual de endpoints documentados**
+
+A quantidade de endpoints documentados foi obtida da documentação da [API][Repositório da API] no _Swagger_.
+
+A quantidade total de endpoints foi obtida também no _Swagger_.
+
+<b>PED = QED / QTD * 100 => 27/32 * 100 = 84.37% </b>
+
+---
+
+* **Percentual de comentários no código**
+
+A métrica total de percentual de comentários no código foi obtida após a análise na ferramenta [sonar][Sonar].
+
+|Projeto|Pull Request | Linhas de Código | Linhas de Comentário|Porcentagem |
+|:--:|:--:|:--:|:--:|:--:|
+|API|856a2|2417|1136|32%|
+|API|2b941|2184|1039|32.2%|
+|API|3e19b|1916|775|40.44%|
+|API|0dde8|1927|775|40.21%|
+|API|04419|1935|775|40.05%|
+|API|f926f|1954|795|40.68%|
+|API|5b739|2122|848|39.96%|
+|API|c541e|2080|848|40.76%|
+|API|d3e05|2076|858|41.32%|
+|API|c4d03|2076|858|41.32%|
+|APP|86727|3108|139|4.47%|
+|APP|de52b|2791|135|4.6%|
+|APP|9bcc2|2263|89|3.93%|
+|APP|12819|2577|106|4.11%|
+|APP|b3a8e|2720|108|3.97%|
+|APP|b63af|2793|112|4.49%|
+|APP|c8976|2837|112|3.94%|
+
+---
+
+* **Burndown**
+
+![burndown](https://uploaddeimagens.com.br/images/001/495/238/original/burndown.PNG?1530738661)
+
+**Burndown Repositório APP**
+
+
+---
+
+* **Velocity**
+
+O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [documento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-e-Retrospectiva-Sprint-2-Release-3).
+
+---
+
+## 3. Análise
+
+| Métrica | Resultado | Análise segundo indicador |
+|:--:|:--:|:--:|
+|Percentual de aderência ao processo| 50% | REGULAR |
+|Percentual de artefatos planejados concluídos por sprint| 88.88% | BOM |
+|Percentual de métricas coletadas | 100% | BOM |
+|Percentual de melhoria de métricas| 66.66% | REGULAR |
+|Percentual de histórias entregues por sprints| 88% | BOM |
+|Percentual de código testado (APP)| 35% | RUIM |
+|Percentual de código testado (API)| 89% | BOM |
+|Complexidade ciclomática (APP) | 1.39 | ÓTIMO |
+|Complexidade ciclomática (API) | 1.62 | ÓTIMO |
+|Número de erros referentes a folha de estilo proposta (APP) | 0 | ÓTIMO |
+|Número de erros referentes a folha de estilo proposta (API)* | -- |--|
+|Duplicação de código (APP) | 7 | Não há indicador |
+|Duplicação de código (API) | 0 | Não há indicador |
+|Percentual de endpoints documentados| 84.37% | -- |
+|Percentual de comentários no código (APP)** | 4.47% (MÉDIA)| RUIM |
+|Percentual de comentários no código (API)** | 32% (MÉDIA)| Não há indicador para essa porcentagem |
+
+\* = Não existe folha de estilo configurada na integração contínua da API.
+
+
+[Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
+[Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM  
+[Apolo]:https://github.com/orgs/UnbFeelings/teams/apolo
+[Template para resultado de métricas por sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Template-para-Resultados-de-Coleta-de-M%C3%A9tricas-por-Sprint
+[processo de desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento
+[Planejamento da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-Sprint-1-Release-3
+[Repositório da API]:https://github.com/UnbFeelings/unb-feelings-api
+[Repositório do APP]:https://github.com/UnbFeelings/unb-feelings-web-app
+[Revisão e Retrospectiva da Sprint]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-Sprint-2-Release-3
+[coveralls]:https://coveralls.io/github/UnbFeelings/
+[sonar]:https://www.sonarqube.org/
+[eslint]:https://eslint.org/
