@@ -364,9 +364,53 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 
 3.2 Produto
 
-| Objetivo | Questão | Métrica | Justificativa |
-|--|:--:|:--:|--:|
-| Algo | Algo | Algo| Algo|
+<table>
+    <tr>
+        <th colspan="2">O1: Garantir que o Software atenda as necessidades do cliente
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: O produto atende os requisitos do cliente?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Percentual de critérios de aceitação concluídos por sprint; <br> 2. Percentual de histórias entregues por sprints.  <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1.  <br> 2. </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Não encontrado. Revisar.</td>
+  </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">O1: Garantir a manutenabilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: Quanto do código está testado?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Percentual de código testado <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 35% do App - Ruim <br>2. 88% da API - Bom </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Houve aumento da cobertura de testes tanto no App quanto na API. No App aumentou-se em 8% de cobertura, entretanto continua com um nível ruim e na API houve um aumento de 0,595%, mantendo-se no nível bom. Isso demonstra que a cobertura de teste continua deficitária no APP, sendo necessário aumentar os esforços para que os testes no App alcancem um nível satisfatório para a manutenabilidade.</td>
+  </tr>
+</table>
 
 3.3 Equipe
 
