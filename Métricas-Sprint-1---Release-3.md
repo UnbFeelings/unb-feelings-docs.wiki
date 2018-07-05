@@ -361,7 +361,9 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 
 
 ### 3.2 Produto
+
 ## 3.2.1
+
 <table>
     <tr>
         <th colspan="2">O1: Garantir que o Software atenda as necessidades do cliente
@@ -378,11 +380,11 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   
   <tr>
       <th>Resultado</th>
-      <td>1.  <br> 2. </td>
+      <td>1. - <br> 2. 0 - Ruim </td>
   </tr>
   <tr>
       <th>Comentários</th>
-      <td> Não encontrado. Revisar.</td>
+      <td> 1. Percentual de critérios de aceitação não explícito. <br> 2. Não houve fechamento de histórias nessa sprint.</td>
   </tr>
 </table>
 
