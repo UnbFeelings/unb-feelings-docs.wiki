@@ -15,11 +15,9 @@ Harrison Pedro
 
 O [Plano GQM] define, que o objetivo da realização do GQM do Processo é manter o controle e fazer melhorias no processo.
 
-A adesão da equipe de desenvolvimento ao processo foi baixa, de 33.33%, o que é um retrocesso em relação à sprint anterior. Uma das justificativas para a métrica ruim é o fato de que um novo processo de desenvolvimento passou a ser executado durante a sprint, o que pode ter atrapalhado o desenvolvimento. No entanto, neste caso, a métrica ruim está mais atrelada a falta de informação, já que não existe documentação e não há indícios da finalização da sprint. Desta maneira, muitas atividades não puderam ser auditadas quanto a realização, o que abaixou a métrica. Este fato também prejudicou a métrica de artefatos planejados concluídos por sprint, que regrediu para 66.66%. 
+A adesão da equipe de desenvolvimento ao processo foi mediana, de 50%, o que é considerado <b>REGULAR</b> segundo os indicadores da métrica. Isso se dá pelo fato do processo ter sido alterado no final da Release passada, logo é a primeira Sprint em que o novo processo foi executado e uma nova equipe de desenvolvimento que assumiu. Apesar de que Percentual de artefatos planejados concluídos por sprint foi <b>ÓTIMO</b>, com 100%. 
 
-Em relação à coleta de métricas, foram coletadas 94% do planejado. Este valor é um pequeno regresso em relação às sprints anteriores, e aconteceu porque na sprint 3 se planejava coletar a métrica percentual de critérios de aceitação concluídos por feature. A coleta dessa métrica não foi possível porque o autor não conseguiu informações atualizadas sobre quais são as features e seus critérios de aceitação. 
-
-A melhoria de métricas foi afetada pela falta de informações em relação à finalização da sprint, atingindo apenas 55.55%.
+Com relação ao percentual de métricas coletadas, foram coletadas todas as métricas planejadas, logo de acordo com a análise do GQM, o resultado dessa métrica foi <b>ÓTIMO</b>. Já o percentual de melhoria das mesmas foi regular, com um percentual de 66.66%. Houve uma grande concentração de melhorias em métricas relacionada ao código, o que mostra o interesse da nova equipe de desenvolvimento com o código.
 
 #### 1.2.2 GQM do Produto
 
