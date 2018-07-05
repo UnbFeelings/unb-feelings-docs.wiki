@@ -29,3 +29,15 @@ Velocity: 0
 [#65]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/65
 [#68]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/68
 [#69]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/69
+
+### Pontos positivos
+* História que travava as outras foi 90% Concluída;
+* Dois integrantes sabiam bem as linguagens;
+* Adiantamento de Histórias da Sprint 2.
+
+### Pontos negativos
+* Maioria com Dificuldade na Linguagem (Back-End e Front-End);
+* Dificuldade com testes no Front-End;
+* Dificuldades no pareamento;
+* Complexidade da integração solicitada;
+* Velocity = 0.
