@@ -34,6 +34,10 @@ O percentual de comentários se manteve constante em relação a sprint anterior
 
 #### 1.2.3 Equipe
 
+O objetivo GQM com relação a equipe é __Monitorar a equipe de desenvolvimento__, buscando para isso saber se este é satisfatório. Para isso foi monitorado o burndown e velocity da equipe de desenvolvimento.
+
+O burndown traz a visão sobre o progresso do desenvolvimento num dado período, no período em questão todas as issues foram fechadas ao fim da sprint fazendo o burndown cair bruscamente. O velocity fechou em 24 pontos, um valor substancial, tendo em vista que o mesmo foi 0 na sprint passada. Historicamente o valor costumava beirar 8 pontos, e isso sugere que existiram mudanças nos critérios de pontuação ou mesmo dificuldade por parte da equipe com as tecnologias.
+
 ### 1.3 Melhorias Propostas
 
 |Métrica|Melhoria Proposta|
