@@ -232,7 +232,7 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| 50% | REGULAR |
+|Percentual de aderência ao processo| 100% | ÓTIMO |
 |Percentual de artefatos planejados concluídos por sprint| 88.88% | BOM |
 |Percentual de métricas coletadas | 100% | BOM |
 |Percentual de melhoria de métricas| 72.22% | BOM |
@@ -270,13 +270,11 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
 
   <tr>
       <th>Resultado</th>
-      <td>50% - Regular</td>
+      <td>100% - ÓTIMO</td>
   </tr>
   <tr>
       <th>Comentários</th>
-      <td> O resultado indica uma aderência parcial ao processo, o que pode implicar
-      que o processo está relativamente adequado à realidade da equipe.
-      Nesse sentido, o objetivo de garantir que o processo seja adequado não está sendo cumprido.</td>
+      <td> O resultado indica uma aderência total ao processo o que é muito bom.</td>
   </tr>
 </table>
 
