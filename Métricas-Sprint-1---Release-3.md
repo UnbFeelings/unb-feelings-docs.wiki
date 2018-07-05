@@ -265,7 +265,7 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   </tr>
   <tr>
       <th>Comentários</th>
-      <td> O resultado indica uma aderência total do processo./td>
+      <td> O resultado indica uma aderência total do processo.</td>
   </tr>
 </table>  
 
@@ -582,11 +582,6 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
       <td> O velocity aponta que não houve histórias fechadas durante a sprint 1. </td>
   </tr>
 </table>
-
-| Objetivo | Questão | Métrica | Justificativa |
-|--|:--:|:--:|--:|
-| Algo | Algo | Algo| Algo|
----
 
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM  
