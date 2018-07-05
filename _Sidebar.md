@@ -76,4 +76,4 @@
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-da-Sprint-2-Release-3)
 * [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-e-Retrospectiva-Sprint-2-Release-3)
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-2-Release-3)
-* [Relatório de Desempenho]()
+* [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relatório-de-Desempenho-da-Sprint-2---Release-3)
