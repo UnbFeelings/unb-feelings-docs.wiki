@@ -24,6 +24,10 @@ O stand up é uma atividade que vem sendo negligenciada nas três últimas sprin
 
 Acredita-se que a métrica de adesão esteja sendo influenciada pela granularidade das atividades. São um total de cinco atividades relacionadas a engenharia de requisitos, já o desenvolvimento por exemplo, é representado por apenas uma. Dessa forma sugere-se uma normalização nestes dados para o cálculo final da adesão. Dito isso, é possível que a adesão seja maior que apenas 50%.
 
+#### 1.2.2 Produto
+
+#### 1.2.3 Equipe
+
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM
 [Planejamento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-da-Sprint-2-Release-3
 [Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-2-Release-3
