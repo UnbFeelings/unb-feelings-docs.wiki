@@ -42,9 +42,9 @@ O burndown traz a visão sobre o progresso do desenvolvimento num dado período,
 
 |Métrica|Melhoria Proposta|
 |:--:|:--:|
-|Percentual de aderência ao processo| manter o trabalho|
+|Percentual de aderência ao processo| Manter o ritmo de trabalho|
 |Percentual de artefatos planejados concluídos por sprint|Documentar artefatos realizados ou o motivo da não realização|
-|Percentual de métricas coletadas| mater o trabalho|
+|Percentual de métricas coletadas| Manter o ritmo de trabalho|
 |Percentual de melhoria de métricas|seguir demais propostas, pois esta métrica é afetada pelas demais|
 |Percentual de critérios de aceitação concluídos por feature|Identificar nos pull requests os critérios atendidos pelo incremento entregue|
 |Percentual de histórias entregues por sprints|As histórias entregues vem aumentando e a familiaridade com as tecnologias parece ter influenciado. Propõem-se a contínua troca de conhecimento, com a manutenção e possível intensificação dos pareamentos, além de planejar as sprints considerando a capacidade de equipe e não os desejos do cliente|
