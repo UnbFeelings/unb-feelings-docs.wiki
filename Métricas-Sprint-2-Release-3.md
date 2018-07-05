@@ -107,7 +107,7 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Burndown|Entregas ao longo da semana|Entregas ao longo da semana|
 |Percentual de comentários no código (API)| 32,2% | 32% |
 |Percentual de comentários no código (APP)| 4,6% | 4,47% |
-|Percentual de endpoints documentados|85,19%|84,37%|
+|Percentual de endpoints documentados|85,19%|87,09%|
 
 PMM = QMM / QTM * 100 => (12/18) * 100 = 66.66%
 
@@ -183,7 +183,7 @@ A quantidade de endpoints documentados foi obtida da documentação da [API][Rep
 
 A quantidade total de endpoints foi obtida também no _Swagger_.
 
-<b>PED = QED / QTD * 100 => 27/32 * 100 = 84.37% </b>
+<b>PED = QED / QTD * 100 => 27/31 * 100 = 87.09% </b>
 
 ---
 
@@ -245,132 +245,11 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
 |Número de erros referentes a folha de estilo proposta (API)* | -- |--|
 |Duplicação de código (APP) | 7 | Não há indicador |
 |Duplicação de código (API) | 0 | Não há indicador |
-|Percentual de endpoints documentados| 84.37% | -- |
+|Percentual de endpoints documentados| 87.09% | -- |
 |Percentual de comentários no código (APP)** | 4.47% (MÉDIA)| RUIM |
 |Percentual de comentários no código (API)** | 32% (MÉDIA)| Não há indicador para essa porcentagem |
 
 \* = Não existe folha de estilo configurada na integração contínua da API.
-
-### 3.1 Processo
-
-### 3.1.1
-
-<table>
-    <tr>
-        <th colspan="2">O1: Garantir que o processo seja adequado ao contexto da equipe
-        </th>
-    </tr>
-    <tr>
-    <th colspan="2">Questão 01: A equipe está aderindo ao processo?</th>
-    </tr>
-    
-  <tr>
-    <th>Métrica</th>
-    <td>Percentual de aderência ao processo</td>
-  </tr>
-  
-  <tr>
-      <th>Resultado</th>
-      <td>50% - Regular</td>
-  </tr>
-  <tr>
-      <th>Comentários</th>
-      <td> O resultado indica uma aderência parcial ao processo, o que pode implicar 
-      que o processo está relativamente adequado à realidade da equipe. 
-      Nesse sentido, o objetivo de garantir que o processo seja adequado não está sendo cumprido.</td>
-  </tr>
-</table>  
-
-### 3.1.2
-<table>
-    <tr>
-        <th colspan="2">O1: Garantir que o processo seja             adequado ao contexto da equipe
-        </th>
-    </tr>
-    <tr>
-    <th colspan="2">Questão 02: A equipe está executando as atividades propostas?</th>
-    </tr>
-    
-  <tr>
-    <th>Métrica</th>
-    <td>Percentual de artefatos planejados concluídos por sprint</td>
-  </tr>
-  
-  <tr>
-      <th>Resultado</th>
-      <td>88.88% - Bom</td>
-  </tr>
-  <tr>
-      <th>Comentários</th>
-      <td> O resultado demonstra que a equipe executou uma quantidade boa de artefatos definidos pelo 
-        processo. Logo, a questão é respondida positivamente, já que sim, a equipe está executando as 
-        atividades propostas, embora nem todas ainda. Isso indica que o objetio de garantir que o processo
-        esteja adequado à realidade da equipe, está sendo satisfeito.</td>
-  </tr>
-</table>
-
-
-### 3.1.3
-<table>
-    <tr>
-        <th colspan="2">O1: Garantir que o processo seja adequado ao contexto da equipe
-        </th>
-    </tr>
-    <tr>
-    <th colspan="2">Questão 02: A equipe está executando as atividades propostas?</th>
-    </tr>
-    
-  <tr>
-    <th>Métrica</th>
-    <td>Percentual de melhoria de métricas</td>
-  </tr>
-  
-  <tr>
-      <th>Resultado</th>
-      <td>66.66% - Regular</td>
-  </tr>
-  <tr>
-      <th>Comentários</th>
-      <td>
-      <li>Todas as métricas foram coletadas, ou seja, houve insumo para a coleta e a atividade foi realizada por completo.</li>
-      <li>Percentual de código testado (API) subiu de 88% para 89%.</li>
-      <li>Percentual de código testado (APP) permaneceu em 35%.</li>
-      <li>Complexidade Ciclomática, do App e API, manteve a estabilidade no nível ótimo.</li>
-      <li>Quantidade de erros, duplicação de código mantiveram nível ótimo </li>
-      <li>Burndown estável, com entrega semanal</li>
-      <li>Taxa de documentação de endpoints apresentou um aumento, de 85.19%	para 87.09%</li>
-      <br> Dessa forma, o resultado se mostra associado principalmente à qualidade com que o processo 
-      de desenvolvimento e medição foram executados. No geral, as métricas estão boas, se mantendo estáveis e até melhorando, 
-      sendo que cabe atenção à metrica de documentaçao de endpoints. O objetivo de garantir que o processo seja adequado 
-      está sendo atingido aos poucos.
-      </td>
-  </tr>
-</table>
-
-### 3.1.4
-<table>
-    <tr>
-        <th colspan="2">O1: Garantir que o processo seja adequado ao contexto da equipe
-        </th>
-    </tr>
-    <tr>
-    <th colspan="2">Questão 02: A equipe está executando as atividades propostas?</th>
-    </tr>
-    
-  <tr>
-    <th>Métrica</th>
-    <td>Percentual de métricas coletadas</td>
-  </tr>
-  
-  <tr>
-      <th>Resultado</th>
-      <td>100% - Ótimo</td>
-  </tr>
-  <tr>
-      <th>Comentários</th>
-      <td>O resultado de 100% indica cumprimento total das atividades de coleta de métricas. Executar as atividades propostas, acerca do processo de medição, nesse caso, garante adequação desse processo ao contexto da equipe.</td>
-  </tr>
-</table>
 
 
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
