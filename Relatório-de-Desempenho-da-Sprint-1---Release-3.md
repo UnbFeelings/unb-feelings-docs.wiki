@@ -47,9 +47,9 @@ Já o velocity despencou em relação as sprints da release passada, totalizando
 
 |Métrica|Melhoria Proposta|
 |:--:|:--:|
-|Percentual de aderência ao processo||
-|Percentual de artefatos planejados concluídos por sprint||
-|Percentual de métricas coletadas||
+|Percentual de aderência ao processo|Evidenciar corretamente as atividades relacionadas aos requisitos da sprint e também documentar os stand ups realizados durante a sprint|
+|Percentual de artefatos planejados concluídos por sprint|Manter o trabalho que está sendo feito|
+|Percentual de métricas coletadas|Manter o trabalho que está sendo feito|
 |Percentual de melhoria de métricas||
 |Percentual de critérios de aceitação concluídos por feature| |
 |Percentual de histórias entregues por sprints|Foi um cenário esperado pois este foi o primeiro contato da equipe com a tecnologia. E como mencionado pela equipe de desenvolvimento houveram avanços técnicos em algumas issues, o que mostra que a equipe está se familiarizando com a tecnologia.|
