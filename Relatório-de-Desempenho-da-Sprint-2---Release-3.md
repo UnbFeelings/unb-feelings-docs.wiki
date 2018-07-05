@@ -19,9 +19,9 @@ Para responder esta questão elaborou-se a métrica de aderência ao processo, e
 
 A totalidade das métricas planejadas puderam ser coletadas nesta sprint, de forma que a métrica associada à coleta atingiu o valor de 100%. O percentual de melhorias das métricas foi considerado bom, assumindo o valor de 72,2%.
 
-<! -- Acredita-se que a métrica de adesão esteja sendo influenciada pela granularidade das atividades. São um total de cinco atividades relacionadas a engenharia de requisitos, já o desenvolvimento por exemplo, é representado por apenas uma. Dessa forma sugere-se uma normalização nestes dados para o cálculo final da adesão. Dito isso, é possível que a adesão seja maior que apenas 50%. -->
-
 #### 1.2.2 Produto
+
+Os objetivos para o produto são __Garantir que o software atenda as necessidades do cliente__ e __Garantir a manutenibilidade__, para talb busca-se saber se o produto atende as necessidades do cliente, se o código está testado, segue boas práticas de programação e quanto está documentado.
 
 Das histórias planejadas para a sprint foram entregues um total de 88.89%, sendo que o valor é o mesmo para 
 histórias relacionadas ao frontend e backend. Importante notar que na sprint passada a equipe não conseguiu entregar nenhuma história e nesta, mesmo planejando com as dívidas da sprint anterior, conseguiram entregar um bom percentual, isso provavelmente decorre do aumento do conhecimento nas tecnologias do projeto. O percentual de código testado se manteve inalterado com relação a sprint anterior, os valores são idênticos para backend e frontend, isso indica que o novo código introduzido ao realizar as histórias foi testado na mesma proporção.
