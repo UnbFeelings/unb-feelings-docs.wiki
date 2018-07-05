@@ -18,7 +18,7 @@ O [Plano GQM] define, que o objetivo da realização do GQM do Processo é mante
 
 A adesão da equipe de desenvolvimento ao processo foi muito boa, de 100%, o que é considerado <b>ÓTIMO</b> segundo os indicadores da métrica. Isso se dá pelo fato do processo ter sido alterado no final da Release passada, logo é a primeira Sprint em que o novo processo foi executado e uma nova equipe de desenvolvimento que assumiu. Como a adesão foi excelente, o esperado do Percentual de artefatos planejados concluídos por sprint foi <b>ÓTIMO</b>, com 100%.
 
-Com relação ao percentual de métricas coletadas, foram coletadas todas as métricas planejadas, logo de acordo com a análise do GQM, o resultado dessa métrica foi <b>ÓTIMO</b>. Já o percentual de melhoria das mesmas foi regular, com um percentual de 66.66%. Houve uma grande concentração de melhorias em métricas relacionada ao código, o que mostra o interesse da nova equipe de desenvolvimento com o código.
+Com relação ao percentual de métricas coletadas, foram coletadas todas as métricas planejadas, logo de acordo com a análise do GQM, o resultado dessa métrica foi <b>ÓTIMO</b>. Já o percentual de melhoria das mesmas foi regular, com um percentual de 66.66%.
 
 #### 1.2.2 GQM do Produto
 
