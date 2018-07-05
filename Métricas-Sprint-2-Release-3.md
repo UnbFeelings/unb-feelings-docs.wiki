@@ -372,6 +372,7 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
 
 ## 3.2 Produto
 ### 3.2.1
+
 <table>
     <tr>
         <th colspan="2">O1: Garantir que o Software atenda as necessidades do cliente
@@ -386,19 +387,17 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
     <td>1. Percentual de critérios de aceitação concluídos por sprint; <br> 2. Percentual de histórias entregues por sprints.  <td>
   </tr>
   
-### 3.2.2
-
   <tr>
       <th>Resultado</th>
-      <td>1. 100% - Ótimo <br> 2. 88,88% - Bom </td>
+      <td>1. - <br> 2. 88,88% - Bom </td>
   </tr>
   <tr>
       <th>Comentários</th>
-      <td> 1. Todos os critérios de aceitação foram concluídos, significando que o desenvolvimento das features foram eficientes. <br> 2. Boa parte das histórias foram entregues, mas não todas, apesar do nível estar bom, pode significar que em algum ponto do planejamento das sprints possa ter falhado.</td>
+      <td> 1. Os critérios não estão explicítos, os checkbox não estão marcados para efetivar uma coleta. <br> 2. Boa parte das histórias foram entregues, mas não todas, apesar do nível estar bom, pode significar que em algum ponto do planejamento das sprints possa ter falhado.</td>
   </tr>
 </table>
 
-### 3.2.3
+### 3.2.2
 
 <table>
     <tr>
@@ -424,7 +423,7 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
   </tr>
 </table>
 
-### 3.2.4
+### 3.2.3
 
 <table>
     <tr>
@@ -450,7 +449,7 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
   </tr>
 </table>
 
-### 3.2.5
+### 3.2.4
 
 <table>
     <tr>
@@ -476,7 +475,7 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
   </tr>
 </table>
 
-### 3.2.6
+### 3.2.5
 
 <table>
     <tr>
@@ -502,7 +501,7 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
   </tr>
 </table>
 
-### 3.2.7
+### 3.2.6
 
 <table>
     <tr>
