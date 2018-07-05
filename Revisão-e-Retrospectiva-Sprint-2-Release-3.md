@@ -34,3 +34,15 @@ Velocity: 24
 [#66]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/66
 [#64]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/64
 [#63]:https://github.com/UnbFeelings/unb-feelings-web-app/issues/63
+
+### Pontos positivos
+* Várias histórias concluídas;
+* Deploy funcionando;
+* Tudo feito no Back-End está testado;
+* Velocity = 24.
+
+### Pontos negativos
+* Deploy ainda não contínuo;
+* Os teste de Front que já existiam não foram passíveis de serem usados de exemplo;
+* Campus Party atrapalhou os pareamentos e o rendimento;
+* Não foi possível aplicar testes de Front End.
