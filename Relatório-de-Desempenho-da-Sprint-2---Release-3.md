@@ -28,6 +28,24 @@ Acredita-se que a métrica de adesão esteja sendo influenciada pela granularida
 
 #### 1.2.3 Equipe
 
+### 1.3 Melhorias Propostas
+
+|Métrica|Melhoria Proposta|
+|:--:|:--:|
+|Percentual de aderência ao processo||
+|Percentual de artefatos planejados concluídos por sprint||
+|Percentual de métricas coletadas||
+|Percentual de melhoria de métricas||
+|Percentual de critérios de aceitação concluídos por feature||
+|Percentual de histórias entregues por sprints||
+|Percentual de código testado||
+|Complexidade Ciclomática||
+|Número de erros referentes a folha de estilo proposta||
+|Duplicação de código||
+|Percentual de endpoints documentados||
+|Percentual de comentários no código||
+|Burndown||
+
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM
 [Planejamento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-da-Sprint-2-Release-3
 [Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-2-Release-3
