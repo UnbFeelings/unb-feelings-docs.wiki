@@ -71,11 +71,13 @@
 * [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-Sprint-1-Release-3)
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-1---Release-3)
 * [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relatório-de-Desempenho-da-Sprint-1---Release-3)
-* [Gráficos](https://docs.google.com/spreadsheets/d/1bupaZQKH2B25SjTeM-pIhRzmJZVMTa-yEkKaTNCJ0ys/edit#gid=697717817)
 
 #### Sprint 2
 * [Planejamento](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-da-Sprint-2-Release-3)
 * [Revisão/Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-e-Retrospectiva-Sprint-2-Release-3)
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-2-Release-3)
 * [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relatório-de-Desempenho-da-Sprint-2---Release-3)
-* [Gráficos](https://docs.google.com/spreadsheets/d/1bupaZQKH2B25SjTeM-pIhRzmJZVMTa-yEkKaTNCJ0ys/edit#gid=697717817)
+
+#### Gráficos 
+* [Dados](https://docs.google.com/spreadsheets/d/1hzCib0mXBCwHYvz1pEnbI1SAqvvqpWbSE9StwX6TGnM/edit?usp=sharing)
+* [Análise](https://docs.google.com/spreadsheets/d/1bupaZQKH2B25SjTeM-pIhRzmJZVMTa-yEkKaTNCJ0ys/edit?usp=sharing)
