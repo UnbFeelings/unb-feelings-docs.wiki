@@ -58,7 +58,7 @@ Já o velocity despencou em relação as sprints da release passada, totalizando
 |Número de erros referentes a folha de estilo proposta|Continuar o trabalho feito no repositório do [app]. No repositório da [api], recomenda-se realizar a configuração de uma folha de estilo na integração contínua.|
 |Duplicação de código|Revisar o código para eliminar blocos duplicados.|
 |Percentual de endpoints documentados|Documentar os endpoints que estão faltando.|
-|Percentual de comentários no código*|Acrescente apenas quando necessário.|
+|Percentual de comentários no código|Acrescente apenas quando necessário.|
 |Burndown||
 
 
