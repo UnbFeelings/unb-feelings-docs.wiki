@@ -8,7 +8,8 @@
 
 #### 1.1.1 Responsáveis
 
-Harrison Pedro
+Harrison Pedro  
+Guilherme Sant'Ana
 
 ### 1.2 Desempenho na Sprint
 #### 1.2.1 GQM do Processo
@@ -21,15 +22,17 @@ Com relação ao percentual de métricas coletadas, foram coletadas todas as mé
 
 #### 1.2.2 GQM do Produto
 
-O [Plano GQM] define que o objetivo da realização do GQM do projeto é garantir que o software atenda as necessidades do cliente, além de garantir a manutenabilidade do código.
+O [Plano GQM] define que o objetivo da realização do GQM do projeto é garantir que o software atenda as necessidades do cliente, além de garantir a manutenibilidade do código.
 
-Em relação ao que foi entregue durante a semana, um total de 30.76% das histórias planejadas foram realizadas. Este é um valor melhor do que o da sprint anterior, porém continua sendo um valor ruim. Não se sabe ao certo quais foram os motivos pelos quais a produtividade está ruim, já que não há documento de revisão/retrospectiva. Um fato que é possível observar com as entregas é que a equipe de desenvolvimento parece ter muita dificuldade com o front-end e sua tecnologia, já que normalmente as histórias relacionadas ao repositório do [app] não são entregues.
+Em relação ao que foi entregue durante a semana, um total de 0% das histórias planejadas foram concluídas. A explicação para esse valor, segundo a equipe de desenvolvimento, ocorreu pois algumas issues não poderiam ser concluídas nesta sprint devido a falta de tempo e a tecnologia envolvida no projeto. Outro fator determinante para o baixo rendimento foi a dificuldade da equipe com a nova tecnologia, o que é esperado tendo em vista que essa é a primeira vez que os membros trabalham no projeto. Pelo que é possível inferir sobre o documento de retrospectiva o replanejamento feito devido a inviabilidade da issue 68 foi a adição das issues 63, 64 e 71. Contudo foi informado pela equipe de desenvolvimento em seu relatório de retrospectiva é que houveram progressos técnicos nas issues, 63, 64, 71 e 62 sendo esta última apenas com os testes faltando.
 
-A cobertura de testes no repositório da [api] continuou a aumentar, atingindo 87.405%, o que mostra que a equipe está com um bom domínio da tecnologia e está conseguindo manter um bom nível de manutenabilidade neste módulo do sistema, o que é confirmado com outras métricas, como a complexidade ciclomática, que está num nível ótimo, e a duplicação de código, que também está num nível excelente. O número de erros na folha de estilo novamente não pode ser avaliado, porque a equipe não passou a usar nenhuma folha de estilo neste repositório.
+Pelas medições aferidas no dia 25/6/18 a cobertura de código da [api] encontrava-se em 88%. Outras métricas como erro de folha de estilo, duplicação de código permaneceram com os mesmos valores de 0% e algumas métricas como end-point documentados e complexidade ciclomática apresentaram melhoras desde a última sprint. A melhora nas métricas ocorreu pois havia no repositório contribuições da última equipe de desenvolvimento que ainda não haviam sido analisadas. Dessa forma as métricas
+apresentadas não refletem o desempenho do time atual de desenvolvimento
 
-Em relação ao [app] as métricas de complexidade ciclomática, a padronização código com folha de esitlo e a duplicação estão em bons níveis, porém é notável a dificuldade da equipe com as tecnologias aqui empregadas. A cobertura de testes neste repositório é de apenas 23.96% e, portanto, novamente, recomenda-se que a equipe empregue um esforço neste lado do sistema para conseguir atingir o objetivo de medição dele.
+Em relação ao [app] as métricas de complexidade ciclomática, a padronização código com folha de estilo e a duplicação estão em bons níveis, porém é notável a dificuldade da equipe com as tecnologias aqui empregadas. A cobertura de testes neste repositório é de 35% o que apresenta um grande avanço quando comparado com os 23,96% da última coleta. Outras métricas como complexidade ciclomática e percentual de comentários no código possuíram pequenas melhoras.
 
-A documentação da API continua num bom nível, tendo um acrécimo em relação a sprint anterior, atingindo 88.46%.
+Houve uma pequena diminuição na documentação da api saindo de 88,46% para 85,19%.
+
 
 #### 1.2.3 GQM da Equipe
 
@@ -44,21 +47,20 @@ Já o velocity despencou em relação as sprints da release passada, totalizando
 
 |Métrica|Melhoria Proposta|
 |:--:|:--:|
-|Percentual de aderência ao processo|Documentar de maneira correta a finalização das sprints. Se possível documentar também as atividades realizadas, de maneira a facilitar o trabalho de medição. Caso uma atividade não seja feita, documentar a razão.|
-|Percentual de artefatos planejados concluídos por sprint|Documentar de maneira correta a finalização das sprints. Se possível documentar também os artefatos produzidos, de maneira a facilitar o trabalho de medição. Caso um artefato não seja feito, documentar a razão.|
-|Percentual de métricas coletadas|Tentar contornar quaisquer problemas na coleta das métricas mais difíceis e não automáticas, se possível entrevistando os membros da equipe de desenvolvimento e os stakeholders. Realizar a coleta no dia correto para que a métrica seja mais próxima da realidade.|
-|Percentual de melhoria de métricas|Relacionado a todas as outras métricas.|
-|Percentual de critérios de aceitação concluídos por feature| Produzir uma lista dos critérios de aceitação de todas as features, para que seja possível observar quais são os critérios planejados por sprint e realizar a coleta desta métrica.|
-|Percentual de histórias entregues por sprints|Identificar qual é o real problema da produtividade na equipe. Negociar com os stakeholders a realização de spikes e diminuição do escopo para trabalhar melhor no produto. Alocar mais pessoas no *front-end* que parece ser a maior dificuldade da equipe.|
-|Percentual de código testado|Focar os testes no [app], que é o repositório menos testado.|
-|Complexidade Ciclomática|Manter o trabalho que está sendo feito.|
+|Percentual de aderência ao processo||
+|Percentual de artefatos planejados concluídos por sprint||
+|Percentual de métricas coletadas||
+|Percentual de melhoria de métricas||
+|Percentual de critérios de aceitação concluídos por feature| |
+|Percentual de histórias entregues por sprints|Foi um cenário esperado pois este foi o primeiro contato da equipe com a tecnologia. E como mencionado pela equipe de desenvolvimento houveram avanços técnicos em algumas issues, o que mostra que a equipe está se familiarizando com a tecnologia.|
+|Percentual de código testado|Busca dar mais enfoque nos testes do front-end da aplicação.|
+|Complexidade Ciclomática|Esta métrica também apresentou melhoras desde a última coleta. Sugere-se que a nova equipe de desenvolvimento observe as contribuições realizadas pela última equipe.|
 |Número de erros referentes a folha de estilo proposta|Continuar o trabalho feito no repositório do [app]. No repositório da [api], recomenda-se realizar a configuração de uma folha de estilo na integração contínua.|
-|Duplicação de código|Manter o trabalho que está sendo feito.|
+|Duplicação de código|Revisar o código para eliminar blocos duplicados.|
 |Percentual de endpoints documentados|Documentar os endpoints que estão faltando.|
-|Percentual de comentários no código*|--|
-|Burndown|Continuar o trabalho que está sendo feito, se possível diminuindo as histórias em histórias e tasks para que seja possível visualizar as entregas durante a semana e a continuidade do trabalho.|
+|Percentual de comentários no código*|Acrescente apenas quando necessário.|
+|Burndown||
 
-\* = Como a realização de comentários no código é muito situacional, não foi feita sugestão para esta métrica.
 
 
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM
