@@ -36,7 +36,7 @@ Acredita-se que a métrica de adesão esteja sendo influenciada pela granularida
 |Percentual de artefatos planejados concluídos por sprint||
 |Percentual de métricas coletadas||
 |Percentual de melhoria de métricas||
-|Percentual de critérios de aceitação concluídos por feature||
+|Percentual de critérios de aceitação concluídos por feature|Identificar nos pull requests os critérios atendidos pelo incremento entregue|
 |Percentual de histórias entregues por sprints||
 |Percentual de código testado||
 |Complexidade Ciclomática||
