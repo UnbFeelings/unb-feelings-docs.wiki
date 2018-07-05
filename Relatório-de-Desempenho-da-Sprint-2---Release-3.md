@@ -42,19 +42,19 @@ O burndown traz a visão sobre o progresso do desenvolvimento num dado período,
 
 |Métrica|Melhoria Proposta|
 |:--:|:--:|
-|Percentual de aderência ao processo||
-|Percentual de artefatos planejados concluídos por sprint||
-|Percentual de métricas coletadas||
-|Percentual de melhoria de métricas||
+|Percentual de aderência ao processo| manter o trabalho|
+|Percentual de artefatos planejados concluídos por sprint|Documentar artefatos realizados ou o motivo da não realização|
+|Percentual de métricas coletadas| mater o trabalho|
+|Percentual de melhoria de métricas|seguir demais propostas, pois esta métrica é afetada pelas demais|
 |Percentual de critérios de aceitação concluídos por feature|Identificar nos pull requests os critérios atendidos pelo incremento entregue|
-|Percentual de histórias entregues por sprints||
-|Percentual de código testado||
-|Complexidade Ciclomática||
-|Número de erros referentes a folha de estilo proposta||
-|Duplicação de código||
-|Percentual de endpoints documentados||
-|Percentual de comentários no código||
-|Burndown||
+|Percentual de histórias entregues por sprints|As histórias entregues vem aumentando e a familiaridade com as tecnologias parece ter influenciado. Propõem-se a contínua troca de conhecimento, com a manutenção e possível intensificação dos pareamentos, além de planejar as sprints considerando a capacidade de equipe e não os desejos do cliente|
+|Percentual de código testado|Manter a entrega de testes junto às funcionalidades e testar códigos ainda não testados|
+|Complexidade Ciclomática|Modularizar funções e componentes grandes e complexas aplicando técnicas de clean code|
+|Número de erros referentes a folha de estilo proposta|Integração de ferramenta de folha de estilo no CI da aplicação e/ou nas plataformas de desenvolvimento. Recomenda-se optar por ferramentas que apontem os erros e auxiliem na correção|
+|Duplicação de código|A duplicação ocorreu geralmente no frontend, e uma recomendação é o uso dos padrões React para desenvolvimento|
+|Percentual de endpoints documentados|A documentação dos endpoints têm sido satisfatória restando apenas documentar o poucos ainda sem documentação|
+|Percentual de comentários no código|Ferramentas de folha de estilo podem também identificar necessidade de comentários|
+|Burndown|Fechar a issue em questão após concluído o seu mínimo funcional|
 
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM
 [Planejamento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-da-Sprint-2-Release-3
