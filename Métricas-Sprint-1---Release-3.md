@@ -68,13 +68,13 @@ A **quantidade de artefatos concluídos** foi coletada deste repositório.
 
 |Artefato|Concluído?|
 |:--:|:--:|
-|Backlog da Sprint|?*|
+|Backlog da Sprint|✔|
 |Incremento de Software|✔|
 |Relatório da Retrospectiva|✔|
 
 \* = Não foi encontrada evidência da realização do relatório.
 
-**QAP = 3 , QAC = 2 => PAP = 2/3 * 100 = 66.66%**
+**QAP = 3 , QAC = 3 => PAP = 3/3 * 100 = 100%**
 
 ---
 
@@ -224,7 +224,7 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
 |Percentual de aderência ao processo| 50% | REGULAR |
-|Percentual de artefatos planejados concluídos por sprint| 66.66% | REGULAR |
+|Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
 |Percentual de métricas coletadas | 100% | BOM |
 |Percentual de melhoria de métricas| 66.66% | REGULAR |
 |Percentual de histórias entregues por sprints| 0% | RUIM |
@@ -291,12 +291,11 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   
   <tr>
       <th>Resultado</th>
-      <td>66.66% - Regular</td>
+      <td>100% - ÓTIMO </td>
   </tr>
   <tr>
       <th>Comentários</th>
-      <td> O resultado demonstra que a equipe está deixando de executar algumas 
-      atividades propostas para o processo. De acordo com o GQM, a adequação do processo ao contexto da equipe não está garantido em sua totalidade.</td>
+      <td> O resultado demonstra que a equipe está executando tudo aquilo que é proposto.</td>
   </tr>
 </table>
 
