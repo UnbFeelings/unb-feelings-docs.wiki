@@ -17,7 +17,7 @@ Mariana de Souza Mendes e Gustavo Lopes
 |Percentual de artefatos planejados concluídos por sprint| ✔ | -- |
 |Percentual de métricas coletadas| ✔ | -- |
 |Percentual de melhoria de métricas| ✔ | -- |
-|Percentual de critérios de aceitação concluídos por feature| ✔ |  |
+|Percentual de critérios de aceitação concluídos por feature | ❌ | Não esta claro se os critérios de aceitação de cada feature foram atendidos. |
 |Percentual de histórias entregues por sprints|✔| -- |
 |Percentual de código testado (APP)|✔| -- |
 |Percentual de código testado (API)|✔| -- |
@@ -110,7 +110,6 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 PMM = QMM / QTM * 100 => (12/18) * 100 = 66.66%
 
 ---
-
 
 * **Percentual de histórias entregues por sprints**
 
