@@ -51,7 +51,7 @@ Já o velocity despencou em relação as sprints da release passada, totalizando
 |Percentual de artefatos planejados concluídos por sprint|Manter o trabalho que está sendo feito|
 |Percentual de métricas coletadas|Manter o trabalho que está sendo feito|
 |Percentual de melhoria de métricas||
-|Percentual de critérios de aceitação concluídos por feature| |
+|Percentual de critérios de aceitação concluídos por feature| Identificar no pull request quais foram os critérios de aceitação atendidos da feature naquele incremento de software. |
 |Percentual de histórias entregues por sprints|Foi um cenário esperado pois este foi o primeiro contato da equipe com a tecnologia. E como mencionado pela equipe de desenvolvimento houveram avanços técnicos em algumas issues, o que mostra que a equipe está se familiarizando com a tecnologia.|
 |Percentual de código testado|Busca dar mais enfoque nos testes do front-end da aplicação.|
 |Complexidade Ciclomática|Esta métrica também apresentou melhoras desde a última coleta. Sugere-se que a nova equipe de desenvolvimento observe as contribuições realizadas pela última equipe.|
