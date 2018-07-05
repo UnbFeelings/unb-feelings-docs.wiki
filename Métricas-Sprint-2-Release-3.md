@@ -527,7 +527,88 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
   </tr>
 </table>
 
-### 3.3 Equipe
+### 3.2.7
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenibilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 03: Quanto do software está documentado?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Percentual de endpoints testados <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>4,47% no App - Ruim <br>
+          32% na API - Ruim <br>
+          18,24% no total - Ruim </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> A maior parte dos comentários da API são por conta do Swagger para documentação. Ainda é obscuro dizer sobre o indicador de quantidade de comentários, pois não se sabe do que se trata esses comentários. </td>
+  </tr>
+</table>
+
+## 3.3 Equipe
+
+### 3.3.1
+
+<table>
+    <tr>
+        <th colspan="2">O1: Monitorar o desempenho  da equipe de desenvolvimento.
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: O desempenho da equipe está satisfatório?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>Burndown <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td> 1. 0 histórias fechadas do primeiro dia da sprint ao penúltimo dia.<br>
+      2. 20 (todas as histórias) fechadas no último dia da sprint</td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Pelo gráfico burndown observa-se que a equipe esteve trabalhando no desenvolvimento, porém sem fechar as histórias de forma contínua diariamente, pois não houve nenhuma história fechada do primeiro dia da sprint ao penúltimo dia, não há justificativa explicíta. </td>
+  </tr>
+</table>
+
+### 3.3.2
+
+<table>
+    <tr>
+        <th colspan="2">O1: Monitorar o desempenho  da equipe de desenvolvimento.
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: O desempenho da equipe está satisfatório?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>Velocity<td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td> 24 </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> O velocity demonstrou que a equipe de desenvolvimento conseguiu concluir 24 pontos ao longo de uma sprint de uma semana, um grande aumento comparado ao velocity anterior que era 0. </td>
+  </tr>
+</table>
 
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM  
