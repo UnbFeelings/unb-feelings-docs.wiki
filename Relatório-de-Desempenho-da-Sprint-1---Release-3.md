@@ -40,7 +40,7 @@ O GQM da equipe busca verificar qual o nível de desempenho da equipe de desenvo
 
 Não houve registro de _Burndown_ pela equipe de desenvolvimento, pois não houve entrega de nenhuma história.
 
-Já o velocity despencou em relação as sprints da release passada, totalizando 0 pontos, tendo como principal justificativa a não realização de testes das histórias feitas.
+Já o velocity despencou em relação as sprints da release passada, totalizando 0 pontos, tendo como principal justificativa a dificuldade que a equipe encontrou com as tecnologias.
 
 
 ### 1.3 Melhorias Propostas
