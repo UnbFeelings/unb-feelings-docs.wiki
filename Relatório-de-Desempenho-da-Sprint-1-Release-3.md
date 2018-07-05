@@ -1,14 +1,14 @@
-## 1. Relatório de Desempenho da Sprint 3
+## 1. Relatório de Desempenho da Sprint 1 Release 3
 ### 1.1 Identificadores da Sprint
 
-* _Número da Sprint: 3_
+* _Número da Sprint: 1_
 * _Planejamento da Sprint: [Planejamento]_
-* _Data: 22/05/2018 até 29/05/2018_
+* _Data: 19/06/2018 até 26/06/2018_
 * _Resultados de Coleta de Métricas: [Resultados][Métricas]_
 
 #### 1.1.1 Responsáveis
 
-Roger Lenke
+Harrison Pedro
 
 ### 1.2 Desempenho na Sprint
 #### 1.2.1 GQM do Processo
@@ -63,7 +63,7 @@ O velocity da equipe caiu dois pontos, o que indicaria um retrocesso na produtiv
 
 
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM
-[Planejamento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-03
-[Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-3
+[Planejamento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-Sprint-1-Release-3
+[Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Métricas-Sprint-1---Release-3
 [api]:https://github.com/UnbFeelings/unb-feelings-api
 [app]:https://github.com/UnbFeelings/unb-feelings-web-app
