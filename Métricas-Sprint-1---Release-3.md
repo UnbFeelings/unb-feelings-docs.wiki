@@ -531,7 +531,59 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   </tr>
 </table>
 
-3.3 Equipe
+## 3.3 Equipe
+
+### 3.3.1
+
+<table>
+    <tr>
+        <th colspan="2">O1: Monitorar o desempenho  da equipe de desenvolvimento.
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: O desempenho da equipe está satisfatório?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>Burndown <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td> - </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Não foi encontrado o gráfico Burndown para análise. </td>
+  </tr>
+</table>
+
+## 3.3.2
+
+<table>
+    <tr>
+        <th colspan="2">O1: Monitorar o desempenho  da equipe de desenvolvimento.
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: O desempenho da equipe está satisfatório?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>Velocity<td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td> 0 </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> O velocity aponta que não houve histórias fechadas durante a sprint 1. </td>
+  </tr>
+</table>
 
 | Objetivo | Questão | Métrica | Justificativa |
 |--|:--:|:--:|--:|
