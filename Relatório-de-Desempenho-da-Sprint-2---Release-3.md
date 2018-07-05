@@ -47,7 +47,7 @@ O burndown traz a visão sobre o progresso do desenvolvimento num dado período,
 |Percentual de métricas coletadas| Manter o ritmo de trabalho e documentar ferramentas e procedimentos de coleta para que novas equipes possam se apropriar com rapidez|
 |Percentual de melhoria de métricas|Seguir demais propostas, pois esta métrica é afetada pelas demais|
 |Percentual de critérios de aceitação concluídos por feature|Identificar nos pull requests os critérios atendidos pelo incremento entregue|
-|Percentual de histórias entregues por sprints|As histórias entregues vem aumentando e a familiaridade com as tecnologias parece ter influenciado. Propõem-se a contínua troca de conhecimento, com a manutenção e possível intensificação dos pareamentos, além de planejar as sprints considerando a capacidade de equipe e não os desejos do cliente|
+|Propõem-se a contínua troca de conhecimento, com a manutenção e possível intensificação dos pareamentos, além de planejar as sprints ponderando a capacidade da equipe e os desejos do cliente|
 |Percentual de código testado|Manter a entrega de testes junto às funcionalidades e testar códigos ainda não testados|
 |Complexidade Ciclomática|Modularizar funções e componentes grandes e complexas aplicando técnicas de clean code|
 |Número de erros referentes a folha de estilo proposta|Integração de ferramenta de folha de estilo no CI da aplicação e/ou nas plataformas de desenvolvimento. Recomenda-se optar por ferramentas que apontem os erros e auxiliem na correção|
