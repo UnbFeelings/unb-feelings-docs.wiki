@@ -4,7 +4,7 @@ O planejamento da sprint 1 da terceira release foi realizado no dia 21/06. Nele,
 
 ## Papéis
 
-Scrum Master: Igor Marciano.   
+Scrum Master: Igor Gabriel.   
 Product Owner: Jonathan Moraes.
 
 ## Planejamento
