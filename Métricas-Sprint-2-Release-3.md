@@ -370,6 +370,166 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
   </tr>
 </table>
 
+## 3.2 Produto
+### 3.2.1
+<table>
+    <tr>
+        <th colspan="2">O1: Garantir que o Software atenda as necessidades do cliente
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: O produto atende os requisitos do cliente?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Percentual de critérios de aceitação concluídos por sprint; <br> 2. Percentual de histórias entregues por sprints.  <td>
+  </tr>
+  
+### 3.2.2
+
+  <tr>
+      <th>Resultado</th>
+      <td>1. 100% - Ótimo <br> 2. 88,88% - Bom </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> 1. Todos os critérios de aceitação foram concluídos, significando que o desenvolvimento das features foram eficientes. <br> 2. Boa parte das histórias foram entregues, mas não todas, apesar do nível estar bom, pode significar que em algum ponto do planejamento das sprints possa ter falhado.</td>
+  </tr>
+</table>
+
+### 3.2.3
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenabilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 01: Quanto do código está testado?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Percentual de código testado <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 35% do App - Ruim <br>2. 89% da API - Bom </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Enquanto a cobertura de teste se manteve para o app, houve aumento de 1% na API, significando que o App não está conseguindo ter uma cobertura satisfatória como requisito de deixar o código manutenível.</td>
+  </tr>
+</table>
+
+### 3.2.4
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenibilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: O código está seguindo boas práticas de programação?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Complexidade Ciclomática <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 1,39 do App - Ótimo <br>2. 1,62 da API - Ótimo </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Houve aumento de 0,09% na métrica coletada referente à medida anterior na parte do App e redução de 0,01% na API. Apesar do aumento na parte do App, isso não causa um rebaixamento de nível, fazendo com que permaneça no estado ótimo.</td>
+  </tr>
+</table>
+
+### 3.2.5
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenabilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: O código está seguindo boas práticas de programação?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Número de erros referentes à folha de estilo proposta <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 0% do App - Ótimo <br>2. 0% da API - Ótimo </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Tanto o App quanto a API estão seguindo suas folhas de estilos propostas, permitindo que o código avance em padrões comuns, facilitando a compreensão e manutenibilidade.</td>
+  </tr>
+</table>
+
+### 3.2.6
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenibilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 02: O código está seguindo boas práticas de programação?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Duplicação de código <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>1. 0% duplicações no App <br>2. 0% duplicações na API </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Sem duplicações no código, persistência em fazer com que a manutenibilidade continue melhor.</td>
+  </tr>
+</table>
+
+### 3.2.7
+
+<table>
+    <tr>
+        <th colspan="2">O2: Garantir a manutenibilidade do código
+        </th>
+    </tr>
+    <tr>
+    <th colspan="2">Questão 03: Quanto do software está documentado?</th>
+    </tr>
+    
+  <tr>
+    <th>Métrica</th>
+    <td>1. Percentual de endpoints testados <td>
+  </tr>
+  
+  <tr>
+      <th>Resultado</th>
+      <td>87,09% - Bom </td>
+  </tr>
+  <tr>
+      <th>Comentários</th>
+      <td> Aumentou-se em 1,9%, mantendo-se no mesmo nível anterior, porém demonstrando que a documentação avançou facilitando a compreensão dos endpoints.</td>
+  </tr>
+</table>
+
+### 3.3 Equipe
+
 [Plano de Medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM  
 [Apolo]:https://github.com/orgs/UnbFeelings/teams/apolo
