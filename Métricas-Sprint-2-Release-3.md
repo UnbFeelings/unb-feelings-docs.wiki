@@ -109,7 +109,7 @@ As métricas que se mantiveram aceitáveis ou que melhoraram estão descritas na
 |Percentual de comentários no código (APP)| 4,6% | 4,47% |
 |Percentual de endpoints documentados|85,19%|87,09%|
 
-PMM = QMM / QTM * 100 => (12/18) * 100 = 66.66%
+PMM = QMM / QTM * 100 => (13/18) * 100 = 72.22%
 
 ---
 
