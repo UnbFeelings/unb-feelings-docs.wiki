@@ -11,6 +11,17 @@
 
 Jeferson Alves
 
+### 1.2 Desempenho
+#### 1.2.1 Processo
+
+O objetivo GQM quanto ao processo (ver [Plano GQM]) é __Garantir que o processo seja adequado ao contexto da equipe__. Desta forma, busca-se saber se a equipe de desenvolvimento está aderindo ao processo desenhado.
+Para responder esta questão elaborou-se a métrica de aderência ao processo, esta consiste na razão do número de atividades realizadas pelo número de atividades planejadas. Ao coletar a métrica verificou-se que seu valor foi 50%, indicando aderência parcial ao processo. Este resultado é considerado regular e permanece o mesmo desde a sprint anterior, apesar de ser significamente maior que na sprint 2 da segunda Release.
+
+A atividades que impediram a métrica de atingir valores melhores estão, em sua maioria, relacionadas aos requisitos. Não foi possível encontrar evidências para as atividades de elicitar, analisar, refinar, documentar e validar os requisitos. Suspeita-se que estas atividades podem ter sido realizadas e não documentadas.
+O stand up também têm sido uma atividade negligenciada nas três últimas sprints ...
+
+Acredita-se que a métrica de adesão esteja sendo influenciada pela granularidade das atividades. São um total de cinco atividades relacionadas a engenharia de requisitos, já o desenvolvimento por exemplo, é representado por apenas uma. Dessa forma sugere-se uma normalização nestes dados para o cálculo final da adesão. Dito isso, é possível que a adesão seja maior que apenas 50%.
+
 [Plano GQM]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM
 [Planejamento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-da-Sprint-2-Release-3
 [Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-2-Release-3
