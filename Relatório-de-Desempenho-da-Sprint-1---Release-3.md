@@ -47,10 +47,10 @@ Já o velocity despencou em relação as sprints da release passada, totalizando
 
 |Métrica|Melhoria Proposta|
 |:--:|:--:|
-|Percentual de aderência ao processo|Evidenciar corretamente as atividades relacionadas aos requisitos da sprint e também documentar os stand ups realizados durante a sprint|
+|Percentual de aderência ao processo|Manter o trabalho que está sendo feito|
 |Percentual de artefatos planejados concluídos por sprint|Manter o trabalho que está sendo feito|
 |Percentual de métricas coletadas|Manter o trabalho que está sendo feito|
-|Percentual de melhoria de métricas||
+|Percentual de melhoria de métricas| Relacionado a todas as outras métricas. |
 |Percentual de critérios de aceitação concluídos por feature| Identificar no pull request quais foram os critérios de aceitação atendidos da feature naquele incremento de software. |
 |Percentual de histórias entregues por sprints|Foi um cenário esperado pois este foi o primeiro contato da equipe com a tecnologia. E como mencionado pela equipe de desenvolvimento houveram avanços técnicos em algumas issues, o que mostra que a equipe está se familiarizando com a tecnologia.|
 |Percentual de código testado|Busca dar mais enfoque nos testes do front-end da aplicação.|
@@ -59,7 +59,7 @@ Já o velocity despencou em relação as sprints da release passada, totalizando
 |Duplicação de código|Revisar o código para eliminar blocos duplicados.|
 |Percentual de endpoints documentados|Documentar os endpoints que estão faltando.|
 |Percentual de comentários no código|Acrescente apenas quando necessário.|
-|Burndown||
+|Burndown| Evidenciar a existência do _Burndown_ da Sprint. |
 
 
 
