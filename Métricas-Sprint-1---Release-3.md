@@ -42,22 +42,22 @@ A **quantidade de atividades realizadas** foi coletada com uma entrevista com um
 
 | Atividade | Realizada? |
 |:--:|:--:|
-|Elicitar Requisitos|?*|
-|Analisar Requisitos|?*|
-|Refinar Requisitos|?*|
-|Documentar Requisitos|?*|
-|Validar Requisitos|?*|
+|Elicitar Requisitos|✔|
+|Analisar Requisitos|✔|
+|Refinar Requisitos|✔|
+|Documentar Requisitos|✔|
+|Validar Requisitos|✔|
 |Planejar Sprint|✔|
 |Desenvolver|✔|
 |Testar|✔|
-|Realizar Stand Up|?*|
+|Realizar Stand Up|✔|
 |Integrar|✔|
 |Revisar|✔|
 |Realizar Retrospectiva|✔|
 
 \* = Não foi encontrada evidência da realização da atividade, e não foi possível obter resposta dos membros da equipe de desenvolvimento.
 
-**QPS = , QAR = 12; PAP = 6/12 * 100 => 50%**
+**QPS = , QAR = 12; PAP = 12/12 * 100 => 100%**
 
 ---
 
@@ -222,7 +222,7 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
 
 | Métrica | Resultado | Análise segundo indicador |
 |:--:|:--:|:--:|
-|Percentual de aderência ao processo| 50% | REGULAR |
+|Percentual de aderência ao processo| 100% | ÓTIMO |
 |Percentual de artefatos planejados concluídos por sprint| 100% | ÓTIMO |
 |Percentual de métricas coletadas | 100% | BOM |
 |Percentual de melhoria de métricas| 66.66% | REGULAR |
@@ -261,15 +261,11 @@ O velocity da equipe foi 0, e as justificativas podem ser encontradas neste [doc
   
   <tr>
       <th>Resultado</th>
-      <td>50% - Regular</td>
+      <td>100% - ÓTIMO</td>
   </tr>
   <tr>
       <th>Comentários</th>
-      <td> O resultado indica uma aderência parcial ao processo, o que pode implicar 
-      que o processo está relativamente adequado à realidade da equipe. 
-      De acordo com o GQM, é necessário investigar os 2 pontos de varição, são eles:
-      Disposição da equipe e tempo para realizar as atividades. 
-      Nesse sentido, o objetivo de garantir que o processo seja adequado não está sendo cumprido.</td>
+      <td> O resultado indica uma aderência total do processo./td>
   </tr>
 </table>  
 
