@@ -17,11 +17,20 @@ Jeferson Alves
 O objetivo GQM quanto ao processo (ver [Plano GQM]) é __Garantir que o processo seja adequado ao contexto da equipe__. Desta forma, busca-se saber se a equipe de desenvolvimento está aderindo ao processo desenhado.
 Para responder esta questão elaborou-se a métrica de aderência ao processo, esta consiste na razão do número de atividades realizadas pelo número de atividades planejadas. Ao coletar a métrica verificou-se que seu valor foi 100%, indicando aderência total ao processo. Este resultado é considerado ótimo e permanece o mesmo desde a sprint anterior, e é substancialmente maior que na sprint 2 da segunda Release. Os artefatos planejados também foram todos entregues.
 
-A totalidade das métricas planejadas puderam ser coletadas nesta sprint, de forma que a métrica associada à coleta atingiu o valor de 100%. O percentual de melhorias das métricas foi considerado bom, assumindo o valor de 72,22%.
+A totalidade das métricas planejadas puderam ser coletadas nesta sprint, de forma que a métrica associada à coleta atingiu o valor de 100%. O percentual de melhorias das métricas foi considerado bom, assumindo o valor de 72,2%.
 
 <! -- Acredita-se que a métrica de adesão esteja sendo influenciada pela granularidade das atividades. São um total de cinco atividades relacionadas a engenharia de requisitos, já o desenvolvimento por exemplo, é representado por apenas uma. Dessa forma sugere-se uma normalização nestes dados para o cálculo final da adesão. Dito isso, é possível que a adesão seja maior que apenas 50%. -->
 
 #### 1.2.2 Produto
+
+Das histórias planejadas para a sprint foram entregues um total de 88.89%, sendo que o valor é o mesmo para 
+histórias relacionadas ao frontend e backend. Importante notar que na sprint passada a equipe não conseguiu entregar nenhuma história e nesta, mesmo planejando com as dívidas da sprint anterior, conseguiram entregar um bom percentual, isso provavelmente decorre do aumento do conhecimento nas tecnologias do projeto. O percentual de código testado se manteve inalterado com relação a sprint anterior, os valores são idênticos para backend e frontend, isso indica que o novo código introduzido ao realizar as histórias foi testado na mesma proporção.
+
+A complexidade ciclomática sofreu um ligeiro aumento chegando ao valor de 1,5%. Erros de folha de estilo não foram identificados, como nas sprints passadas. Observou-se aumento na duplicação de código, especificamente no frontend da aplicação, essa métrica atingiu o valor 7. Esses valores indicam queda na qualidade do código adicionado.
+
+Na API, o percentual de documentação dos endpoints que vinha de uma queda de 3 pontos percentuais na transição entre a sprint 3 da realease 2 e a sprint 1 da release 3, teve ligeiro aumento. Isso indica que endpoints não documentados em sprints anteriores ou possíveis endpoints adicionados, foram documentados nesta sprint.
+
+O percentual de comentários se manteve constante em relação a sprint anterior, indicando a manutenção do padrão de codificação da equipe. Em geral as métricas de código se manteram estáveis, isto pode ser causa de uma baixa quantidade de código adicionado ou manutenção dos padrões de programação da equipe.
 
 #### 1.2.3 Equipe
 
