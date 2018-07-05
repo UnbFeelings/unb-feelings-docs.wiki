@@ -235,7 +235,7 @@ O velocity da equipe foi 24, e as justificativas podem ser encontradas neste [do
 |Percentual de aderência ao processo| 50% | REGULAR |
 |Percentual de artefatos planejados concluídos por sprint| 88.88% | BOM |
 |Percentual de métricas coletadas | 100% | BOM |
-|Percentual de melhoria de métricas| 66.66% | REGULAR |
+|Percentual de melhoria de métricas| 72.22% | REGULAR |
 |Percentual de histórias entregues por sprints| 88% | BOM |
 |Percentual de código testado (APP)| 35% | RUIM |
 |Percentual de código testado (API)| 89% | BOM |
