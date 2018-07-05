@@ -78,6 +78,6 @@
 * [Métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-2-Release-3)
 * [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Relatório-de-Desempenho-da-Sprint-2---Release-3)
 
-#### Gráficos 
+#### Análise de Dados
 * [Dados](https://docs.google.com/spreadsheets/d/1hzCib0mXBCwHYvz1pEnbI1SAqvvqpWbSE9StwX6TGnM/edit?usp=sharing)
 * [Análise](https://docs.google.com/spreadsheets/d/1bupaZQKH2B25SjTeM-pIhRzmJZVMTa-yEkKaTNCJ0ys/edit?usp=sharing)
