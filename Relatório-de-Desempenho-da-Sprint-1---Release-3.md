@@ -35,9 +35,10 @@ A documentação da API continua num bom nível, tendo um acrécimo em relação
 
 O GQM da equipe busca verificar qual o nível de desempenho da equipe de desenvolvimento na empresa. 
 
-O gráfico _Burndown_ registra, novamente, que a equipe foi capaz de realizar entregas parciais durante a semana, o que manteve a métrica num bom nível. 
+Não houve registro de _Burndown_ pela equipe de desenvolvimento, pois não houve entrega de nenhuma história.
 
-O velocity da equipe caiu dois pontos, o que indicaria um retrocesso na produtividade dela. No entanto, o autor atribui a diminuição desta métrica à falta de documentação correta para as histórias, já que não é possível identificar a pontuação de algumas das histórias concluídas.
+Já o velocity despencou em relação as sprints da release passada, totalizando 0 pontos, tendo como principal justificativa a não realização de testes das histórias feitas.
+
 
 ### 1.3 Melhorias Propostas
 
